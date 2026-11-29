@@ -785,4 +785,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-for-small-businesses/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/sito-web-per-piccole-imprese/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/applicazioni-web-personalizzate/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/applicazioni-web-personalizzate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/custom-web-applications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/applicazioni-web-personalizzate/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/custom-web-applications/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/applicazioni-web-personalizzate/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/custom-web-applications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/applicazioni-web-personalizzate/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/sito-web-o-social-network/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/sito-web-o-social-network/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-or-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/sito-web-o-social-network/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/website-or-social-media/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/sito-web-o-social-network/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-or-social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/sito-web-o-social-network/"/>
+  </url>
 </urlset>

@@ -1,47 +1,5 @@
 [
   {
-    "day": 20,
-    "pub": "2026-11-29",
-    "slot": "A",
-    "it": {
-      "slug": "applicazioni-web-personalizzate",
-      "title": "Applicazioni web personalizzate: quando servono davvero?",
-      "description": "Quando un sito non basta più e serve una web app su misura: portali clienti, gestionali, prenotazioni. Come decidere, cosa incide sul costo e da dove partire.",
-      "section": "Software",
-      "minutes": 8,
-      "card": "Quando un sito non basta e serve una web app su misura: portali clienti, gestionali, prenotazioni, e come decidere senza sprechi."
-    },
-    "en": {
-      "slug": "custom-web-applications",
-      "title": "Custom web applications: when do you really need one?",
-      "description": "When a website is no longer enough and you need a custom web app: client portals, management systems, bookings. How to decide, what drives cost, where to start.",
-      "section": "Software",
-      "minutes": 8,
-      "card": "When a website is not enough and you need a custom web app: client portals, management tools, bookings, and how to decide."
-    }
-  },
-  {
-    "day": 5,
-    "pub": "2026-11-29",
-    "slot": "B",
-    "it": {
-      "slug": "sito-web-o-social-network",
-      "title": "Sito web o social network: cosa conviene alla tua attività?",
-      "description": "Sito web o pagina social? Cosa fa ciascuno, quando bastano i social e quando serve un sito, e come farli lavorare insieme senza raddoppiare il lavoro.",
-      "section": "Siti web",
-      "minutes": 6,
-      "card": "Sito web o social? Cosa fa ciascuno, quando bastano i social e come farli lavorare insieme senza raddoppiare il lavoro."
-    },
-    "en": {
-      "slug": "website-or-social-media",
-      "title": "Website or social media: which one is right for your business?",
-      "description": "Website or social profile? What each one does, when social media is enough, when you need a site, and how to make them work together without doubling the work.",
-      "section": "Websites",
-      "minutes": 6,
-      "card": "Website or social media? What each does, when social is enough and how to make them work together without doubling the work."
-    }
-  },
-  {
     "day": 21,
     "pub": "2026-11-30",
     "slot": "A",
