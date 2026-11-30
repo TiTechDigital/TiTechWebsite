@@ -25,93 +25,77 @@ ARROW = '<svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path
 
 C = {
     'it': dict(
-        title='Registrazione e gestione domini per aziende',
-        description="Registrazione, trasferimento e gestione dei domini per la tua azienda: DNS, email sul dominio, HTTPS e rinnovi, con il dominio sempre intestato a te.",
-        og_description="Registrazione, trasferimento e gestione dei domini: DNS, email, HTTPS e rinnovi. Il dominio resta intestato a te.",
-        crumbs='Percorso', home='/', services='/servizi/', services_label='Servizi', crumb='Domini', eyebrow='Servizi · 07',
-        h1='Registrazione e gestione dei domini',
-        lead="Il dominio è l'indirizzo della tua azienda su internet e, quasi sempre, anche quello delle sue email. Ci occupiamo di sceglierlo, registrarlo, collegarlo a sito e posta e tenerlo rinnovato: sempre intestato a te, con gli accessi in mano tua.",
-        cta1=('/contatti/', 'Chiedi un controllo dei tuoi domini'), cta2=('/come-lavoriamo/', 'Tempi e investimento'),
+        title='TiTech Domains: registrazione domini, in preparazione',
+        description="TiTech Domains è un nuovo servizio per registrare e gestire domini, con un occhio al .al e guide in più lingue. È in preparazione: la lista d'attesa è aperta.",
+        og_description="TiTech Domains: registrazione e gestione domini, con focus .al. In preparazione, lista d'attesa aperta, nessun prezzo ancora.",
+        crumbs='Percorso', home='/', services='/servizi/', services_label='Servizi', crumb='TiTech Domains', eyebrow='Domini · In preparazione',
+        h1='TiTech Domains',
+        lead="Stiamo costruendo un posto semplice dove comprare e gestire domini, con un occhio al .al e guide in italiano, inglese e albanese. Il servizio non è ancora aperto: qui vedi cosa stiamo preparando e come lasciarci un contatto.",
+        cta1=('/contatti/', 'Scrivici'), cta2=('/servizi/', 'Tutti i servizi'),
         byline='Aggiornato il 30 novembre 2026', role='CEO, TiTech Digital', author='/chi-siamo/#enea-muja',
-        what_title='Cosa comprende il servizio', what_lead="Sei attività, dalla scelta del nome ai rinnovi.",
-        tiles=[('Scelta e registrazione', "Ti aiutiamo a scegliere un nome breve, facile da dettare e libero da conflitti evidenti con altri marchi, lo verifichiamo e lo registriamo a tuo nome, nell'estensione giusta per il tuo mercato (.it, .com, .eu e altre)."),
-               ('Trasferimento', "Dal fornitore attuale a uno più adatto, senza interrompere sito e posta: si prepara tutto prima e si cambia solo il minimo necessario."),
-               ('DNS e collegamento al sito', "Configuriamo i record perché il dominio punti a sito e hosting, con e senza «www», e impostiamo i reindirizzamenti corretti."),
-               ('Email sul dominio', "Indirizzi come info@tuaazienda.it, con inoltro o casella vera, e le impostazioni (SPF, DKIM, DMARC) che riducono il rischio di finire nello spam."),
-               ('HTTPS e sicurezza', "Certificato attivo e rinnovato, protezione contro i trasferimenti non autorizzati dove l'estensione la prevede e accessi con verifica in due passaggi."),
-               ('Rinnovi e controlli', "Calendario delle scadenze con promemoria, per non perdere il dominio per distrazione, e un controllo periodico di cosa è registrato e a nome di chi.")],
-        rules_title='Le regole che applichiamo', rules_lead='Quattro impegni, scritti.',
-        rules=["<strong>Il dominio è intestato a te.</strong> Titolare e contatti sono i tuoi, non i nostri.",
-               "<strong>Gli accessi sono tuoi.</strong> Ti consegniamo le credenziali o un accesso delegato, per iscritto.",
-               "<strong>Nessun vincolo.</strong> Se un giorno cambi fornitore, ti diamo il codice di trasferimento e le impostazioni.",
-               "<strong>Costi chiari.</strong> Dipendono da estensione e fornitore: li scriviamo nella proposta, rinnovo compreso, senza sorprese."],
-        rules_note='Per cosa chiedere al fornitore quando affidi un sito, vedi anche <a href="/blog/come-scegliere-una-web-agency/">come scegliere una web agency</a>.',
-        how_title='Come si svolge il lavoro',
-        steps=[('Analisi', "Elenchiamo i domini che hai, chi è l'intestatario, dove sono configurati e quando scadono. Se parti da zero, scegliamo insieme il nome."),
-               ('Registrazione o trasferimento', "A tuo nome; se serve, un trasferimento pianificato per evitare interruzioni di sito e posta."),
-               ('Configurazione', "DNS, sito, posta, HTTPS e reindirizzamenti, con prove prima di cambiare l'indirizzo."),
-               ('Presidio', "Promemoria di scadenza, verifiche periodiche e supporto quando qualcosa cambia.")],
+        take_title='In breve', take=[("Ancora non vendiamo.", "Non accettiamo ordini e non mostriamo prezzi finché le condizioni con i fornitori non sono confermate."),
+                                      ("Focus sul .al.", "La registrazione passa da un registrar albanese accreditato; i tempi dipendono da lui."),
+                                      ("Il dominio resta tuo.", "Il titolare registrato del dominio sei tu, non noi.")],
+        toc_label='In questa pagina',
+        what_title='Cosa stiamo preparando', what_lead="Cinque cose che vogliamo fare bene.",
+        checks=[('Acquisto guidato per il .al', "Passi e dati richiesti spiegati in italiano, inglese e albanese, anche per titolari fuori dall'Albania."),
+                ('Protezione dalle scadenze', "Promemoria chiari prima della scadenza, così il dominio non si perde per distrazione."),
+                ('DNS sicuro', "Le modifiche al DNS vengono conservate e si possono annullare."),
+                ('Controllo email', "Una verifica semplice di SPF, DKIM e DMARC, perché le tue email non finiscano nello spam."),
+                ('Per agenzie e sviluppatori', "Un'API e, più avanti, strumenti per gestire molti domini insieme.")],
+        facts_title='Cosa sappiamo e cosa no', facts_lead="Non promettiamo cose che non abbiamo confermato.",
+        facts=["Il servizio è in preparazione: non ci sono ancora prezzi né ordini.",
+               "La registrazione di un dominio .al passa da un registrar accreditato da AKEP; non promettiamo registrazioni istantanee.",
+               "Le nuove regole AKEP per il .al entrano in vigore il 1° luglio 2027; le seguiamo e le riporteremo qui.",
+               "I prezzi saranno pubblicati solo dopo aver ricevuto per iscritto quelli dei fornitori."],
+        list_title='Lascia un contatto', list_lead='Scrivici, senza impegno.',
+        list_text='Se vuoi essere avvisato quando il servizio apre, o hai un\'esigenza concreta (un dominio .al per la tua attività, molti domini per i tuoi clienti), scrivici dalla pagina <a href="/contatti/">contatti</a> e indica "TiTech Domains" nel messaggio.',
         faq_title='Domande frequenti',
-        faq=[("Il dominio sarà intestato a me?", "Sì, sempre. Il titolare del dominio è la tua azienda, con i tuoi dati. Noi lo gestiamo per tuo conto, con un accesso che puoi revocare."),
-             ("Quanto costa un dominio?", "Dipende dall'estensione e dal fornitore, e c'è un rinnovo ogni anno. Non pubblichiamo un listino: nella proposta scritta trovi costo di registrazione e di rinnovo."),
-             ("Devo trasferire il dominio a voi?", "No. Puoi lasciarlo dove si trova e darci l'accesso necessario per configurare DNS e posta. Se preferisci, lo trasferiamo in modo pianificato."),
-             ("Cosa succede se un dominio scade?", "Dipende dall'estensione: in genere c'è un periodo in cui si può ancora recuperare, ma può costare di più e il sito e la posta si fermano. Meglio non arrivarci: per questo teniamo un calendario dei rinnovi."),
-             ("Quale estensione conviene scegliere?", "In genere .it per chi lavora in Italia e .com per un mercato internazionale. Per un Paese specifico può avere senso l'estensione locale (per esempio .al per l'Albania). Se hai più domini, uno è quello principale e gli altri si reindirizzano."),
-             ("Posso avere email con il mio dominio?", "Sì: con un semplice inoltro verso la tua casella o con una casella dedicata. Configuriamo anche SPF, DKIM e DMARC, che aiutano le tue email ad arrivare e non finire nello spam."),
-             ("Cambiare dominio fa perdere posizioni su Google?", "Può succedere se non si fanno i reindirizzamenti dal vecchio indirizzo. Con una migrazione fatta bene il rischio si riduce molto, ma non si può garantire.")],
-        rel_title='Vicino a questo servizio',
-        related=[('/servizi/siti-web/', 'Siti web', "Il dominio si sceglie insieme al sito: nome, struttura e indirizzi delle pagine."),
-                 ('/servizi/seo/', 'SEO', "Cambiare dominio o indirizzi senza perdere posizioni: reindirizzamenti e verifica."),
-                 ('/blog/manutenzione-sito-web/', 'Manutenzione sito web', "Scadenze, aggiornamenti e controlli che tengono il sito in piedi dopo il lancio.")],
-        cta_title='Facciamo il punto sui tuoi domini', cta_text="Elencaci i domini che hai e dove sono registrati: ti diciamo a nome di chi sono, quando scadono e cosa conviene sistemare.",
+        faq=[("Posso registrare un dominio adesso?", "Non tramite TiTech Domains: il servizio non è ancora aperto. Scrivici se vuoi essere avvisato all'apertura."),
+             ("Quanto costa un dominio?", "I prezzi non sono pubblicati. Li comunicheremo quando avremo confermato le condizioni con i fornitori."),
+             ("Chi è il titolare del dominio?", "Tu. Secondo le regole di registrazione il cliente è il titolare, non l'intermediario."),
+             ("Quanto ci vuole per registrare un .al?", "Dipende dal registrar albanese accreditato; con i rivenditori può richiedere da uno a più giorni. Non promettiamo registrazioni istantanee.")],
+        rel_title='Continua a leggere',
+        related=[('/contatti/', 'Contatti', "Scrivici."), ('/servizi/', 'Servizi', "Cosa facciamo."), ('/servizi/siti-web/', 'Siti web', "Il dominio si sceglie insieme al sito.")],
+        cta_title='Vuoi essere avvisato?', cta_text='Scrivici e indica "TiTech Domains". Ti rispondiamo quando il servizio apre.',
         cta_links=[('/contatti/', 'Scrivi a TiTech'), ('/servizi/siti-web/', 'Vedi siti web')],
-        service_name='Registrazione e gestione domini', service_type='Registrazione e gestione di nomi di dominio',
-        service_desc="Registrazione, trasferimento e gestione dei domini per le aziende: scelta del nome, DNS, email sul dominio, HTTPS e rinnovi, con il dominio intestato al cliente.",
-        lang='it-IT', locale='it_IT', og='it'),
+        lang='it-IT'),
     'en': dict(
-        title='Domain registration and management for businesses',
-        description="Domain registration, transfer and management for your business: DNS, email on your domain, HTTPS and renewals, with the domain always in your name.",
-        og_description="Domain registration, transfer and management: DNS, email, HTTPS and renewals. The domain stays in your name.",
-        crumbs='Breadcrumb', home='/en/', services='/en/services/', services_label='Services', crumb='Domains', eyebrow='Services · 07',
-        h1='Domain registration and management',
-        lead="Your domain is your company's address on the internet and, almost always, the address of its email too. We choose it, register it, connect it to your site and mail and keep it renewed: always in your name, with the logins in your hands.",
-        cta1=('/en/contact/', 'Ask for a check of your domains'), cta2=('/en/how-we-work/', 'Timelines and investment'),
+        title='TiTech Domains: domain registration, in preparation',
+        description="TiTech Domains is a new service for registering and managing domains, with a focus on .al and guides in several languages. It is in preparation: the waiting list is open.",
+        og_description="TiTech Domains: domain registration and management, focused on .al. In preparation, waiting list open, no prices yet.",
+        crumbs='Breadcrumb', home='/en/', services='/en/services/', services_label='Services', crumb='TiTech Domains', eyebrow='Domains · In preparation',
+        h1='TiTech Domains',
+        lead="We are building a simple place to buy and manage domains, with a focus on .al and guides in Italian, English and Albanian. The service is not open yet: here you can see what we are preparing and how to leave us your contact.",
+        cta1=('/en/contact/', 'Write to us'), cta2=('/en/services/', 'All services'),
         byline='Updated 30 November 2026', role='CEO, TiTech Digital', author='/en/about/#enea-muja',
-        what_title='What the service includes', what_lead='Six activities, from choosing the name to renewals.',
-        tiles=[('Choosing and registering', "We help you pick a short name that is easy to say out loud and free of obvious clashes with other brands, check it and register it in your name, in the right extension for your market (.it, .com, .eu and others)."),
-               ('Transfers', "From your current supplier to a better fit, without interrupting site and email: everything is prepared first and only the minimum is changed."),
-               ('DNS and connecting the site', "We set the records so the domain points to the site and hosting, with and without \"www\", and put the right redirects in place."),
-               ('Email on your domain', "Addresses like info@yourcompany.com, with forwarding or a real mailbox, and the settings (SPF, DKIM, DMARC) that lower the risk of landing in spam."),
-               ('HTTPS and security', "A certificate that is active and renewed, protection against unauthorised transfers where the extension offers it, and logins with two-step verification."),
-               ('Renewals and checks', "A calendar of expiry dates with reminders, so you do not lose the domain by distraction, and a regular check of what is registered and in whose name.")],
-        rules_title='The rules we follow', rules_lead='Four commitments, in writing.',
-        rules=["<strong>The domain is in your name.</strong> Owner and contacts are yours, not ours.",
-               "<strong>The logins are yours.</strong> We hand over the credentials or a delegated access, in writing.",
-               "<strong>No lock-in.</strong> If one day you change supplier, we give you the transfer code and the settings.",
-               "<strong>Clear costs.</strong> They depend on the extension and the supplier: we write them in the proposal, renewal included, with no surprises."],
-        rules_note='For what to ask a supplier when you hand over a website, see also <a href="/en/blog/website-maintenance/">website maintenance</a>.',
-        how_title='How the work goes',
-        steps=[('Analysis', "We list the domains you have, who the registrant is, where they are configured and when they expire. If you start from scratch, we choose the name together."),
-               ('Registration or transfer', "In your name; if needed, a planned transfer to avoid interrupting site and email."),
-               ('Configuration', "DNS, site, email, HTTPS and redirects, tested before the address is changed."),
-               ('Oversight', "Expiry reminders, regular checks and support when something changes.")],
+        take_title='In short', take=[("We are not selling yet.", "We do not take orders and we show no prices until the terms with our suppliers are confirmed."),
+                                      ("Focus on .al.", "Registration goes through an accredited Albanian registrar; the timing depends on it."),
+                                      ("The domain stays yours.", "You are the registered holder of the domain, not us.")],
+        toc_label='On this page',
+        what_title="What we are preparing", what_lead="Five things we want to do well.",
+        checks=[('Guided purchase for .al', "Steps and required details explained in Italian, English and Albanian, including for holders outside Albania."),
+                ('Protection from expiry', "Clear reminders before expiry, so the domain is not lost by distraction."),
+                ('Safe DNS', "DNS changes are saved and can be rolled back."),
+                ('Email check', "A simple check of SPF, DKIM and DMARC, so your emails do not end up in spam."),
+                ('For agencies and developers', "An API and, later, tools to manage many domains at once.")],
+        facts_title="What is known and what is not", facts_lead="We do not promise things we have not confirmed.",
+        facts=["The service is in preparation: there are no prices or orders yet.",
+               "Registering a .al domain goes through a registrar accredited by AKEP; we do not promise instant registration.",
+               "The new AKEP rules for .al come into force on 1 July 2027; we follow them and will reflect them here.",
+               "Prices will be published only once we have the suppliers' prices in writing."],
+        list_title='Leave your contact', list_lead='Write to us, no obligation.',
+        list_text='If you want to be told when the service opens, or you have a concrete need (a .al domain for a business, many domains for your clients), write to us from the <a href="/en/contact/">contact</a> page and put "TiTech Domains" in the message.',
         faq_title='Frequently asked questions',
-        faq=[("Will the domain be in my name?", "Yes, always. The domain's owner is your company, with your details. We manage it on your behalf, with an access you can revoke."),
-             ("How much does a domain cost?", "It depends on the extension and the supplier, and there is a renewal every year. We do not publish a price list: the written proposal gives the registration and renewal cost."),
-             ("Do I have to transfer my domain to you?", "No. You can leave it where it is and give us the access we need to set up DNS and email. If you prefer, we transfer it in a planned way."),
-             ("What happens if a domain expires?", "It depends on the extension: generally there is a period in which it can still be recovered, but it may cost more and the site and email stop working. Better not to get there: that is why we keep a renewal calendar."),
-             ("Which extension should I choose?", "Generally .it if you work in Italy and .com for an international market. For a specific country the local extension can make sense (for example .al for Albania). If you have several domains, one is the main one and the others redirect to it."),
-             ("Can I have email on my domain?", "Yes: with simple forwarding to your own mailbox or with a dedicated mailbox. We also set SPF, DKIM and DMARC, which help your email arrive and not land in spam."),
-             ("Does changing domain lose Google rankings?", "It can if redirects from the old address are not put in place. With a well-done migration the risk drops a lot, but it cannot be guaranteed.")],
-        rel_title='Near this service',
-        related=[('/en/services/website-design/', 'Website design', "The domain is chosen together with the site: name, structure and page addresses."),
-                 ('/en/services/seo/', 'SEO', "Changing domain or addresses without losing positions: redirects and checks."),
-                 ('/en/blog/website-maintenance/', 'Website maintenance', "Renewals, updates and checks that keep the site standing after launch.")],
-        cta_title="Let's review your domains", cta_text="List the domains you have and where they are registered: we tell you whose name they are in, when they expire and what is worth fixing.",
+        faq=[("Can I register a domain now?", "Not through TiTech Domains: the service is not open yet. Write to us if you want to be told when it opens."),
+             ("How much does a domain cost?", "Prices are not published. We will give them once the terms with suppliers are confirmed."),
+             ("Who is the holder of the domain?", "You. Under the registration rules the client is the holder, not the intermediary."),
+             ("How long does a .al take to register?", "It depends on the accredited Albanian registrar; with resellers it can take from one to several days. We do not promise instant registration.")],
+        rel_title='Keep reading',
+        related=[('/en/contact/', 'Contact', "Write to us."), ('/en/services/', 'Services', "What we do."), ('/en/services/website-design/', 'Website design', "The domain is chosen together with the site.")],
+        cta_title='Want to be told when it opens?', cta_text='Write to us and mention "TiTech Domains". We reply when the service opens.',
         cta_links=[('/en/contact/', 'Write to TiTech'), ('/en/services/website-design/', 'See website design')],
-        service_name='Domain registration and management', service_type='Registration and management of domain names',
-        service_desc="Domain registration, transfer and management for businesses: choosing the name, DNS, email on the domain, HTTPS and renewals, with the domain in the client's name.",
-        lang='en', locale='en_US', og='en'),
+        lang='en'),
 }
 
 
@@ -150,11 +134,10 @@ def build(lang):
                 {'@type': 'ListItem', 'position': 2, 'name': d['services_label'], 'item': SITE + d['services']},
                 {'@type': 'ListItem', 'position': 3, 'name': d['crumb'], 'item': url}]}
         elif t == 'Service':
-            n = {'@type': 'Service', '@id': url + '#service', 'name': d['service_name'], 'serviceType': d['service_type'], 'description': d['service_desc'],
-                 'url': url, 'provider': {'@id': SITE + '/#organization'}, 'areaServed': ['IT', 'AL']}
+            continue
         elif t == 'WebPage':
             n = dict(n)
-            n.update({'@id': url + '#webpage', 'url': url, 'name': d['title'], 'breadcrumb': {'@id': url + '#breadcrumb'}, 'about': {'@id': url + '#service'},
+            n.update({'@id': url + '#webpage', 'url': url, 'name': d['title'], 'breadcrumb': {'@id': url + '#breadcrumb'}, 
                       'datePublished': DATE, 'dateModified': DATE, 'inLanguage': d['lang']})
         nodes.append(n)
     nodes.append({'@type': 'FAQPage', '@id': url + '#faq', 'isPartOf': {'@id': url + '#webpage'}, 'inLanguage': d['lang'],
@@ -164,10 +147,11 @@ def build(lang):
     header = raw[raw.index('<body>'):raw.index('<main id="main">')].replace(SHELL_PATH[twin], PATH[twin])
     footer = raw[raw.index('<footer id="footer"'):]
 
-    tiles = '\n'.join('        <article class="tile">\n          <span class="tile__num">%02d</span>\n          <h3>%s</h3>\n          <p>%s</p>\n        </article>' % (i + 1, esc(t), esc(x)) for i, (t, x) in enumerate(d['tiles']))
-    rules = '\n'.join('          <li>%s</li>' % r for r in d['rules'])
-    steps = '\n'.join('        <div class="step">\n          <h3 class="m-text-7">%s</h3>\n          <p class="m-text">%s</p>\n        </div>' % (esc(t), esc(x)) for t, x in d['steps'])
+    checks = '\n'.join('        <li><strong>%s</strong><span>%s</span></li>' % (esc(t), esc(x)) for t, x in d['checks'])
+    take = '\n'.join('        <li><strong>%s</strong> %s</li>' % (esc(t), esc(x)) for t, x in d['take'])
+    facts = ''.join('<li>%s</li>' % esc(f) for f in d['facts'])
     faq = '\n'.join('        <details class="faq__item"><summary class="m-text-7">%s<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">%s</p></details>' % (esc(q), a) for q, a in d['faq'])
+    toc = '\n'.join('        <li><a href="#%s"><span class="toc__num">%02d</span><span>%s</span></a></li>' % (i, n + 1, esc(t)) for n, (i, t) in enumerate([('cosa', d['what_title']), ('fatti', d['facts_title']), ('lista', d['list_title'])]))
     rel = '\n'.join('        <article class="tile">\n          <h3><a href="%s">%s</a></h3>\n          <p>%s</p>\n        </article>' % (u, esc(t), esc(x)) for u, t, x in d['related'])
     main = '''<main id="main">
   <div class="shell page">
@@ -189,35 +173,48 @@ def build(lang):
       <p class="byline"><a class="byline__name" href="%(author)s" style="color:inherit">Enea Muja</a><span class="byline__role">%(role)s</span><time class="byline__date" datetime="%(date)s">%(byline)s</time></p>
     </div>
 
-    <section class="sect" aria-labelledby="cosa-title">
+    <aside class="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="m-text-7" id="takeaways-title">%(take_title)s</h2>
+      <ul>
+%(take)s
+      </ul>
+    </aside>
+
+    <nav class="toc" aria-label="%(toc_label)s">
+      <ol>
+%(toc)s
+      </ol>
+    </nav>
+
+    <section class="sect" id="cosa" aria-labelledby="cosa-title">
       <div class="sect__top">
         <h2 class="m-text-4" id="cosa-title">%(what_title)s</h2>
         <p class="m-text">%(what_lead)s</p>
       </div>
-      <div class="tiles">
-%(tiles)s
+      <div class="prose">
+        <ul class="checks">
+%(checks)s
+        </ul>
       </div>
     </section>
 
-    <section class="sect" aria-labelledby="regole-title">
+    <section class="sect" id="fatti" aria-labelledby="fatti-title">
       <div class="sect__top">
-        <h2 class="m-text-4" id="regole-title">%(rules_title)s</h2>
-        <p class="m-text">%(rules_lead)s</p>
+        <h2 class="m-text-4" id="fatti-title">%(facts_title)s</h2>
+        <p class="m-text">%(facts_lead)s</p>
       </div>
       <div class="prose">
-        <ul>
-%(rules)s
-        </ul>
-        <p>%(rules_note)s</p>
+        <ul>%(facts)s</ul>
       </div>
     </section>
 
-    <section class="sect" aria-labelledby="come-title">
+    <section class="sect" id="lista" aria-labelledby="lista-title">
       <div class="sect__top">
-        <h2 class="m-text-4" id="come-title">%(how_title)s</h2>
+        <h2 class="m-text-4" id="lista-title">%(list_title)s</h2>
+        <p class="m-text">%(list_lead)s</p>
       </div>
-      <div class="steps">
-%(steps)s
+      <div class="prose">
+        <p>%(list_text)s</p>
       </div>
     </section>
 
@@ -253,9 +250,10 @@ def build(lang):
 </main>
 ''' % {'crumbs': d['crumbs'], 'home': d['home'], 'services': d['services'], 'services_label': d['services_label'], 'crumb': d['crumb'],
        'eyebrow': d['eyebrow'], 'h1': esc(d['h1']), 'lead': esc(d['lead']), 'c1u': d['cta1'][0], 'c1l': esc(d['cta1'][1]), 'c2u': d['cta2'][0], 'c2l': esc(d['cta2'][1]),
-       'arrow': ARROW, 'author': d['author'], 'role': d['role'], 'date': DATE, 'byline': d['byline'], 'what_title': esc(d['what_title']), 'what_lead': esc(d['what_lead']),
-       'tiles': tiles, 'rules_title': esc(d['rules_title']), 'rules_lead': esc(d['rules_lead']), 'rules': rules, 'rules_note': d['rules_note'], 'how_title': esc(d['how_title']),
-       'steps': steps, 'faq_title': esc(d['faq_title']), 'faq': faq, 'rel_title': esc(d['rel_title']), 'rel': rel, 'cta_title': esc(d['cta_title']), 'cta_text': esc(d['cta_text']),
+       'arrow': ARROW, 'author': d['author'], 'role': d['role'], 'date': DATE, 'byline': d['byline'],
+       'take_title': esc(d['take_title']), 'take': take, 'toc_label': d['toc_label'], 'toc': toc, 'what_title': esc(d['what_title']), 'what_lead': esc(d['what_lead']),
+       'checks': checks, 'facts_title': esc(d['facts_title']), 'facts_lead': esc(d['facts_lead']), 'facts': facts, 'list_title': esc(d['list_title']), 'list_lead': esc(d['list_lead']),
+       'list_text': d['list_text'], 'faq_title': esc(d['faq_title']), 'faq': faq, 'rel_title': esc(d['rel_title']), 'rel': rel, 'cta_title': esc(d['cta_title']), 'cta_text': esc(d['cta_text']),
        'k1u': d['cta_links'][0][0], 'k1l': esc(d['cta_links'][0][1]), 'k2u': d['cta_links'][1][0], 'k2l': esc(d['cta_links'][1][1])}
     out = os.path.join(ROOT, PATH[lang].strip('/'))
     os.makedirs(out, exist_ok=True)
@@ -267,10 +265,10 @@ def build(lang):
 def hub_tile(lang):
     d = C[lang]
     if lang == 'it':
-        return ('        <article class="tile">\n          <span class="tile__num">07</span>\n          <h3><a href="/domini/">Domini</a></h3>\n'
-                '          <p>Registrazione, trasferimento e gestione dei domini, con DNS, email e rinnovi: sempre intestati a te.</p>\n        </article>\n')
-    return ('        <article class="tile">\n          <span class="tile__num">07</span>\n          <h3><a href="/en/domains/">Domains</a></h3>\n'
-            '          <p>Registration, transfer and management of domains, with DNS, email and renewals: always in your name.</p>\n        </article>\n')
+        return ('        <article class="tile">\n          <span class="tile__num">07</span>\n          <h3><a href="/domini/">TiTech Domains</a></h3>\n'
+                '          <p>TiTech Domains: registrazione e gestione domini, con focus .al. In preparazione, lista d\'attesa aperta.</p>\n        </article>\n')
+    return ('        <article class="tile">\n          <span class="tile__num">07</span>\n          <h3><a href="/en/domains/">TiTech Domains</a></h3>\n'
+            '          <p>TiTech Domains: domain registration and management, focused on .al. In preparation, waiting list open.</p>\n        </article>\n')
 
 
 def update_hubs():
@@ -278,6 +276,8 @@ def update_hubs():
         p = os.path.join(ROOT, f)
         s = open(p, encoding='utf-8').read()
         if PATH[lang] in s:
+            s = re.sub(r'        <article class="tile">\n          <span class="tile__num">07</span>.*?</article>\n', lambda m: hub_tile(lang), s, count=1, flags=re.S)
+            open(p, 'w', encoding='utf-8', newline='\n').write(s)
             continue
         i = s.index('<div class="tiles">')
         j = s.index('      </div>', i)
