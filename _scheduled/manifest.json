@@ -1,47 +1,5 @@
 [
   {
-    "day": 21,
-    "pub": "2026-11-30",
-    "slot": "A",
-    "it": {
-      "slug": "app-mobile-aziendale-quando-conviene",
-      "title": "App mobile aziendale: quando conviene svilupparne una?",
-      "description": "App mobile o sito che funziona da telefono? Quando un'app aziendale ha senso, cosa serve prima di iniziare, cosa incide sul costo e come partire con poco.",
-      "section": "Software",
-      "minutes": 7,
-      "card": "App mobile o sito da telefono? Quando un'app aziendale ha senso, cosa serve prima di iniziare e come partire con poco."
-    },
-    "en": {
-      "slug": "business-mobile-app-when-worth-it",
-      "title": "Business mobile app: when is it worth building one?",
-      "description": "Mobile app or a mobile-friendly website? When a business app makes sense, what you need before starting, what drives the cost and how to start small.",
-      "section": "Software",
-      "minutes": 7,
-      "card": "Mobile app or mobile-friendly website? When a business app makes sense, what you need first and how to start small."
-    }
-  },
-  {
-    "day": 6,
-    "pub": "2026-11-30",
-    "slot": "B",
-    "it": {
-      "slug": "come-trovare-clienti-online",
-      "title": "Come trovare clienti online: strategie per le piccole imprese",
-      "description": "Come trovare clienti online senza grandi budget: scheda Google, sito, recensioni e social nell'ordine giusto, con un piano semplice da applicare in un mese.",
-      "section": "Marketing",
-      "minutes": 8,
-      "card": "Scheda Google, sito, recensioni e social nell'ordine giusto: un piano semplice per trovare clienti online senza grandi budget."
-    },
-    "en": {
-      "slug": "find-customers-online",
-      "title": "How to find customers online: strategies for small businesses",
-      "description": "How to find customers online without a big budget: Google profile, website, reviews and social media in the right order, with a simple one-month plan.",
-      "section": "Marketing",
-      "minutes": 8,
-      "card": "Google profile, website, reviews and social media in the right order: a simple plan to find customers online without a big budget."
-    }
-  },
-  {
     "day": 22,
     "pub": "2026-12-01",
     "slot": "A",
