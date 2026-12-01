@@ -44,8 +44,7 @@
   // Variant 0 is always the control (original text). Language-aware.
   const EXPERIMENTS = isEn ? {
     'hero_headline': [
-      "Let's talk",
-      'Let\'s talk about the project'
+      "Let's talk"
     ],
     'cta_primary': [
       "Let's talk",
@@ -57,9 +56,8 @@
     ]
   } : {
     'hero_headline': [
-      'Parliamone',
-      'Parliamo del progetto'
-    ],
+      'Parliamone'
+    ], // a single value: no test, the headline stays "Parliamone" (a longer variant did not fit on phones)
     'cta_primary': [
       'Parliamo del progetto',
       'Raccontaci il progetto'
