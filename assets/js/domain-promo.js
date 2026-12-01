@@ -1,5 +1,5 @@
 /* Small, closable notice that tells visitors they can register their domain with TiTech Domains.
-   - Not a full-screen interstitial: a slim card in the bottom-left corner (a slim bar above the chat button on phones).
+   - Not a full-screen interstitial: a slim card in the bottom-left corner (a slim bar next to the chat button on phones, on the same line).
    - Appears once the visitor has been on the page a while or has scrolled, never on the domain, contact and legal pages.
    - Closing it (X, Esc, or using it) hides it for 7 days. It is shown at most once per visit.
    - Italian and English, from <html lang>. No prices, no promises: it only points to the service. */
@@ -42,13 +42,13 @@
 .tdp *{box-sizing:border-box}
 .tdp__ico{flex:none;width:38px;height:38px;border-radius:11px;background:#3358dc;display:flex;align-items:center;justify-content:center}
 .tdp__body{flex:1;min-width:0}
-.tdp__title{margin:0;font-size:14px;line-height:1.25;font-weight:700}
+.tdp__title{margin:0;font-size:14px;line-height:1.25;font-weight:700;text-wrap:balance}
 .tdp__text{margin:2px 0 0;font-size:12.5px;line-height:1.3;color:#b4bdca}
 .tdp__btn{flex:none;display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:#3358dc;color:#fff;font-size:14px;font-weight:700;text-decoration:none}
 .tdp__btn:hover{background:#4268ee}
 .tdp__x{position:absolute;top:50%;right:4px;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#9aa5b4;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .tdp__x:hover{background:rgba(255,255,255,.1);color:#fff}
-@media (max-width:640px){.tdp{left:12px;right:12px;width:auto;bottom:96px;gap:10px;padding:10px 40px 10px 12px}.tdp__ico{display:none}.tdp__text{display:none}.tdp__title{font-size:14px}}
+@media (max-width:640px){.tdp{left:12px;right:84px;width:auto;bottom:14px;min-height:56px;gap:8px;padding:8px 34px 8px 14px}.tdp__ico,.tdp__text{display:none}.tdp__title{font-size:13px;line-height:1.2}.tdp__btn{height:34px;padding:0 12px;font-size:13px}.tdp__x{right:0;width:32px;height:32px}}
 @media (prefers-reduced-motion:reduce){.tdp{transition:opacity .2s ease;transform:none}}
 `;
 
