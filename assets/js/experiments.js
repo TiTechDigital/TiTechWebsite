@@ -97,6 +97,10 @@
       const original = el.textContent;
       if (!el.dataset.expOriginal) el.dataset.expOriginal = original;
       el.textContent = assignment.value;
+      // Big headlines are sized from their character count (--len on the heading): keep it true for the variant,
+      // otherwise a longer variant overflows the screen and is cut off.
+      const sized = el.closest('[style*="--len"]');
+      if (sized) sized.style.setProperty('--len', String(Math.max(assignment.value.length, 4)));
       applied[name] = assignment.variant;
       // Track exposure
       if (window.titechTrack) {
