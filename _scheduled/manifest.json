@@ -1,47 +1,5 @@
 [
   {
-    "day": 22,
-    "pub": "2026-12-01",
-    "slot": "A",
-    "it": {
-      "slug": "crm-aziendale-cos-e-come-aiuta",
-      "title": "CRM aziendale: cos'è e come aiuta a gestire i clienti",
-      "description": "Cos'è un CRM, quando serve a una piccola impresa, cosa deve fare davvero e quando conviene un CRM su misura invece di un foglio Excel o di un software standard.",
-      "section": "Software",
-      "minutes": 7,
-      "card": "Cos'è un CRM, quando serve a una piccola impresa e quando conviene un CRM su misura invece di Excel o di un software standard."
-    },
-    "en": {
-      "slug": "business-crm-what-it-is",
-      "title": "Business CRM: what it is and how it helps manage customers",
-      "description": "What a CRM is, when a small business needs one, what it should really do and when a custom CRM beats a spreadsheet or standard software.",
-      "section": "Software",
-      "minutes": 7,
-      "card": "What a CRM is, when a small business needs one and when a custom CRM beats a spreadsheet or standard software."
-    }
-  },
-  {
-    "day": 7,
-    "pub": "2026-12-01",
-    "slot": "B",
-    "it": {
-      "slug": "sito-web-professionale-che-converte",
-      "title": "Come creare un sito web professionale che trasforma visitatori in clienti",
-      "description": "Cosa rende un sito professionale che converte: messaggio chiaro, una sola azione per pagina, contatti facili, prove di fiducia e velocità. Una checklist pratica.",
-      "section": "Siti web",
-      "minutes": 7,
-      "card": "Messaggio chiaro, una sola azione per pagina, contatti facili, prove di fiducia e velocità: la checklist di un sito che converte."
-    },
-    "en": {
-      "slug": "professional-website-that-converts",
-      "title": "How to build a professional website that turns visitors into customers",
-      "description": "What makes a professional website convert: a clear message, one action per page, easy contact, trust and speed. A practical checklist.",
-      "section": "Websites",
-      "minutes": 7,
-      "card": "A clear message, one action per page, easy contact, proof and speed: the checklist of a website that converts."
-    }
-  },
-  {
     "day": 23,
     "pub": "2026-12-02",
     "slot": "A",
