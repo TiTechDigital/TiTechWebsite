@@ -1,7 +1,7 @@
 /* Small, closable notice that tells visitors they can register their domain with TiTech Domains.
    - Not a full-screen interstitial: a slim card in the bottom-left corner (a slim bar above the chat button on phones).
    - Appears once the visitor has been on the page a while or has scrolled, never on the domain, contact and legal pages.
-   - Closing it (X, Esc, or using it) hides it for 30 days. It is shown at most once per visit.
+   - Closing it (X, Esc, or using it) hides it for 7 days. It is shown at most once per visit.
    - Italian and English, from <html lang>. No prices, no promises: it only points to the service. */
 (() => {
   'use strict';
@@ -12,7 +12,10 @@
   if (SKIP.test(path + '/')) return;
 
   const KEY = 'td-domain-promo';
-  const DAYS = 30;
+  const DAYS = 7;
+  // ?promo=1 in the address: forget that the card was closed and show it after a second (to check it on any device).
+  const forced = /[?&]promo=1(&|$)/.test(location.search);
+  if (forced) { try { localStorage.removeItem(KEY); sessionStorage.removeItem(KEY); } catch (e) { /* ignore */ } }
   try {
     const until = Number(localStorage.getItem(KEY) || 0);
     if (until > Date.now()) return;
@@ -107,5 +110,6 @@
     };
     window.addEventListener('scroll', onScroll, { passive: true });
   };
-  if (document.readyState === 'complete') arm(); else window.addEventListener('load', arm);
+  if (forced) window.setTimeout(show, 1000);
+  else if (document.readyState === 'complete') arm(); else window.addEventListener('load', arm);
 })();
