@@ -1,5 +1,5 @@
-/* Small, closable card that tells visitors they can register their domain with TiTech Domains.
-   - Not a full-screen interstitial: a card in the bottom-left corner (a bottom card on phones), the page stays usable.
+/* Small, closable notice that tells visitors they can register their domain with TiTech Domains.
+   - Not a full-screen interstitial: a slim card in the bottom-left corner (a slim bar above the chat button on phones).
    - Appears once the visitor has been on the page a while or has scrolled, never on the domain, contact and legal pages.
    - Closing it (X, Esc, or using it) hides it for 30 days. It is shown at most once per visit.
    - Italian and English, from <html lang>. No prices, no promises: it only points to the service. */
@@ -20,47 +20,32 @@
   } catch (e) { /* private mode: still show once per page view */ }
 
   const T = lang === 'en' ? {
-    eyebrow: 'New · TiTech Domains',
-    title: 'Your domain, in your name.',
-    text: 'Search for a free name and register it in a few minutes: .it, .com, .eu, .al and more. You pay online and you are the holder.',
-    placeholder: 'e.g. yourcompany',
+    title: 'Register your domain with us',
+    text: 'Find a free name. You are the holder.',
     button: 'Search',
-    more: 'Learn about the service',
     close: 'Close',
-    label: 'Search for a domain',
     shop: 'https://domains.titechdigital.it/en',
-    page: '/en/domains/',
   } : {
-    eyebrow: 'Novità · TiTech Domains',
-    title: 'Il tuo dominio, a tuo nome.',
-    text: 'Cerca un nome libero e registralo in pochi minuti: .it, .com, .eu, .al e altri. Paghi online e il titolare sei tu.',
-    placeholder: 'es. nomeazienda',
+    title: 'Registra il tuo dominio con noi',
+    text: 'Cerca un nome libero. Il titolare sei tu.',
     button: 'Cerca',
-    more: 'Scopri il servizio',
     close: 'Chiudi',
-    label: 'Cerca un dominio',
     shop: 'https://domains.titechdigital.it/it',
-    page: '/domini/',
   };
 
   const css = `
-.tdp{position:fixed;left:16px;bottom:16px;z-index:2147483000;width:min(380px,calc(100vw - 32px));box-sizing:border-box;padding:20px 20px 18px;border-radius:20px;background:#101923;color:#fff;box-shadow:0 18px 48px rgba(8,14,24,.38),0 0 0 1px rgba(255,255,255,.08);font-family:inherit;transform:translateY(24px);opacity:0;transition:transform .45s cubic-bezier(.2,.8,.2,1),opacity .35s ease}
+.tdp{position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:12px;width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:12px 44px 12px 14px;border-radius:16px;background:#101923;color:#fff;box-shadow:0 10px 30px rgba(8,14,24,.3),0 0 0 1px rgba(255,255,255,.08);font-family:inherit;transform:translateY(16px);opacity:0;transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .3s ease}
 .tdp.is-in{transform:none;opacity:1}
 .tdp *{box-sizing:border-box}
-.tdp__eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#9fb4ff}
-.tdp__eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:#3358dc;box-shadow:0 0 0 4px rgba(51,88,220,.28)}
-.tdp__title{margin:0 28px 8px 0;font-size:22px;line-height:1.15;font-weight:800;letter-spacing:-.02em}
-.tdp__text{margin:0 0 14px;font-size:14px;line-height:1.5;color:#c3cbd6}
-.tdp__form{display:flex;gap:8px}
-.tdp__input{flex:1;min-width:0;height:46px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;font:inherit;font-size:16px}
-.tdp__input::placeholder{color:#8e9aab}
-.tdp__input:focus{outline:2px solid #6f8cff;outline-offset:1px}
-.tdp__btn{flex:none;height:46px;padding:0 18px;border:0;border-radius:12px;background:#3358dc;color:#fff;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.tdp__ico{flex:none;width:38px;height:38px;border-radius:11px;background:#3358dc;display:flex;align-items:center;justify-content:center}
+.tdp__body{flex:1;min-width:0}
+.tdp__title{margin:0;font-size:14px;line-height:1.25;font-weight:700}
+.tdp__text{margin:2px 0 0;font-size:12.5px;line-height:1.3;color:#b4bdca}
+.tdp__btn{flex:none;display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;background:#3358dc;color:#fff;font-size:14px;font-weight:700;text-decoration:none}
 .tdp__btn:hover{background:#4268ee}
-.tdp__more{display:inline-block;margin-top:12px;font-size:13px;color:#9fb4ff;text-decoration:underline;text-underline-offset:3px}
-.tdp__x{position:absolute;top:10px;right:10px;width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:#c3cbd6;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.tdp__x{position:absolute;top:50%;right:4px;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#9aa5b4;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .tdp__x:hover{background:rgba(255,255,255,.1);color:#fff}
-@media (max-width:640px){.tdp{left:12px;right:12px;width:auto;bottom:96px;padding:18px 16px 16px}.tdp__title{font-size:20px}}
+@media (max-width:640px){.tdp{left:12px;right:12px;width:auto;bottom:96px;gap:10px;padding:10px 40px 10px 12px}.tdp__ico{display:none}.tdp__text{display:none}.tdp__title{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.tdp{transition:opacity .2s ease;transform:none}}
 `;
 
@@ -92,33 +77,19 @@
 
     card = el('aside', 'tdp');
     card.setAttribute('role', 'complementary');
-    card.setAttribute('aria-label', T.eyebrow);
-    card.appendChild(el('p', 'tdp__eyebrow', T.eyebrow));
-    card.appendChild(el('p', 'tdp__title', T.title));
-    card.appendChild(el('p', 'tdp__text', T.text));
+    card.setAttribute('aria-label', T.title);
 
-    const form = el('form', 'tdp__form'); form.setAttribute('role', 'search');
-    const input = el('input', 'tdp__input'); input.type = 'text'; input.name = 'q'; input.placeholder = T.placeholder; input.setAttribute('aria-label', T.label);
-    input.autocomplete = 'off'; input.autocapitalize = 'none'; input.spellcheck = false; input.maxLength = 60;
-    const btn = el('button', 'tdp__btn', T.button); btn.type = 'submit';
-    form.append(input, btn);
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const q = input.value.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/[^a-z0-9.-]/g, '');
-      remember(); track('search');
-      const url = T.shop + '?utm_source=titechdigital&utm_medium=popup&utm_campaign=domini' + (q ? '&q=' + encodeURIComponent(q) : '');
-      window.location.href = url;
-    });
-    card.appendChild(form);
-
-    const more = el('a', 'tdp__more', T.more); more.href = T.page;
-    more.addEventListener('click', () => { remember(); track('more'); });
-    card.appendChild(more);
-
+    const ico = el('span', 'tdp__ico');
+    ico.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></svg>';
+    const body = el('div', 'tdp__body');
+    body.append(el('p', 'tdp__title', T.title), el('p', 'tdp__text', T.text));
+    const go = el('a', 'tdp__btn', T.button);
+    go.href = T.shop + '?utm_source=titechdigital&utm_medium=popup&utm_campaign=domini';
+    go.addEventListener('click', () => { remember(); track('search'); });
     const x = el('button', 'tdp__x'); x.type = 'button'; x.setAttribute('aria-label', T.close);
-    x.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+    x.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
     x.addEventListener('click', () => hide('dismiss'));
-    card.appendChild(x);
+    card.append(ico, body, go, x);
 
     document.body.appendChild(card);
     requestAnimationFrame(() => requestAnimationFrame(() => card && card.classList.add('is-in')));
