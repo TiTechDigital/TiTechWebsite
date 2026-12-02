@@ -4,7 +4,7 @@
   'use strict';
 
   // Cloudflare Turnstile site key (public). Empty = the captcha is off. To switch it on: paste the key here and set TURNSTILE_SECRET_KEY on Vercel.
-  const TURNSTILE_SITE_KEY = '';
+  const TURNSTILE_SITE_KEY = '0x4AAAAAAAGcg6hQhJ_EGpKHy';
 
   // Loads the Turnstile script once, only if a key is set.
   let turnstileReady = null;
