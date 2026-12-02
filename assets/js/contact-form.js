@@ -3,8 +3,13 @@
 (() => {
   'use strict';
 
-  // Cloudflare Turnstile site key (public). Empty = the captcha is off. To switch it on: paste the key here and set TURNSTILE_SECRET_KEY on Vercel.
-  const TURNSTILE_SITE_KEY = '0x4AAAAAAAGcg6hQhJ_EGpKHy';
+  // Cloudflare Turnstile: the site key is not written in this file. The page asks /api/turnstile, which answers with the key only when both
+  // TURNSTILE_SITE_KEY and TURNSTILE_SECRET_KEY are set on Vercel. No key = the captcha is off and the form works as before.
+  let TURNSTILE_SITE_KEY = '';
+  const configReady = fetch('/api/turnstile', { cache: 'no-store' })
+    .then((r) => (r.ok ? r.json() : {}))
+    .then((j) => { TURNSTILE_SITE_KEY = typeof j.siteKey === 'string' ? j.siteKey : ''; })
+    .catch(() => { TURNSTILE_SITE_KEY = ''; });
 
   // Loads the Turnstile script once, only if a key is set.
   let turnstileReady = null;
@@ -71,7 +76,8 @@
     // Captcha (only when a site key is set): an invisible check that gives one token per submission.
     let captchaToken = '';
     let captchaId = null;
-    if (TURNSTILE_SITE_KEY) {
+    configReady.then(() => {
+      if (!TURNSTILE_SITE_KEY) return;
       const holder = document.createElement('div');
       holder.className = 'contact__captcha';
       if (submitButton && submitButton.parentNode) submitButton.parentNode.insertBefore(holder, submitButton);
@@ -85,7 +91,7 @@
           'error-callback': () => { captchaToken = ''; }
         });
       });
-    }
+    });
 
     // Update status message
     const updateStatus = (message, state = '') => {
@@ -110,6 +116,7 @@
     // Handle form submission
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
+      await configReady; // the captcha setting is known before we decide anything
 
       // Get form data
       const formData = new FormData(form);
