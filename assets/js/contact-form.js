@@ -35,6 +35,7 @@
     // Messages
     const messages = {
       it: {
+        captcha: 'Il controllo di sicurezza non è ancora pronto. Attendi un istante e riprova, oppure scrivi a info@titechdigital.it.',
         sending: 'Invio in corso...',
         success: 'Richiesta ricevuta.',
         error: 'Scrivi a info@titechdigital.it per inviare la richiesta.',
@@ -42,6 +43,7 @@
         invalidEmail: 'Inserisci un indirizzo email valido.'
       },
       en: {
+        captcha: 'The security check is not ready yet. Wait a moment and try again, or email info@titechdigital.it.',
         sending: 'Sending...',
         success: 'Enquiry received.',
         error: 'Email info@titechdigital.it to send your enquiry.',
@@ -142,6 +144,12 @@
       const consent = form.querySelector('input[name="consenso"]');
       if (consent && !consent.checked) {
         updateStatus(msg.invalidEmail, 'error');
+        return;
+      }
+
+      // The captcha is on but no token yet (still loading, blocked, or failed): say so instead of sending a request that will be refused.
+      if (TURNSTILE_SITE_KEY && !captchaToken) {
+        updateStatus(msg.captcha, 'error');
         return;
       }
 
