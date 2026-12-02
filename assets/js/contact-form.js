@@ -3,6 +3,27 @@
 (() => {
   'use strict';
 
+  // Cloudflare Turnstile site key (public). Empty = the captcha is off. To switch it on: paste the key here and set TURNSTILE_SECRET_KEY on Vercel.
+  const TURNSTILE_SITE_KEY = '';
+
+  // Loads the Turnstile script once, only if a key is set.
+  let turnstileReady = null;
+  const loadTurnstile = () => {
+    if (!TURNSTILE_SITE_KEY) return Promise.resolve(false);
+    if (window.turnstile) return Promise.resolve(true);
+    if (!turnstileReady) {
+      turnstileReady = new Promise((resolve) => {
+        const script = document.createElement('script');
+        script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+        script.async = true;
+        script.onload = () => resolve(true);
+        script.onerror = () => resolve(false);
+        document.head.appendChild(script);
+      });
+    }
+    return turnstileReady;
+  };
+
   // Select all contact forms (homepage and dedicated contact pages)
   const forms = document.querySelectorAll('.contact__form, form[data-mailto-form]');
 
@@ -36,6 +57,33 @@
     if (form.dataset.msgInvalid) msg.invalidEmail = form.dataset.msgInvalid;
     if (form.dataset.msgSuccess) msg.success = form.dataset.msgSuccess;
     if (form.dataset.msgError) msg.error = form.dataset.msgError;
+
+    // Bot traps: a hidden field a person never sees, and the time the form has been open.
+    const openedAt = Date.now();
+    const trap = document.createElement('input');
+    trap.type = 'text'; trap.name = 'website'; trap.tabIndex = -1; trap.autocomplete = 'off';
+    trap.setAttribute('aria-hidden', 'true');
+    trap.style.cssText = 'position:absolute;left:-9999px;width:1px;height:1px;opacity:0;';
+    form.appendChild(trap);
+
+    // Captcha (only when a site key is set): an invisible check that gives one token per submission.
+    let captchaToken = '';
+    let captchaId = null;
+    if (TURNSTILE_SITE_KEY) {
+      const holder = document.createElement('div');
+      holder.className = 'contact__captcha';
+      if (submitButton && submitButton.parentNode) submitButton.parentNode.insertBefore(holder, submitButton);
+      else form.appendChild(holder);
+      loadTurnstile().then((ok) => {
+        if (!ok || !window.turnstile) return;
+        captchaId = window.turnstile.render(holder, {
+          sitekey: TURNSTILE_SITE_KEY, action: 'contact', appearance: 'interaction-only', language: language,
+          callback: (token) => { captchaToken = token; },
+          'expired-callback': () => { captchaToken = ''; },
+          'error-callback': () => { captchaToken = ''; }
+        });
+      });
+    }
 
     // Update status message
     const updateStatus = (message, state = '') => {
@@ -123,7 +171,10 @@
         company,
         service,
         language,
-        attribution
+        attribution,
+        website: trap.value,
+        elapsed: Date.now() - openedAt,
+        turnstileToken: captchaToken
       };
 
       try {
@@ -171,6 +222,8 @@
         updateStatus(msg.error, 'error');
 
       } finally {
+        // A captcha token works once: ask for a new one for the next submission
+        if (captchaId !== null && window.turnstile) { captchaToken = ''; window.turnstile.reset(captchaId); }
         // Re-enable submit button
         if (submitButton) {
           submitButton.disabled = false;
