@@ -37,7 +37,7 @@
   };
 
   const css = `
-.tdp{position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;align-items:center;gap:12px;width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:12px 44px 12px 14px;border-radius:16px;background:#101923;color:#fff;box-shadow:0 10px 30px rgba(8,14,24,.3),0 0 0 1px rgba(255,255,255,.08);font-family:inherit;transform:translateY(16px);opacity:0;transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .3s ease}
+.tdp{position:fixed;left:16px;bottom:16px;z-index:2147482900;display:flex;align-items:center;gap:12px;width:min(400px,calc(100vw - 32px));box-sizing:border-box;padding:12px 44px 12px 14px;border-radius:16px;background:#101923;color:#fff;box-shadow:0 10px 30px rgba(8,14,24,.3),0 0 0 1px rgba(255,255,255,.08);font-family:inherit;transform:translateY(16px);opacity:0;transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .3s ease}
 .tdp.is-in{transform:none;opacity:1}
 .tdp *{box-sizing:border-box}
 .tdp__ico{flex:none;width:38px;height:38px;border-radius:11px;background:#3358dc;display:flex;align-items:center;justify-content:center}
