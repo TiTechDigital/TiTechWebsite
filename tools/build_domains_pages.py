@@ -261,7 +261,7 @@ def build(lang):
        'k1u': d['cta_links'][0][0], 'k1l': esc(d['cta_links'][0][1]), 'k2u': d['cta_links'][1][0], 'k2l': esc(d['cta_links'][1][1])}
     out = os.path.join(ROOT, PATH[lang].strip('/'))
     os.makedirs(out, exist_ok=True)
-    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n').write(head + ld + header + main + footer)
+    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n').write(__import__('infra_strip').insert(head + ld + header + main + footer, lang))
     words = len(re.sub(r'<[^>]+>', ' ', main).split())
     print('wrote %s (%d words)' % (PATH[lang], words))
 
