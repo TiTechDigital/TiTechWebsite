@@ -1,47 +1,5 @@
 [
   {
-    "day": 25,
-    "pub": "2026-12-04",
-    "slot": "A",
-    "it": {
-      "slug": "come-scegliere-hosting-sito-web",
-      "title": "Come scegliere un hosting per il proprio sito web",
-      "description": "Hosting condiviso, VPS o gestito? Cosa conta davvero nella scelta di un hosting: velocità, backup, sicurezza, assistenza e intestazione di dominio e accessi.",
-      "section": "Siti web",
-      "minutes": 6,
-      "card": "Hosting condiviso, VPS o gestito? Cosa conta davvero: velocità, backup, sicurezza, assistenza e intestazione di dominio e accessi."
-    },
-    "en": {
-      "slug": "how-to-choose-website-hosting",
-      "title": "How to choose hosting for your website",
-      "description": "Shared, VPS or managed hosting? What really matters when choosing hosting: speed, backups, security, support, and who owns the domain and the logins.",
-      "section": "Websites",
-      "minutes": 6,
-      "card": "Shared, VPS or managed hosting? What really matters: speed, backups, security, support and who owns the domain and logins."
-    }
-  },
-  {
-    "day": 12,
-    "pub": "2026-12-04",
-    "slot": "B",
-    "it": {
-      "slug": "quanto-costa-ecommerce-2026",
-      "title": "Quanto costa realizzare un e-commerce nel 2026?",
-      "description": "Cosa incide sul costo di un e-commerce: piattaforma, prodotti, pagamenti, spedizioni, integrazioni e costi ricorrenti. Fasce indicative e come evitare i costi nascosti.",
-      "section": "E-commerce",
-      "minutes": 8,
-      "card": "Cosa incide sul costo di un e-commerce: piattaforma, prodotti, pagamenti, spedizioni e costi ricorrenti. Fasce indicative e costi nascosti."
-    },
-    "en": {
-      "slug": "ecommerce-cost-2026",
-      "title": "How much does an e-commerce cost in 2026?",
-      "description": "What drives the cost of an e-commerce: platform, products, payments, shipping, integrations and recurring costs. Indicative ranges and how to avoid hidden costs.",
-      "section": "E-commerce",
-      "minutes": 8,
-      "card": "What drives the cost of an e-commerce: platform, products, payments, shipping and recurring costs. Indicative ranges and hidden costs."
-    }
-  },
-  {
     "day": 26,
     "pub": "2026-12-05",
     "slot": "A",
