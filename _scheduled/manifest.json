@@ -1,47 +1,5 @@
 [
   {
-    "day": 26,
-    "pub": "2026-12-05",
-    "slot": "A",
-    "it": {
-      "slug": "quando-rifare-il-sito-web-aziendale",
-      "title": "Quando è il momento di rifare il sito web aziendale?",
-      "description": "I segnali che un sito va rifatto e quelli per cui basta ottimizzarlo, come non perdere le posizioni su Google nel passaggio e quanto tempo e budget servono.",
-      "section": "Siti web",
-      "minutes": 7,
-      "card": "I segnali che un sito va rifatto e quelli per cui basta ottimizzarlo, e come non perdere le posizioni su Google nel passaggio."
-    },
-    "en": {
-      "slug": "when-to-rebuild-business-website",
-      "title": "When is it time to rebuild your business website?",
-      "description": "The signs a website needs rebuilding and those where optimising is enough, how not to lose Google rankings in the switch, and how much time and budget it takes.",
-      "section": "Websites",
-      "minutes": 7,
-      "card": "The signs a website needs rebuilding versus optimising, and how not to lose Google rankings in the switch."
-    }
-  },
-  {
-    "day": 13,
-    "pub": "2026-12-05",
-    "slot": "B",
-    "it": {
-      "slug": "come-vendere-online",
-      "title": "Come vendere online: cosa serve per aprire un negozio digitale",
-      "description": "Cosa serve per vendere online: margine, piattaforma, pagamenti, spedizioni, schede prodotto e farsi trovare. Una guida in sei passi per aprire un negozio digitale.",
-      "section": "E-commerce",
-      "minutes": 8,
-      "card": "Margine, piattaforma, pagamenti, spedizioni, schede prodotto e visibilità: sei passi per aprire un negozio digitale."
-    },
-    "en": {
-      "slug": "how-to-sell-online",
-      "title": "How to sell online: what you need to open a digital store",
-      "description": "What you need to sell online: margin, platform, payments, shipping, product pages and being found. A six-step guide to opening an online store.",
-      "section": "E-commerce",
-      "minutes": 8,
-      "card": "Margin, platform, payments, shipping, product pages and visibility: six steps to open an online store."
-    }
-  },
-  {
     "day": 27,
     "pub": "2026-12-06",
     "slot": "A",
