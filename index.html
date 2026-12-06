@@ -27,6 +27,7 @@
 <link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/">
 <link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/">
 <link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/">
+<link rel="alternate" hreflang="sq-AL" href="https://www.titech.al/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
@@ -233,6 +234,10 @@ textarea.m-field { min-height: 112px; resize: vertical; }
   #navigation .menu__lang:hover { background: color-mix(in srgb, var(--color-2) 10%, transparent); }
 }
 #navigation .nav__menu { display: none; margin-left: auto; }
+/* sq-link */
+#navigation .nav__lang + .nav__lang { margin-left: 0; }
+@media (max-width: 380px) { #navigation .nav__lang + .nav__lang { display: none; } }
+
 #navigation .menu { position: fixed; inset: 0; z-index: 50; display: grid; grid-template-rows: auto 1fr auto; padding: 14px var(--space-1) 32px; background: var(--color-1); color: var(--color-2); overflow-y: auto; }
 #navigation .menu[hidden] { display: none; }
 #navigation .menu__top { display: flex; justify-content: flex-end; }
@@ -825,11 +830,11 @@ textarea.m-field { min-height: 112px; resize: vertical; }
       <li><a class="m-link-2" href="/blog/">Blog</a></li>
     </ul>
   </nav>
-  <a class="nav__lang" href="/en/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">EN</a>
+  <a class="nav__lang" href="/en/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">EN</a><a class="nav__lang" href="https://www.titech.al/" hreflang="sq" lang="sq" aria-label="Passa alla versione albanese">SQ</a>
   <a class="m-btn nav__cta" href="/contatti/"><span class="m-btn__label" data-exp="cta_primary">Parliamone</span></a>
   <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
   <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
-    <div class="menu__top"><a class="menu__brand" href="#hero" aria-label="TiTech Digital, torna all'inizio"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a><a class="menu__lang" href="/en/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">English</a><button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button></div>
+    <div class="menu__top"><a class="menu__brand" href="#hero" aria-label="TiTech Digital, torna all'inizio"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a><a class="menu__lang" href="/en/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">English</a><a class="menu__lang" href="https://www.titech.al/" hreflang="sq" lang="sq" aria-label="Passa alla versione albanese">Shqip</a><button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button></div>
     <ul class="menu__list">
       <li><a href="/servizi/">Servizi<span class="m-dot" aria-hidden="true"></span></a></li>
       <li><a href="/servizi/automazioni-ai/">Automazione AI<span class="m-dot" aria-hidden="true"></span></a></li>
