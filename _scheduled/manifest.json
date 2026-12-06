@@ -1,47 +1,5 @@
 [
   {
-    "day": 27,
-    "pub": "2026-12-06",
-    "slot": "A",
-    "it": {
-      "slug": "sito-web-lento-come-velocizzarlo",
-      "title": "Sito web lento: come migliorare velocità e prestazioni",
-      "description": "Perché un sito è lento e come velocizzarlo: immagini, script, hosting e Core Web Vitals spiegati semplice. Come misurare e cosa correggere per primo.",
-      "section": "Siti web",
-      "minutes": 7,
-      "card": "Perché un sito è lento e come velocizzarlo: immagini, script, hosting e Core Web Vitals spiegati semplice, e cosa correggere per primo."
-    },
-    "en": {
-      "slug": "slow-website-how-to-speed-up",
-      "title": "Slow website: how to improve speed and performance",
-      "description": "Why a website is slow and how to speed it up: images, scripts, hosting and Core Web Vitals explained simply. How to measure and what to fix first.",
-      "section": "Websites",
-      "minutes": 7,
-      "card": "Why a website is slow and how to speed it up: images, scripts, hosting and Core Web Vitals, and what to fix first."
-    }
-  },
-  {
-    "day": 14,
-    "pub": "2026-12-06",
-    "slot": "B",
-    "it": {
-      "slug": "seo-locale-clienti-nella-tua-citta",
-      "title": "SEO locale: come trovare clienti nella propria città su Google",
-      "description": "La SEO locale in pratica: scheda Google, sito, recensioni e dati coerenti per comparire nelle ricerche con la città. Cosa fare, cosa evitare e come misurare.",
-      "section": "SEO",
-      "minutes": 8,
-      "card": "La SEO locale in pratica: scheda Google, sito, recensioni e dati coerenti per comparire nelle ricerche con la città."
-    },
-    "en": {
-      "slug": "local-seo-guide",
-      "title": "Local SEO: how to get customers in your own city on Google",
-      "description": "Local SEO in practice: Google profile, website, reviews and consistent details to appear in searches with the city. What to do, what to avoid, how to measure.",
-      "section": "SEO",
-      "minutes": 8,
-      "card": "Local SEO in practice: Google profile, website, reviews and consistent details to appear in searches with the city."
-    }
-  },
-  {
     "day": 28,
     "pub": "2026-12-07",
     "slot": "A",
