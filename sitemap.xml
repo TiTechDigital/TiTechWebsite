@@ -1025,4 +1025,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/local-seo-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/seo-locale-clienti-nella-tua-citta/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/stokka/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/stokka/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/stokka/sicurezza/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/sicurezza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/sicurezza/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/stokka/security/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/sicurezza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/sicurezza/"/>
+  </url>
 </urlset>

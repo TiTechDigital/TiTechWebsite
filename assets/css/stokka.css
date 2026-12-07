@@ -1,0 +1,65 @@
+.stokka-hero {
+  display: grid;
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+}
+
+.stokka-hero__copy {
+  display: grid;
+  gap: clamp(18px, 2.2vw, 26px);
+}
+
+.stokka-page .tiles {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 272px), 1fr));
+}
+
+.stokka-hero .head__title {
+  font-size: clamp(46px, 8vw, 112px);
+}
+
+.stokka-mark {
+  display: grid;
+  min-height: clamp(180px, 25vw, 340px);
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 50% 70%, #1a3265, #101923 75%);
+}
+
+.stokka-mark img {
+  width: clamp(68px, 11vw, 136px);
+  height: auto;
+  border-radius: 20%;
+}
+
+.stokka-evidence {
+  display: grid;
+  gap: 20px;
+}
+
+.stokka-evidence .tile {
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: 14px;
+}
+
+.stokka-evidence .tile > * {
+  grid-column: 1;
+}
+
+.stokka-evidence img {
+  width: 96px;
+  height: auto;
+}
+
+.stokka-evidence a {
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+
+@media (min-width: 760px) {
+  .stokka-hero { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .stokka-evidence { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
