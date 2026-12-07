@@ -1109,4 +1109,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/stokka-wms-security-csa-star/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/sicurezza-stokka-wms-csa-star/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/wms-magazzino-cose-come-scegliere/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/wms-magazzino-cose-come-scegliere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-management-system-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/wms-magazzino-cose-come-scegliere/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/warehouse-management-system-selection-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/wms-magazzino-cose-come-scegliere/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-management-system-selection-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/wms-magazzino-cose-come-scegliere/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/inventario-ciclico-magazzino/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/inventario-ciclico-magazzino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-cycle-counting-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/inventario-ciclico-magazzino/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/warehouse-cycle-counting-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/inventario-ciclico-magazzino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-cycle-counting-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/inventario-ciclico-magazzino/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/tracciabilita-lotti-magazzino/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/tracciabilita-lotti-magazzino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-lot-traceability-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/tracciabilita-lotti-magazzino/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/warehouse-lot-traceability-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/tracciabilita-lotti-magazzino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-lot-traceability-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/tracciabilita-lotti-magazzino/"/>
+  </url>
 </urlset>
