@@ -1053,4 +1053,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/security/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/sicurezza/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/quanto-costa-manutenzione-sito-web/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/quanto-costa-manutenzione-sito-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-maintenance-cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/quanto-costa-manutenzione-sito-web/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/website-maintenance-cost/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/quanto-costa-manutenzione-sito-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-maintenance-cost/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/quanto-costa-manutenzione-sito-web/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/migliorare-posizionamento-google/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/migliorare-posizionamento-google/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/improve-google-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/migliorare-posizionamento-google/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/improve-google-ranking/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/migliorare-posizionamento-google/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/improve-google-ranking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/migliorare-posizionamento-google/"/>
+  </url>
 </urlset>

@@ -1,47 +1,5 @@
 [
   {
-    "day": 28,
-    "pub": "2026-12-07",
-    "slot": "A",
-    "it": {
-      "slug": "quanto-costa-manutenzione-sito-web",
-      "title": "Quanto costa la manutenzione di un sito web?",
-      "description": "Quanto costa mantenere un sito web ogni anno: voci incluse, cosa fa cambiare il canone, come confrontare due offerte e cosa chiedere prima di firmare.",
-      "section": "Costi e preventivi",
-      "minutes": 6,
-      "card": "Quanto costa mantenere un sito ogni anno: cosa include il canone, cosa lo fa variare e come confrontare due offerte."
-    },
-    "en": {
-      "slug": "website-maintenance-cost",
-      "title": "How much does website maintenance cost?",
-      "description": "How much it costs to maintain a website each year: what is included, what changes the fee, how to compare two offers and what to ask before signing.",
-      "section": "Cost and quotes",
-      "minutes": 6,
-      "card": "How much it costs to maintain a website each year: what the fee includes, what makes it vary and how to compare two offers."
-    }
-  },
-  {
-    "day": 15,
-    "pub": "2026-12-07",
-    "slot": "B",
-    "it": {
-      "slug": "migliorare-posizionamento-google",
-      "title": "Come migliorare il posizionamento di un sito web su Google",
-      "description": "Come migliorare il posizionamento di un sito su Google: SEO tecnica, contenuti, intento di ricerca, velocità e collegamenti. Cosa fare per primo e cosa non fare.",
-      "section": "SEO",
-      "minutes": 8,
-      "card": "SEO tecnica, contenuti, intento di ricerca, velocità e collegamenti: come migliorare il posizionamento di un sito su Google."
-    },
-    "en": {
-      "slug": "improve-google-ranking",
-      "title": "How to improve a website's ranking on Google",
-      "description": "How to improve a site's ranking on Google: technical SEO, content, search intent, speed and links. What to do first and what not to do.",
-      "section": "SEO",
-      "minutes": 8,
-      "card": "Technical SEO, content, search intent, speed and links: how to improve a website's ranking on Google."
-    }
-  },
-  {
     "day": 29,
     "pub": "2026-12-08",
     "slot": "A",
