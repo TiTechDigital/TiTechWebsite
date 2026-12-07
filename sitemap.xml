@@ -1151,4 +1151,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-lot-traceability-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/tracciabilita-lotti-magazzino/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/picking-magazzino-metodi-kpi/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/picking-magazzino-metodi-kpi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-picking-methods-kpis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/picking-magazzino-metodi-kpi/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/warehouse-picking-methods-kpis/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/picking-magazzino-metodi-kpi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/warehouse-picking-methods-kpis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/picking-magazzino-metodi-kpi/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/integrazione-wms-erp/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/integrazione-wms-erp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/wms-erp-integration-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/integrazione-wms-erp/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/wms-erp-integration-guide/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/integrazione-wms-erp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/wms-erp-integration-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/integrazione-wms-erp/"/>
+  </url>
 </urlset>
