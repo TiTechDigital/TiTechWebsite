@@ -1,47 +1,5 @@
 [
   {
-    "day": 29,
-    "pub": "2026-12-08",
-    "slot": "A",
-    "it": {
-      "slug": "software-su-misura-o-standard",
-      "title": "Software su misura o software standard: quale scegliere?",
-      "description": "Software su misura o standard? Un confronto su costo totale, adattamento, tempi, integrazioni, proprietà e manutenzione, con una guida per scegliere.",
-      "section": "Software",
-      "minutes": 7,
-      "card": "Software su misura o standard? Confronto su costo totale, adattamento, tempi, integrazioni, proprietà e manutenzione."
-    },
-    "en": {
-      "slug": "custom-or-off-the-shelf-software",
-      "title": "Custom software or off-the-shelf software: which should you choose?",
-      "description": "Custom or off-the-shelf software? A comparison on total cost, fit, timing, integrations, ownership and maintenance, with a guide to choosing.",
-      "section": "Software",
-      "minutes": 7,
-      "card": "Custom or off-the-shelf software? A comparison on total cost, fit, timing, integrations, ownership and maintenance."
-    }
-  },
-  {
-    "day": 16,
-    "pub": "2026-12-08",
-    "slot": "B",
-    "it": {
-      "slug": "sito-web-non-riceve-visite",
-      "title": "Perché il tuo sito web non riceve visite? 8 errori da evitare",
-      "description": "Otto motivi per cui un sito non riceve visite: non indicizzato, parole chiave sbagliate, contenuti vuoti, lento, nessuna scheda Google e altri. Come verificarli.",
-      "section": "SEO",
-      "minutes": 7,
-      "card": "Otto motivi per cui un sito non riceve visite: non indicizzato, parole chiave sbagliate, contenuti vuoti, lento, nessuna scheda Google e altri."
-    },
-    "en": {
-      "slug": "website-not-getting-visits",
-      "title": "Why is your website getting no visits? 8 mistakes to avoid",
-      "description": "Eight reasons a website gets no visits: not indexed, wrong keywords, empty content, slow, no Google profile and more. How to check each one.",
-      "section": "SEO",
-      "minutes": 7,
-      "card": "Eight reasons a website gets no visits: not indexed, wrong keywords, empty content, slow, no Google profile and more."
-    }
-  },
-  {
     "day": 30,
     "pub": "2026-12-09",
     "slot": "A",

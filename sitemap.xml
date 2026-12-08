@@ -1179,4 +1179,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/wms-erp-integration-guide/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/integrazione-wms-erp/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/software-su-misura-o-standard/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/software-su-misura-o-standard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/custom-or-off-the-shelf-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/software-su-misura-o-standard/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/custom-or-off-the-shelf-software/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/software-su-misura-o-standard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/custom-or-off-the-shelf-software/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/software-su-misura-o-standard/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/sito-web-non-riceve-visite/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/sito-web-non-riceve-visite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-not-getting-visits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/sito-web-non-riceve-visite/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/website-not-getting-visits/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/sito-web-non-riceve-visite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/website-not-getting-visits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/sito-web-non-riceve-visite/"/>
+  </url>
 </urlset>
