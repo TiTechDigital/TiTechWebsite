@@ -105,15 +105,15 @@ modo per saltarla: senza verifica la scheda non compare su Maps.
 
 ## Valutazione mostrata sul sito
 
-La riga "★ 5,0 su Google · 3 recensioni" nel footer di ogni pagina, e
+La riga "★ 5,0 su Google · 4 recensioni" nel footer di ogni pagina, e
 `aggregateRating` nei dati strutturati di home e `/novara/`, vengono dallo
 stesso comando, con i numeri **identici a quelli del profilo Google**:
 
 ```
-python tools/set_rating.py 5.0 3     # valutazione media e numero di recensioni
+python tools/set_rating.py 5.0 4     # valutazione media e numero di recensioni
 python tools/set_rating.py off       # toglie la riga e il codice
 ```
 
-Va rieseguito a mano quando i numeri del profilo cambiano. Google non mostra le
+Si aggiorna da solo ogni lunedì con `.github/workflows/sync-rating.yml` (legge il profilo con le Places API; servono i secret `GOOGLE_PLACES_API_KEY` e `GOOGLE_PLACE_ID`). Si può anche rieseguire a mano. Google non mostra le
 stelle nei risultati normali per le recensioni che un'azienda dà di sé stessa:
 le stelle che contano sono quelle della scheda Google (mappa e riquadro).
