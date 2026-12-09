@@ -333,6 +333,12 @@ def audit_page(p):
 # Italian-only by design: local landing pages and the case study have no English
 # twin, and must not pretend to have one (hreflang would point at a missing page).
 ITALIAN_ONLY = {
+    'stokka/wms-novara/index.html',
+    'blog/logistica-novara-magazzino-area-industriale/index.html',
+    'blog/software-magazzino-novara-sviluppatore-o-rivenditore/index.html',
+    'blog/wms-operatori-logistici-conto-terzi-novara/index.html',
+    'blog/gestionale-magazzino-aziende-manifatturiere-novarese/index.html',
+    'blog/da-excel-a-wms-quando-passare/index.html',
     'novara/index.html', 'vercelli/index.html', 'como/index.html', 'milano/index.html',
     'blog/case-study-sartoria-novara/index.html',
     'blog/sito-web-aziende-agroalimentari/index.html',
