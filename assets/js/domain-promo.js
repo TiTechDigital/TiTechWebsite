@@ -1,5 +1,5 @@
 /* Small, closable notice that tells visitors they can register their domain with TiTech Domains.
-   - Not a full-screen interstitial: a slim card in the bottom-left corner (a slim bar next to the chat button on phones, on the same line).
+   - Not a full-screen interstitial: a slim card in the bottom-left corner (a slim bar on phones, placed above the WhatsApp/call bar when that bar is showing).
    - Appears once the visitor has been on the page a while or has scrolled, never on the domain, contact and legal pages.
    - Closing it (X, Esc, or using it) hides it for 7 days. It is shown at most once per visit.
    - Italian and English, from <html lang>. No prices, no promises: it only points to the service. */
@@ -49,6 +49,7 @@
 .tdp__x{position:absolute;top:50%;right:4px;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#9aa5b4;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .tdp__x:hover{background:rgba(255,255,255,.1);color:#fff}
 @media (max-width:640px){.tdp{left:12px;right:84px;width:auto;bottom:14px;min-height:56px;gap:8px;padding:8px 34px 8px 14px}.tdp__ico,.tdp__text{display:none}.tdp__title{font-size:13px;line-height:1.2}.tdp__btn{height:34px;padding:0 12px;font-size:13px}.tdp__x{right:0;width:32px;height:32px}}
+@media (max-width:959px){html.mbar-on .tdp{left:12px;right:12px;width:auto;bottom:76px}}
 @media (prefers-reduced-motion:reduce){.tdp{transition:opacity .2s ease;transform:none}}
 `;
 
