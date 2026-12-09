@@ -453,6 +453,77 @@ put('artisan', 'novara', "fornitori per imprese di zona",
     [("La vicinanza è un vantaggio.", "Dillo."), ("Chi cerca è un tecnico.", "Dati e foto vere."), ("Preventivo con allegati.", "Meno telefonate.")])
 
 
+# Extra sections for the Novara pages: a page-by-page structure and the mistakes seen most often.
+# Written for each sector, with no local facts or clients claimed.
+NOVARA_EXTRA = {
+    'vet': (
+        ("Struttura del sito, pagina per pagina", "Cinque pagine bastano, se ognuna risponde a una domanda precisa del proprietario.",
+         checks([("Home", "Numero cliccabile, orari di oggi, cosa fare in caso di urgenza e un pulsante per prenotare. Niente slideshow."),
+                 ("Servizi", "Visite, vaccinazioni, chirurgia, diagnostica: una riga ciascuno su cosa comprende e quando serve, senza prezzi inventati."),
+                 ("Prima visita", "Cosa portare (libretto, esami già fatti), quanto dura, come portare un animale agitato o un gatto in trasportino."),
+                 ("Il team", "Nome, titolo e foto di ogni veterinario, e le specie seguite."),
+                 ("Contatti e urgenze", "Mappa, parcheggio, accesso per animali grandi e cosa succede fuori orario: a chi telefonare.")])),
+        ("Errori che si vedono più spesso", "Quasi sempre riguardano le informazioni urgenti, non il design.",
+         checks([("Orari diversi su sito e scheda Google", "Chi trova due orari diversi sceglie un altro ambulatorio."),
+                 ("Il numero non è cliccabile", "Da telefono, in un momento di apprensione, ogni passaggio in più è un cliente perso."),
+                 ("Consigli clinici online", "Meglio spiegare come si lavora che dare indicazioni di cura a distanza."),
+                 ("Foto d'archivio al posto dell'ambulatorio", "Chi porta un animale vuole vedere dove entrerà.")])),
+    ),
+    'auto': (
+        ("Struttura del sito, pagina per pagina", "Chi cerca un'officina vuole sapere in fretta se fate il suo lavoro e quando può portare l'auto.",
+         checks([("Home", "Cosa fate in una riga, orari, telefono cliccabile e un pulsante WhatsApp per mandare foto del problema."),
+                 ("Servizi", "Tagliando, freni, gomme, climatizzatore, diagnosi elettronica, carrozzeria: una voce per ciascuno, con cosa comprende."),
+                 ("Preventivo", "Un modulo che chiede marca, modello, anno, targa e una foto del danno o della spia accesa."),
+                 ("Auto sostitutiva e tempi", "Se la offrite, come funziona; tempi tipici dei lavori più comuni, senza promesse che non potete mantenere."),
+                 ("Chi siamo e dove siamo", "Foto vere dell'officina e dei meccanici, mappa e parcheggio.")])),
+        ("Errori che si vedono più spesso", "Di solito il sito promette tutto e non permette di fare la cosa più semplice: chiedere un prezzo.",
+         checks([("Nessun modo di chiedere un preventivo", "Senza modulo o WhatsApp, il cliente passa al concorrente che risponde."),
+                 ("Elenco di marche senza dire cosa si fa", "Meglio dire quali lavori fate e su quali veicoli."),
+                 ("Recensioni solo sul sito", "Le recensioni che pesano sono quelle della scheda Google."),
+                 ("Orari di ritiro poco chiari", "Chi lavora deve sapere quando può lasciare e riprendere l'auto.")])),
+    ),
+    'tech': (
+        ("Struttura del sito, pagina per pagina", "Uno studio tecnico si sceglie dopo aver visto cosa ha fatto e come lavora.",
+         checks([("Home", "Che cosa fate, per chi, in che zona, e come chiedere un primo incontro."),
+                 ("Servizi", "Pratiche edilizie, progetto, direzione lavori, catasto, certificazioni: cosa comprende ogni servizio e cosa serve da parte del cliente."),
+                 ("Progetti", "Pochi lavori scelti, raccontati con il problema di partenza, la soluzione e il risultato, con il consenso dei committenti."),
+                 ("Come si lavora", "Primo incontro, sopralluogo, preventivo scritto, fasi e tempi tipici delle pratiche."),
+                 ("Contatti", "Studio, orari di ricevimento, modulo con allegati e riferimento del professionista.")])),
+        ("Errori che si vedono più spesso", "Gli studi tecnici tendono a nascondersi dietro l'elenco delle competenze.",
+         checks([("Solo elenco di competenze", "Il cliente vuole capire che lavoro farete per lui, non leggere un curriculum."),
+                 ("Progetti senza contesto", "Una foto senza spiegazione non dice cosa avete fatto."),
+                 ("Tempi delle pratiche non spiegati", "Dire quanto durano di solito le pratiche riduce le telefonate di sollecito."),
+                 ("Promesse sul risultato", "Le regole dell'Ordine valgono anche online: verificale prima di pubblicare.")])),
+    ),
+    'artisan': (
+        ("Struttura del sito, pagina per pagina", "Per un fornitore tecnico il sito è un catalogo di competenze, non una vetrina.",
+         checks([("Home", "Che lavorazioni fate, per quali settori e come chiedere un preventivo."),
+                 ("Lavorazioni", "Una pagina per ciascuna: materiali, dimensioni massime, tolleranze, quantità minime."),
+                 ("Azienda e officina", "Foto vere dei reparti e delle macchine, anni di attività, certificazioni se le avete."),
+                 ("Preventivo", "Un modulo che accetta disegni e foto e chiede quantità e tempi desiderati."),
+                 ("Contatti", "Referente tecnico, telefono, come venire a vedere l'azienda.")])),
+        ("Errori che si vedono più spesso", "Il rischio è parlare come tutti gli altri, senza dire cosa sapete fare davvero.",
+         checks([("Parole generiche come qualità e tradizione", "Contano materiali, macchine, tempi e dati."),
+                 ("Nessun modo di inviare un disegno", "Per il cliente tecnico è il primo passo: senza, chiama un altro."),
+                 ("Foto di catalogo del fornitore di macchine", "Meglio una foto vera, anche semplice, dei vostri reparti."),
+                 ("Aziende clienti citate senza permesso", "Mostrate il lavoro, non il nome, se non avete il consenso.")])),
+    ),
+    'creative': (
+        ("Struttura del sito, pagina per pagina", "Un fotografo o un wedding planner si sceglie per lo stile e per come lavora.",
+         checks([("Home", "Poche foto scelte, una riga su cosa fate e il modo più semplice per scrivervi."),
+                 ("Portfolio", "Pochi lavori, ciascuno raccontato: luogo, tipo di evento, cosa è stato fatto."),
+                 ("Servizi e come funziona", "Pacchetti o servizi, cosa comprendono, come si prenota la data e cosa succede dopo."),
+                 ("Chi siete", "Una foto e due righe vere su di voi: chi vi sceglie sceglie una persona."),
+                 ("Contatti e preventivo", "Un modulo che chiede data, luogo e tipo di servizio, e una risposta in tempi dichiarati.")])),
+        ("Errori che si vedono più spesso", "Il problema più comune è la quantità: troppe foto, poche informazioni.",
+         checks([("Cento foto senza una storia", "Meglio dieci lavori raccontati bene."),
+                 ("Nessuna indicazione di prezzo o di come si calcola", "Chi non capisce da dove si parte spesso non scrive."),
+                 ("Foto pesanti che rallentano la pagina", "Da telefono, una galleria lenta fa chiudere la pagina."),
+                 ("Date disponibili non aggiornate", "Scrivete come si controlla la disponibilità, anche solo con un messaggio.")])),
+    ),
+}
+
+
 def build_articles():
     out = []
     for sector, info in SECTOR.items():
@@ -478,6 +549,9 @@ def build_articles():
                  ["<p>%s</p>" % c_text,
                   "<p>La scheda Google di %s è il primo punto di contatto: orari, foto vere e recensioni di clienti reali, senza incentivi.</p>" % info['label']]),
             ]
+            if city == 'novara' and sector in NOVARA_EXTRA:
+                for k, (h, lead_, body_) in zip(('struttura', 'errori'), NOVARA_EXTRA[sector]):
+                    sections.insert(2 if k == 'struttura' else 3, (k, h, lead_, body_))
             faq = d['faq'] + [('Quanto costa un sito per questa attività?',
                                "Dipende dal perimetro, non dalla città: fasce e metodo sono nella " + a('/blog/quanto-costa-sito-web-italia-2026/', 'guida ai costi') + ".")]
             related = [
@@ -485,6 +559,13 @@ def build_articles():
                 ('/%s/' % city, 'Siti web a %s' % name, 'Come lavoriamo con le attività di %s.' % name),
                 ('/blog/%s/' % sib_slug, 'Lo stesso settore a %s' % CITY[nxt], 'Cosa cambia in un\'altra città.'),
             ]
+            for c2 in CITIES:
+                if c2 not in (city, nxt):
+                    related.append(('/blog/sito-web-%s-%s/' % (info['slug'], c2), 'Lo stesso settore a %s' % CITY[c2], 'Cosa cambia in un\'altra città.'))
+            keys = list(SECTOR)
+            for off in (1, 2):
+                o = SECTOR[keys[(keys.index(sector) + off) % len(keys)]]
+                related.append(('/blog/sito-web-%s-%s/' % (o['slug'], city), 'Sito web per %s a %s' % (o['label'], name), 'Un altro settore nella stessa città.'))
             x = art(slug, title, desc, 6, 'sito web %s %s, %s %s, %s' % (info['kw'], city, info['kw'], city, info['label']),
                     'sito web %s %s' % (info['kw'], city), d['lead'], [(t, s) for t, s in d['tk']], sections, faq, related,
                     'Parliamo della tua attività a %s' % name, "Raccontaci cosa fai e come ti trovano i clienti oggi: ti rispondiamo con una prima valutazione.",
