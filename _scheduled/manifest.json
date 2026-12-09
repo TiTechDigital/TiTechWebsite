@@ -1,47 +1,5 @@
 [
   {
-    "day": 30,
-    "pub": "2026-12-09",
-    "slot": "A",
-    "it": {
-      "slug": "sito-web-attivita-locale-novara",
-      "title": "Come creare un sito web per un'attività locale a Novara",
-      "description": "Cosa serve al sito di un'attività di Novara per farsi trovare: pagine, zone, scheda Google e recensioni. Una guida pratica, con un esempio reale del territorio.",
-      "section": "SEO locale",
-      "minutes": 7,
-      "card": "Cosa serve al sito di un'attività di Novara per farsi trovare: pagine, zone, scheda Google e recensioni, con un esempio reale."
-    },
-    "en": {
-      "slug": "website-local-business-novara",
-      "title": "How to build a website for a local business in Novara",
-      "description": "What a Novara business's website needs to be found: pages, areas, Google profile and reviews. A practical guide, with a real local example.",
-      "section": "Local SEO",
-      "minutes": 7,
-      "card": "What a Novara business's website needs to be found: pages, areas, Google profile and reviews, with a real local example."
-    }
-  },
-  {
-    "day": 17,
-    "pub": "2026-12-09",
-    "slot": "B",
-    "it": {
-      "slug": "quanto-tempo-per-posizionarsi-su-google",
-      "title": "Quanto tempo serve per posizionarsi su Google?",
-      "description": "Quanto tempo serve per comparire su Google? Dipende da concorrenza, età del sito e lavoro fatto. Cosa aspettarsi, segnali di progresso e perché nessuno può garantire.",
-      "section": "SEO",
-      "minutes": 6,
-      "card": "Quanto serve per comparire su Google? Dipende da concorrenza, età del sito e lavoro fatto: cosa aspettarsi e perché nessuno può garantire."
-    },
-    "en": {
-      "slug": "how-long-to-rank-on-google",
-      "title": "How long does it take to rank on Google?",
-      "description": "How long to appear on Google? It depends on competition, site age and work done. What to expect, signs of progress and why nobody can guarantee a time.",
-      "section": "SEO",
-      "minutes": 6,
-      "card": "How long to appear on Google? It depends on competition, site age and work done: what to expect and why nobody can guarantee."
-    }
-  },
-  {
     "day": 31,
     "pub": "2026-12-10",
     "slot": "A",
