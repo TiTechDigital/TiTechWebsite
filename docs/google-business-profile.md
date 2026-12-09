@@ -114,6 +114,6 @@ python tools/set_rating.py 5.0 4     # valutazione media e numero di recensioni
 python tools/set_rating.py off       # toglie la riga e il codice
 ```
 
-Si aggiorna da solo ogni lunedì con `.github/workflows/sync-rating.yml` (legge il profilo con le Places API; servono i secret `GOOGLE_PLACES_API_KEY` e `GOOGLE_PLACE_ID`). Si può anche rieseguire a mano. Google non mostra le
+Si aggiorna da solo ogni mattina con `.github/workflows/sync-rating.yml` (legge il profilo con le Places API; servono i secret `GOOGLE_PLACES_API_KEY` e `GOOGLE_PLACE_ID`). Si può anche rieseguire a mano. Google non mostra le
 stelle nei risultati normali per le recensioni che un'azienda dà di sé stessa:
 le stelle che contano sono quelle della scheda Google (mappa e riquadro).

@@ -1,11 +1,11 @@
 name: Sync Google rating
 
-# Weekly: read rating and review count from the Google Business Profile and update the
+# Daily: read rating and review count from the Google Business Profile and update the
 # footer line and aggregateRating (tools/sync_rating.py). Needs the secrets
 # GOOGLE_PLACES_API_KEY and GOOGLE_PLACE_ID.
 on:
   schedule:
-    - cron: '0 6 * * 1'
+    - cron: '30 5 * * *'
   workflow_dispatch:
 
 permissions:
