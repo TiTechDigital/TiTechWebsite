@@ -68,3 +68,22 @@
 .stokka-page #csa-star-documents {
   scroll-margin-top: 100px;
 }
+
+/* Prova Stokka dal vivo: video + script reale */
+.live-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.live-nav a { display: inline-block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
+.live-case { display: grid; gap: 20px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; padding-block: clamp(28px, 4vw, 56px); border-top: 1px solid var(--line); }
+.live-case__media { position: sticky; top: 16px; display: grid; gap: 10px; }
+.live-case__media video { width: 100%; height: auto; max-height: 70vh; border: 1px solid var(--line); border-radius: 14px; background: #0b1220; object-fit: contain; }
+.live-case--phone .live-case__media video { max-width: 280px; margin-inline: auto; }
+.live-ctrl { display: flex; flex-wrap: wrap; gap: 8px; }
+.live-ctrl button { cursor: pointer; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: inherit; font: inherit; }
+.live-ctrl button[aria-pressed="true"] { background: #2563eb; border-color: #2563eb; color: #fff; }
+.live-steps { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.live-code { margin: 0; overflow: auto; max-height: 440px; padding: 14px 0; border: 1px solid var(--line); border-radius: 12px; background: #0b1220; color: #dbe4f3; font: 12.5px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.live-code .ln { display: block; padding: 0 14px; white-space: pre; border-left: 3px solid transparent; }
+.live-code .ln.is-on { background: rgba(37, 99, 235, .28); border-left-color: #60a5fa; }
+.live-code .ln.is-done { opacity: .55; }
+.live-note { font-size: 13px; opacity: .75; }
+@media (max-width: 860px) { .live-case { grid-template-columns: 1fr; } .live-case__media { position: static; } }
+.live-case__text h3 { margin-top: 24px; margin-bottom: 8px; } .live-case__text .m-text { margin-bottom: 12px; }
