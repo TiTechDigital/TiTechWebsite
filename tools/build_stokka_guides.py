@@ -60,7 +60,7 @@ ARTICLES = [
         ],
         'faq': [
             ("Cosa significa WMS?", "Warehouse Management System, in italiano sistema di gestione del magazzino."),
-            ("Un WMS è un software cloud?", "Può esserlo o essere installato sui server dell'azienda. Stokka è un servizio cloud."),
+            ("Un WMS è un software cloud?", "Può esserlo o essere installato sui server dell'azienda. Stokka è offerto di norma come servizio cloud; l'installazione sui server del cliente si valuta su richiesta."),
             ("Qual è la differenza tra WMS e ERP?", "L'ERP gestisce ordini, prezzi e contabilità; il WMS gestisce il magazzino fisico e il lavoro degli operatori."),
         ],
         'related': [
@@ -99,7 +99,7 @@ ARTICLES = [
             ('modelli', 'Abbonamento o licenza',
              "Due modelli, due modi di fare il conto.",
              ["<p>Con l'<strong>abbonamento</strong> (software come servizio) paghi un canone ricorrente e non gestisci server né aggiornamenti. Con la <strong>licenza</strong> acquisti il diritto d'uso e di solito paghi un canone annuo di manutenzione; spesso c'è un server da installare e mantenere. Per confrontarli conta il costo su più anni, comprese le voci che il modello lascia a te.</p>",
-              "<p>Stokka è un servizio cloud: non c'è un server da gestire e gli aggiornamenti sono compresi nel servizio.</p>"]),
+              "<p>Stokka è offerto di norma come servizio cloud: non c'è un server da gestire e gli aggiornamenti sono compresi nel servizio. Se serve l'installazione sui tuoi server la valutiamo su richiesta, e il costo si imposta di conseguenza.</p>"]),
             ('driver', 'Cosa fa salire o scendere il costo',
              "Gli stessi fattori valgono per tutti i fornitori.",
              ["<p>Il <strong>numero di utenti</strong> e di <strong>sedi</strong>; la presenza di <strong>più aziende</strong> nello stesso sistema; i <strong>lotti, le scadenze e i seriali</strong>; il numero di <strong>integrazioni</strong>; i <strong>volumi</strong> di ordini; le <strong>personalizzazioni</strong> richieste. Un magazzino semplice con un gestionale già predisposto costa meno di uno con tre integrazioni da costruire.</p>"]),

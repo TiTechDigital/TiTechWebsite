@@ -52,10 +52,10 @@ PAGES.append({
                        ('Più aziende e più sedi', 'Spesso con licenze o installazioni separate.', 'Un solo accesso, più aziende e più siti nello stesso ambiente.'),
                        ('Collegamento con il gestionale', 'Un progetto di integrazione da costruire.', 'Con TiTechERP è già costruito (Stokka Connection); per altri gestionali API e webhook.'),
                        ('Prova prima di firmare', 'Dipende dal fornitore.', 'Prova guidata con i tuoi articoli e le tue ubicazioni.'),
-                       ('Distribuzione', 'Server da installare e aggiornare, o servizio cloud, a seconda del prodotto.', 'Servizio cloud: browser e palmare, senza server da gestire.')]),
+                       ('Distribuzione', 'Server da installare e aggiornare, o servizio cloud, a seconda del prodotto.', 'Di norma servizio cloud (browser e palmare, senza server da gestire); su richiesta valutiamo l\'installazione sui tuoi server.')]),
                 lead="Il confronto è per categorie e dice cosa ci distingue, non che gli altri siano peggiori: alcuni prodotti maturi fanno cose che Stokka non fa ancora."),
         section('limiti', 'Dove non siamo (ancora)', prose(
-            "Stokka è un servizio cloud: oggi non lo installiamo sui tuoi server. Non è un sistema per l'automazione spinta (traslo-elevatori, sorter) né un modulo di produzione. I connettori verso corrieri, marketplace ed EDI esistono nel prodotto e si attivano e collaudano con le credenziali di ogni cliente.",
+            "Stokka è offerto di norma come servizio cloud; se il tuo magazzino richiede l'installazione sui tuoi server (policy interne, rete isolata) la valutiamo su richiesta, come progetto dedicato. Non è un sistema per l'automazione spinta (traslo-elevatori, sorter) né un modulo di produzione. I connettori verso corrieri, marketplace ed EDI esistono nel prodotto e si attivano e collaudano con le credenziali di ogni cliente.",
             "Dirlo prima serve a te: la prova con i tuoi flussi mostra subito se Stokka è adatto o no.")),
         section('come', 'Come si decide', steps([
             ('Descrivi il magazzino', "Articoli, ubicazioni, persone, gestionale, dove perdi tempo."),
