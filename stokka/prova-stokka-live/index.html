@@ -29,7 +29,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
-<link rel="stylesheet" href="/assets/css/stokka.css?v=20261210">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -204,118 +204,165 @@
   </div>
 </header>
 <main id="main">
-  <div class="shell page stokka-page">
+  <div class="shell page stokka-page lv-page">
     <nav aria-label="Percorso"><ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/stokka/">Stokka WMS</a></li><li aria-current="page">Prova Stokka dal vivo</li></ol></nav>
-    <div class="head">
+    <header class="lv-hero">
       <p class="m-eyebrow">Stokka WMS · Prova dal vivo</p>
-      <h1 class="m-text-3 head__title">Prova Stokka dal vivo<span class="m-dot" aria-hidden="true"></span></h1>
-      <p class="m-text-5 head__lead">Sei flussi di magazzino, ognuno con lo script reale che li esegue e il video di cosa succede. Gli script sono i test automatici di Stokka: non sono simulazioni scritte per la vetrina. Premi “Esegui”, guarda il video e leggi le righe che si accendono.</p>
+      <h1 class="lv-title">Guarda Stokka al lavoro. Senza tagli<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="lv-sub">Sei flussi di magazzino registrati mentre li esegue il test automatico che usiamo per verificare Stokka. Video, passaggi e codice sono gli stessi: niente montaggi.</p>
       <div class="head__actions">
         <a class="m-btn" href="https://wms.titechdigital.it/dashboard" rel="noopener"><span>Provalo tu nella demo</span></a>
         <a class="m-link" href="/stokka/cosa-puo-fare-stokka/"><span class="m-link__label">Tutte le funzioni</span></a>
       </div>
+    </header>
+    <div class="lv" data-lv>
+      <div class="lv-tabs" role="tablist" aria-label="Flussi"><button class="lv-tab" role="tab" id="tab-conteggio" aria-controls="conteggio" aria-selected="true" tabindex="0"><span class="lv-tab__n">01</span><span class="lv-tab__name">Inventario ciclico</span><span class="lv-tab__meta">Desktop · 14 s</span></button><button class="lv-tab" role="tab" id="tab-reso" aria-controls="reso" aria-selected="false" tabindex="-1"><span class="lv-tab__n">02</span><span class="lv-tab__name">Resi (RMA)</span><span class="lv-tab__meta">Desktop · 10 s</span></button><button class="lv-tab" role="tab" id="tab-stoccaggio" aria-controls="stoccaggio" aria-selected="false" tabindex="-1"><span class="lv-tab__n">03</span><span class="lv-tab__name">Stoccaggio</span><span class="lv-tab__meta">Desktop · 3 s</span></button><button class="lv-tab" role="tab" id="tab-prelievo" aria-controls="prelievo" aria-selected="false" tabindex="-1"><span class="lv-tab__n">04</span><span class="lv-tab__name">Prelievo</span><span class="lv-tab__meta">Palmare · 6 s</span></button><button class="lv-tab" role="tab" id="tab-spostamento" aria-controls="spostamento" aria-selected="false" tabindex="-1"><span class="lv-tab__n">05</span><span class="lv-tab__name">Spostamento</span><span class="lv-tab__meta">Palmare · 11 s</span></button><button class="lv-tab" role="tab" id="tab-ricevimento" aria-controls="ricevimento" aria-selected="false" tabindex="-1"><span class="lv-tab__n">06</span><span class="lv-tab__name">Ricevimento</span><span class="lv-tab__meta">Palmare · 5 s</span></button></div>
+      <div class="lv-stage">
+<section class="lv-panel" id="conteggio" role="tabpanel" aria-labelledby="conteggio-t" data-live>
+      <div class="lv-screen">
+        <video muted playsinline preload="auto" poster="/assets/video/stokka-live/conteggio.webp" aria-label="Inventario ciclico: conteggio cieco, differenza e approvazione: registrazione dell’esecuzione del test"><source src="/assets/video/stokka-live/conteggio.mp4" type="video/mp4"></video>
+        <button class="lv-play" type="button" data-run aria-label="Riproduci il video">▶</button>
+        <div class="lv-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="lv-side">
+        <p class="lv-kicker">Desktop · 5 passaggi · 14 s</p>
+        <h2 id="conteggio-t">Inventario ciclico: conteggio cieco, differenza e approvazione</h2>
+        <p class="lv-lead">Un operatore conta tre righe senza vedere le quantità di sistema, il sistema segnala la differenza, chi ha contato non può approvarsi da solo e un secondo utente chiude il conteggio. La giacenza viene corretta e tutto resta nel registro.</p>
+        <ol class="lv-steps"><li><span class="lv-dot" aria-hidden="true"></span><span>Si pianifica un conteggio di 3 righe.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Il foglio è cieco: le quantità di sistema non sono visibili.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Dopo l’invio compare la revisione delle differenze.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Chi ha contato non può approvare: serve una seconda persona.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Il secondo utente approva, le rettifiche vengono registrate e il conteggio risulta completato.</span></li></ol>
+        <div class="lv-ctrl">
+          <span class="lv-status" role="status" aria-live="polite" data-status>Pronto</span>
+          <button type="button" data-toggle>Riproduci</button>
+          <button type="button" data-speed aria-pressed="false">2×</button>
+        </div>
+        <details class="lv-code">
+          <summary>Lo script del test <span>Playwright · 57 righe</span></summary>
+          <pre tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;blind count with variance: count, review, approve, stock corrected, audited&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Manager&quot;);</span><span class="ln">  await page.goto(&quot;/cycle-counts&quot;);</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;New count&quot; }).click();</span><span class="ln">  await page.getByLabel(/Max lines/).fill(&quot;3&quot;);</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;Schedule count&quot; }).click();</span><span class="ln">  const t = await toast(page, /scheduled/).first().innerText();</span><span class="ln">  const id = t.match(/CC-\d+/)![0];</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: `Start ${id}` }).click();</span><span class="ln">  const sheet = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  await expect(sheet.getByText(&quot;Blind count&quot;)).toBeVisible();</span><span class="ln">  // Blind: system quantities are not shown while counting.</span><span class="ln">  await expect(sheet.getByRole(&quot;columnheader&quot;, { name: &quot;System&quot; })).toHaveCount(0);</span><span class="ln"> </span><span class="ln">  const submit = sheet.getByRole(&quot;button&quot;, { name: /Submit count/ });</span><span class="ln">  await expect(submit).toBeDisabled();</span><span class="ln">  const inputs = sheet.getByRole(&quot;textbox&quot;, { name: /Counted quantity/ });</span><span class="ln">  const n = await inputs.count();</span><span class="ln">  expect(n).toBe(3);</span><span class="ln">  for (let i = 0; i &lt; n; i++) await inputs.nth(i).fill(&quot;0&quot;);</span><span class="ln">  await expect(submit).toBeEnabled();</span><span class="ln">  await submit.click();</span><span class="ln"> </span><span class="ln">  await expect(toast(page, `${id} needs review`)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Variance review&quot;)).toBeVisible();</span><span class="ln">  // Review reveals system quantities and variances.</span><span class="ln">  await expect(sheet.getByRole(&quot;columnheader&quot;, { name: &quot;System&quot; })).toBeVisible();</span><span class="ln"> </span><span class="ln">  // The person who counted cannot sign off their own count.</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await page.getByRole(&quot;alertdialog&quot;).getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await expect(toast(page, &quot;Needs a second person&quot;)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Variance review&quot;)).toBeVisible();</span><span class="ln">  await page.keyboard.press(&quot;Escape&quot;);</span><span class="ln"> </span><span class="ln">  // A second person signs in (the in-memory data stays, as it would on a server) and approves.</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: /Test Manager/ }).click();</span><span class="ln">  await page.getByRole(&quot;menuitem&quot;, { name: &quot;Sign out&quot; }).click();</span><span class="ln">  await page.getByLabel(/Full name/).fill(&quot;Second Approver&quot;);</span><span class="ln">  await page.getByLabel(/Work email/).fill(&quot;second@example.com&quot;);</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;Sign in&quot; }).click();</span><span class="ln">  await goto(page, /Cycle Counts/);</span><span class="ln">  await page.getByRole(&quot;row&quot;).filter({ hasText: id }).first().click();</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await page.getByRole(&quot;alertdialog&quot;).getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await expect(toast(page, /3 adjustments posted/)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Completed&quot;)).toBeVisible();</span><span class="ln">  await page.keyboard.press(&quot;Escape&quot;);</span><span class="ln"> </span><span class="ln">  await goto(page, /Activity Logs/);</span><span class="ln">  await page.getByRole(&quot;searchbox&quot;).or(page.getByPlaceholder(/Search/)).first().fill(id);</span><span class="ln">  await expect(page.getByText(&quot;Count approved&quot;).first()).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
+          <button type="button" data-copy>Copia lo script</button>
+        </details>
+      </div>
+    </section>
+<section class="lv-panel" id="reso" role="tabpanel" aria-labelledby="reso-t" data-live>
+      <div class="lv-screen">
+        <video muted playsinline preload="none" poster="/assets/video/stokka-live/reso.webp" aria-label="Resi (RMA): richiesta, autorizzazione e rientro a magazzino: registrazione dell’esecuzione del test"><source src="/assets/video/stokka-live/reso.mp4" type="video/mp4"></video>
+        <button class="lv-play" type="button" data-run aria-label="Riproduci il video">▶</button>
+        <div class="lv-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="lv-side">
+        <p class="lv-kicker">Desktop · 5 passaggi · 10 s</p>
+        <h2 id="reso-t">Resi (RMA): richiesta, autorizzazione e rientro a magazzino</h2>
+        <p class="lv-lead">Si registra un reso su un ordine spedito, con controlli sulle quantità, poi lo si autorizza e lo si riceve scegliendo cosa farne: rimetterlo a stock, metterlo in quarantena o scartarlo.</p>
+        <ol class="lv-steps"><li><span class="lv-dot" aria-hidden="true"></span><span>Il modulo rifiuta l’invio senza un ordine o senza quantità.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Una quantità maggiore di quella spedita viene respinta.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Il reso viene richiesto, poi autorizzato.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Non si può chiudere finché non si sceglie la destinazione di ogni riga.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Con “Restock” l’unità rientra a stock e il rimborso risulta emesso.</span></li></ol>
+        <div class="lv-ctrl">
+          <span class="lv-status" role="status" aria-live="polite" data-status>Pronto</span>
+          <button type="button" data-toggle>Riproduci</button>
+          <button type="button" data-speed aria-pressed="false">2×</button>
+        </div>
+        <details class="lv-code">
+          <summary>Lo script del test <span>Playwright · 36 righe</span></summary>
+          <pre tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;request, authorize, receive and restock&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Operator&quot;);</span><span class="ln">  await page.goto(&quot;/returns&quot;);</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;New return&quot; }).click();</span><span class="ln">  const dialog = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  await expect(dialog.getByText(&quot;Select the order being returned.&quot;)).toBeVisible();</span><span class="ln"> </span><span class="ln">  await dialog.getByRole(&quot;combobox&quot;, { name: /Order/ }).click();</span><span class="ln">  await page.getByRole(&quot;option&quot;).first().click();</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  await expect(dialog.getByText(&quot;Enter a quantity for at least one line.&quot;)).toBeVisible();</span><span class="ln">  await dialog.getByRole(&quot;textbox&quot;, { name: /Return quantity/ }).first().fill(&quot;999&quot;);</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  await expect(dialog.getByRole(&quot;alert&quot;).filter({ hasText: &quot;enter a whole number up to&quot; })).toBeVisible();</span><span class="ln">  await dialog.getByRole(&quot;textbox&quot;, { name: /Return quantity/ }).first().fill(&quot;1&quot;);</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  const id = (await toast(page, /requested/).first().innerText()).match(/RMA-\d+/)![0];</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;row&quot;, { name: new RegExp(id) }).click();</span><span class="ln">  const sheet = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: &quot;Authorize return&quot; }).click();</span><span class="ln">  await expect(toast(page, `${id} authorized`)).toBeVisible();</span><span class="ln"> </span><span class="ln">  const receive = sheet.getByRole(&quot;button&quot;, { name: &quot;Receive and close&quot; });</span><span class="ln">  await expect(receive).toBeDisabled();</span><span class="ln">  await sheet.getByRole(&quot;combobox&quot;, { name: /Disposition/ }).click();</span><span class="ln">  await page.getByRole(&quot;option&quot;, { name: /^Restock/ }).click();</span><span class="ln">  await expect(receive).toBeEnabled();</span><span class="ln">  await receive.click();</span><span class="ln">  await expect(toast(page, /1 units restocked/)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Refund issued&quot;)).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
+          <button type="button" data-copy>Copia lo script</button>
+        </details>
+      </div>
+    </section>
+<section class="lv-panel" id="stoccaggio" role="tabpanel" aria-labelledby="stoccaggio-t" data-live>
+      <div class="lv-screen">
+        <video muted playsinline preload="none" poster="/assets/video/stokka-live/stoccaggio.webp" aria-label="Ricevimento: piano di stoccaggio suggerito e giacenza caricata: registrazione dell’esecuzione del test"><source src="/assets/video/stokka-live/stoccaggio.mp4" type="video/mp4"></video>
+        <button class="lv-play" type="button" data-run aria-label="Riproduci il video">▶</button>
+        <div class="lv-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="lv-side">
+        <p class="lv-kicker">Desktop · 4 passaggi · 3 s</p>
+        <h2 id="stoccaggio-t">Ricevimento: piano di stoccaggio suggerito e giacenza caricata</h2>
+        <p class="lv-lead">Aprendo un ricevimento pronto per lo stoccaggio, Stokka propone le ubicazioni migliori. Confermando, la merce entra in giacenza.</p>
+        <ol class="lv-steps"><li><span class="lv-dot" aria-hidden="true"></span><span>Si apre un ricevimento in stato Putaway.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Compare l’elenco delle ubicazioni suggerite, con “Best fit”.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Si conferma lo stoccaggio.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Il sistema avvisa che la giacenza è stata registrata.</span></li></ol>
+        <div class="lv-ctrl">
+          <span class="lv-status" role="status" aria-live="polite" data-status>Pronto</span>
+          <button type="button" data-toggle>Riproduci</button>
+          <button type="button" data-speed aria-pressed="false">2×</button>
+        </div>
+        <details class="lv-code">
+          <summary>Lo script del test <span>Playwright · 13 righe</span></summary>
+          <pre tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;shows a putaway plan and posts stock on completion&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Operator&quot;);</span><span class="ln">  await page.goto(&quot;/inbound&quot;);</span><span class="ln">  await page.getByRole(&quot;row&quot;, { name: /Putaway/ }).first().click();</span><span class="ln">  const sheet = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  const plan = sheet.getByRole(&quot;list&quot;, { name: &quot;Suggested putaway locations&quot; });</span><span class="ln">  await expect(plan).toBeVisible();</span><span class="ln">  await expect(plan.getByText(&quot;Best fit&quot;).first()).toBeVisible();</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: /Confirm putaway/ }).click();</span><span class="ln">  await expect(toast(page, /Stock posted to inventory/)).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
+          <button type="button" data-copy>Copia lo script</button>
+        </details>
+      </div>
+    </section>
+<section class="lv-panel lv-panel--phone" id="prelievo" role="tabpanel" aria-labelledby="prelievo-t" data-live>
+      <div class="lv-screen">
+        <video muted playsinline preload="none" poster="/assets/video/stokka-live/prelievo.webp" aria-label="Prelievo da palmare: prima l’ubicazione, poi l’articolo: registrazione dell’esecuzione del test"><source src="/assets/video/stokka-live/prelievo.mp4" type="video/mp4"></video>
+        <button class="lv-play" type="button" data-run aria-label="Riproduci il video">▶</button>
+        <div class="lv-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="lv-side">
+        <p class="lv-kicker">Palmare · 5 passaggi · 6 s</p>
+        <h2 id="prelievo-t">Prelievo da palmare: prima l’ubicazione, poi l’articolo</h2>
+        <p class="lv-lead">Sul palmare l’operatore scansiona prima l’ubicazione, poi l’articolo. Le scansioni sbagliate vengono rifiutate con un messaggio chiaro, quelle giuste fanno avanzare il prelievo.</p>
+        <ol class="lv-steps"><li><span class="lv-dot" aria-hidden="true"></span><span>Si apre il primo prelievo in lista.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Un’ubicazione sbagliata viene rifiutata (“Wrong location”).</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Con quella giusta compare “Location confirmed”.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Un articolo sbagliato viene rifiutato (“Wrong item”).</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>L’articolo corretto aggiorna il contatore: 1 prelevato.</span></li></ol>
+        <div class="lv-ctrl">
+          <span class="lv-status" role="status" aria-live="polite" data-status>Pronto</span>
+          <button type="button" data-toggle>Riproduci</button>
+          <button type="button" data-speed aria-pressed="false">2×</button>
+        </div>
+        <details class="lv-code">
+          <summary>Lo script del test <span>Playwright · 18 righe</span></summary>
+          <pre tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;picking walks location, then item, and refuses wrong scans&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Admin&quot;);</span><span class="ln">  await page.goto(&quot;/handheld/pick&quot;);</span><span class="ln">  await page.locator(&quot;main button&quot;).first().click();</span><span class="ln">  const loc = await page.locator(&quot;section p.font-mono&quot;).first().innerText();</span><span class="ln">  const sku = (await page.locator(&quot;section p&quot;).nth(2).innerText()).split(&quot; · &quot;)[0];</span><span class="ln"> </span><span class="ln">  await scan(page, &quot;NOT-A-PLACE&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Wrong location&quot;);</span><span class="ln">  await scan(page, loc);</span><span class="ln">  await expect(page.getByText(&quot;Location confirmed&quot;)).toBeVisible();</span><span class="ln">  await scan(page, &quot;NOT-AN-ITEM&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Wrong item&quot;);</span><span class="ln">  await scan(page, sku);</span><span class="ln">  await expect(page.getByText(/^1 \/ \d+$/).first()).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
+          <button type="button" data-copy>Copia lo script</button>
+        </details>
+      </div>
+    </section>
+<section class="lv-panel lv-panel--phone" id="spostamento" role="tabpanel" aria-labelledby="spostamento-t" data-live>
+      <div class="lv-screen">
+        <video muted playsinline preload="none" poster="/assets/video/stokka-live/spostamento.webp" aria-label="Spostamento merce da palmare, anche con etichette GS1: registrazione dell’esecuzione del test"><source src="/assets/video/stokka-live/spostamento.mp4" type="video/mp4"></video>
+        <button class="lv-play" type="button" data-run aria-label="Riproduci il video">▶</button>
+        <div class="lv-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="lv-side">
+        <p class="lv-kicker">Palmare · 4 passaggi · 11 s</p>
+        <h2 id="spostamento-t">Spostamento merce da palmare, anche con etichette GS1</h2>
+        <p class="lv-lead">Dal palmare si sposta merce da un’ubicazione all’altra. Una etichetta GS1 di un prodotto non a catalogo viene riconosciuta e rifiutata, e un’ubicazione inesistente non viene accettata.</p>
+        <ol class="lv-steps"><li><span class="lv-dot" aria-hidden="true"></span><span>Si scansiona una etichetta GS1 (GTIN, scadenza, lotto) di un articolo non gestito: viene rifiutata.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Si scansiona un articolo presente a magazzino e si sceglie da quale ubicazione prelevarlo.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Il palmare indica “Moving from…” e chiede l’ubicazione di destinazione.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Un’etichetta che non è una ubicazione viene rifiutata.</span></li></ol>
+        <div class="lv-ctrl">
+          <span class="lv-status" role="status" aria-live="polite" data-status>Pronto</span>
+          <button type="button" data-toggle>Riproduci</button>
+          <button type="button" data-speed aria-pressed="false">2×</button>
+        </div>
+        <details class="lv-code">
+          <summary>Lo script del test <span>Playwright · 19 righe</span></summary>
+          <pre tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;move takes stock from one location to another and reads GS1 labels&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Admin&quot;);</span><span class="ln">  await page.goto(&quot;/handheld/move&quot;);</span><span class="ln">  await scan(page, &quot;(01)09506000134352(17)261231(10)LOT42&quot;); // a GS1 label for a GTIN we do not stock</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Scan an item or a pallet&quot;);</span><span class="ln"> </span><span class="ln">  await page.goto(&quot;/handheld/pick&quot;);</span><span class="ln">  await page.locator(&quot;main button&quot;).first().click();</span><span class="ln">  const sku = (await page.locator(&quot;section p&quot;).nth(2).innerText()).split(&quot; · &quot;)[0];</span><span class="ln">  await page.goto(&quot;/handheld/move&quot;);</span><span class="ln">  await scan(page, sku);</span><span class="ln">  const choices = page.locator(&quot;main button&quot;).filter({ hasText: &quot;available&quot; });</span><span class="ln">  await choices.first().click();</span><span class="ln">  await expect(page.getByText(/Moving from/)).toBeVisible();</span><span class="ln">  await scan(page, &quot;NOT-A-PLACE&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Scan a location label&quot;);</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
+          <button type="button" data-copy>Copia lo script</button>
+        </details>
+      </div>
+    </section>
+<section class="lv-panel lv-panel--phone" id="ricevimento" role="tabpanel" aria-labelledby="ricevimento-t" data-live>
+      <div class="lv-screen">
+        <video muted playsinline preload="none" poster="/assets/video/stokka-live/ricevimento.webp" aria-label="Ricevimento da palmare: scansione e conferma della quantità: registrazione dell’esecuzione del test"><source src="/assets/video/stokka-live/ricevimento.mp4" type="video/mp4"></video>
+        <button class="lv-play" type="button" data-run aria-label="Riproduci il video">▶</button>
+        <div class="lv-bar" aria-hidden="true"><span></span></div>
+      </div>
+      <div class="lv-side">
+        <p class="lv-kicker">Palmare · 4 passaggi · 5 s</p>
+        <h2 id="ricevimento-t">Ricevimento da palmare: scansione e conferma della quantità</h2>
+        <p class="lv-lead">Alla banchina l’operatore sceglie la consegna, scansiona gli articoli e conferma la quantità ricevuta. Un codice che non è un articolo viene respinto.</p>
+        <ol class="lv-steps"><li><span class="lv-dot" aria-hidden="true"></span><span>Si sceglie la consegna da ricevere.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Un codice non valido viene respinto (“Not an item”).</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Si scansiona l’articolo della consegna.</span></li><li><span class="lv-dot" aria-hidden="true"></span><span>Si conferma la quantità: la riga risulta ricevuta.</span></li></ol>
+        <div class="lv-ctrl">
+          <span class="lv-status" role="status" aria-live="polite" data-status>Pronto</span>
+          <button type="button" data-toggle>Riproduci</button>
+          <button type="button" data-speed aria-pressed="false">2×</button>
+        </div>
+        <details class="lv-code">
+          <summary>Lo script del test <span>Playwright · 13 righe</span></summary>
+          <pre tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;receiving: pick a delivery, scan an item, confirm the quantity&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Admin&quot;);</span><span class="ln">  await page.goto(&quot;/handheld/receive&quot;);</span><span class="ln">  await page.locator(&quot;main button&quot;).first().click();</span><span class="ln">  const sku = await page.locator(&quot;main li span.font-mono&quot;).first().innerText();</span><span class="ln">  await scan(page, &quot;BOGUS&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Not an item&quot;);</span><span class="ln">  await scan(page, sku);</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: /Add \d+ to receipt/ }).click();</span><span class="ln">  await expect(page.locator(&quot;main [role=status]&quot;).filter({ hasText: /received$/ })).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
+          <button type="button" data-copy>Copia lo script</button>
+        </details>
+      </div>
+    </section>
+      </div>
+      <p class="lv-note">Registrazioni reali sull’app di prova, con dati dimostrativi e gesti rallentati per renderli leggibili. L’interfaccia dei test è in inglese, la lingua predefinita dell’app. L’avanzamento dei passaggi segue il video ed è indicativo.</p>
     </div>
-    <ul class="live-nav" aria-label="Scenari"><li><a class="m-link-2" href="#conteggio">Inventario ciclico</a></li><li><a class="m-link-2" href="#reso">Resi (RMA)</a></li><li><a class="m-link-2" href="#stoccaggio">Ricevimento</a></li><li><a class="m-link-2" href="#prelievo">Prelievo da palmare</a></li><li><a class="m-link-2" href="#spostamento">Spostamento merce da palmare, anche con etichette GS1</a></li><li><a class="m-link-2" href="#ricevimento">Ricevimento da palmare</a></li></ul>
-<section class="live-case" id="conteggio" aria-labelledby="conteggio-t" data-live>
-  <div class="live-case__text">
-    <h2 class="m-text-4" id="conteggio-t">Inventario ciclico: conteggio cieco, differenza e approvazione</h2>
-    <p class="m-text">Un operatore conta tre righe senza vedere le quantità di sistema, il sistema segnala la differenza, chi ha contato non può approvarsi da solo e un secondo utente chiude il conteggio. La giacenza viene corretta e tutto resta nel registro.</p>
-    <h3 class="m-text-5">Cosa succede, passo per passo</h3>
-    <ol class="live-steps"><li>Si pianifica un conteggio di 3 righe.</li><li>Il foglio è cieco: le quantità di sistema non sono visibili.</li><li>Dopo l’invio compare la revisione delle differenze.</li><li>Chi ha contato non può approvare: serve una seconda persona.</li><li>Il secondo utente approva, le rettifiche vengono registrate e il conteggio risulta completato.</li></ol>
-    <h3 class="m-text-5">Lo script reale</h3>
-    <p class="live-note">È il test automatico che usiamo per verificare Stokka, scritto con Playwright. Premi “Esegui” per riprodurre il video: le righe si evidenziano in proporzione allo svolgimento (indicativo).</p>
-    <pre class="live-code" tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;blind count with variance: count, review, approve, stock corrected, audited&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Manager&quot;);</span><span class="ln">  await page.goto(&quot;/cycle-counts&quot;);</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;New count&quot; }).click();</span><span class="ln">  await page.getByLabel(/Max lines/).fill(&quot;3&quot;);</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;Schedule count&quot; }).click();</span><span class="ln">  const t = await toast(page, /scheduled/).first().innerText();</span><span class="ln">  const id = t.match(/CC-\d+/)![0];</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: `Start ${id}` }).click();</span><span class="ln">  const sheet = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  await expect(sheet.getByText(&quot;Blind count&quot;)).toBeVisible();</span><span class="ln">  // Blind: system quantities are not shown while counting.</span><span class="ln">  await expect(sheet.getByRole(&quot;columnheader&quot;, { name: &quot;System&quot; })).toHaveCount(0);</span><span class="ln"> </span><span class="ln">  const submit = sheet.getByRole(&quot;button&quot;, { name: /Submit count/ });</span><span class="ln">  await expect(submit).toBeDisabled();</span><span class="ln">  const inputs = sheet.getByRole(&quot;textbox&quot;, { name: /Counted quantity/ });</span><span class="ln">  const n = await inputs.count();</span><span class="ln">  expect(n).toBe(3);</span><span class="ln">  for (let i = 0; i &lt; n; i++) await inputs.nth(i).fill(&quot;0&quot;);</span><span class="ln">  await expect(submit).toBeEnabled();</span><span class="ln">  await submit.click();</span><span class="ln"> </span><span class="ln">  await expect(toast(page, `${id} needs review`)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Variance review&quot;)).toBeVisible();</span><span class="ln">  // Review reveals system quantities and variances.</span><span class="ln">  await expect(sheet.getByRole(&quot;columnheader&quot;, { name: &quot;System&quot; })).toBeVisible();</span><span class="ln"> </span><span class="ln">  // The person who counted cannot sign off their own count.</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await page.getByRole(&quot;alertdialog&quot;).getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await expect(toast(page, &quot;Needs a second person&quot;)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Variance review&quot;)).toBeVisible();</span><span class="ln">  await page.keyboard.press(&quot;Escape&quot;);</span><span class="ln"> </span><span class="ln">  // A second person signs in (the in-memory data stays, as it would on a server) and approves.</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: /Test Manager/ }).click();</span><span class="ln">  await page.getByRole(&quot;menuitem&quot;, { name: &quot;Sign out&quot; }).click();</span><span class="ln">  await page.getByLabel(/Full name/).fill(&quot;Second Approver&quot;);</span><span class="ln">  await page.getByLabel(/Work email/).fill(&quot;second@example.com&quot;);</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;Sign in&quot; }).click();</span><span class="ln">  await goto(page, /Cycle Counts/);</span><span class="ln">  await page.getByRole(&quot;row&quot;).filter({ hasText: id }).first().click();</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await page.getByRole(&quot;alertdialog&quot;).getByRole(&quot;button&quot;, { name: &quot;Approve and post&quot; }).click();</span><span class="ln">  await expect(toast(page, /3 adjustments posted/)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Completed&quot;)).toBeVisible();</span><span class="ln">  await page.keyboard.press(&quot;Escape&quot;);</span><span class="ln"> </span><span class="ln">  await goto(page, /Activity Logs/);</span><span class="ln">  await page.getByRole(&quot;searchbox&quot;).or(page.getByPlaceholder(/Search/)).first().fill(id);</span><span class="ln">  await expect(page.getByText(&quot;Count approved&quot;).first()).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span><span class="ln"> </span></code></pre>
-  </div>
-  <div class="live-case__media">
-    <video muted playsinline preload="metadata" controls poster="/assets/video/stokka-live/conteggio.webp" aria-label="Inventario ciclico: conteggio cieco, differenza e approvazione: registrazione dell’esecuzione dello script"><source src="/assets/video/stokka-live/conteggio.mp4" type="video/mp4"></video>
-    <div class="live-ctrl"><button type="button" data-run>▶ Esegui lo script</button><button type="button" data-speed aria-pressed="false">Velocità 2×</button><button type="button" data-copy>Copia lo script</button></div>
-    <p class="live-note">Registrazione reale dell’esecuzione sull’app di prova, con dati dimostrativi. L’interfaccia dei test è in inglese, la lingua predefinita dell’app.</p>
-  </div>
-</section>
-<section class="live-case" id="reso" aria-labelledby="reso-t" data-live>
-  <div class="live-case__text">
-    <h2 class="m-text-4" id="reso-t">Resi (RMA): richiesta, autorizzazione e rientro a magazzino</h2>
-    <p class="m-text">Si registra un reso su un ordine spedito, con controlli sulle quantità, poi lo si autorizza e lo si riceve scegliendo cosa farne: rimetterlo a stock, metterlo in quarantena o scartarlo.</p>
-    <h3 class="m-text-5">Cosa succede, passo per passo</h3>
-    <ol class="live-steps"><li>Il modulo rifiuta l’invio senza un ordine o senza quantità.</li><li>Una quantità maggiore di quella spedita viene respinta.</li><li>Il reso viene richiesto, poi autorizzato.</li><li>Non si può chiudere finché non si sceglie la destinazione di ogni riga.</li><li>Con “Restock” l’unità rientra a stock e il rimborso risulta emesso.</li></ol>
-    <h3 class="m-text-5">Lo script reale</h3>
-    <p class="live-note">È il test automatico che usiamo per verificare Stokka, scritto con Playwright. Premi “Esegui” per riprodurre il video: le righe si evidenziano in proporzione allo svolgimento (indicativo).</p>
-    <pre class="live-code" tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;request, authorize, receive and restock&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Operator&quot;);</span><span class="ln">  await page.goto(&quot;/returns&quot;);</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: &quot;New return&quot; }).click();</span><span class="ln">  const dialog = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  await expect(dialog.getByText(&quot;Select the order being returned.&quot;)).toBeVisible();</span><span class="ln"> </span><span class="ln">  await dialog.getByRole(&quot;combobox&quot;, { name: /Order/ }).click();</span><span class="ln">  await page.getByRole(&quot;option&quot;).first().click();</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  await expect(dialog.getByText(&quot;Enter a quantity for at least one line.&quot;)).toBeVisible();</span><span class="ln">  await dialog.getByRole(&quot;textbox&quot;, { name: /Return quantity/ }).first().fill(&quot;999&quot;);</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  await expect(dialog.getByRole(&quot;alert&quot;).filter({ hasText: &quot;enter a whole number up to&quot; })).toBeVisible();</span><span class="ln">  await dialog.getByRole(&quot;textbox&quot;, { name: /Return quantity/ }).first().fill(&quot;1&quot;);</span><span class="ln">  await dialog.getByRole(&quot;button&quot;, { name: &quot;Request return&quot; }).click();</span><span class="ln">  const id = (await toast(page, /requested/).first().innerText()).match(/RMA-\d+/)![0];</span><span class="ln"> </span><span class="ln">  await page.getByRole(&quot;row&quot;, { name: new RegExp(id) }).click();</span><span class="ln">  const sheet = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: &quot;Authorize return&quot; }).click();</span><span class="ln">  await expect(toast(page, `${id} authorized`)).toBeVisible();</span><span class="ln"> </span><span class="ln">  const receive = sheet.getByRole(&quot;button&quot;, { name: &quot;Receive and close&quot; });</span><span class="ln">  await expect(receive).toBeDisabled();</span><span class="ln">  await sheet.getByRole(&quot;combobox&quot;, { name: /Disposition/ }).click();</span><span class="ln">  await page.getByRole(&quot;option&quot;, { name: /^Restock/ }).click();</span><span class="ln">  await expect(receive).toBeEnabled();</span><span class="ln">  await receive.click();</span><span class="ln">  await expect(toast(page, /1 units restocked/)).toBeVisible();</span><span class="ln">  await expect(sheet.getByText(&quot;Refund issued&quot;)).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span><span class="ln"> </span></code></pre>
-  </div>
-  <div class="live-case__media">
-    <video muted playsinline preload="metadata" controls poster="/assets/video/stokka-live/reso.webp" aria-label="Resi (RMA): richiesta, autorizzazione e rientro a magazzino: registrazione dell’esecuzione dello script"><source src="/assets/video/stokka-live/reso.mp4" type="video/mp4"></video>
-    <div class="live-ctrl"><button type="button" data-run>▶ Esegui lo script</button><button type="button" data-speed aria-pressed="false">Velocità 2×</button><button type="button" data-copy>Copia lo script</button></div>
-    <p class="live-note">Registrazione reale dell’esecuzione sull’app di prova, con dati dimostrativi. L’interfaccia dei test è in inglese, la lingua predefinita dell’app.</p>
-  </div>
-</section>
-<section class="live-case" id="stoccaggio" aria-labelledby="stoccaggio-t" data-live>
-  <div class="live-case__text">
-    <h2 class="m-text-4" id="stoccaggio-t">Ricevimento: piano di stoccaggio suggerito e giacenza caricata</h2>
-    <p class="m-text">Aprendo un ricevimento pronto per lo stoccaggio, Stokka propone le ubicazioni migliori. Confermando, la merce entra in giacenza.</p>
-    <h3 class="m-text-5">Cosa succede, passo per passo</h3>
-    <ol class="live-steps"><li>Si apre un ricevimento in stato Putaway.</li><li>Compare l’elenco delle ubicazioni suggerite, con “Best fit”.</li><li>Si conferma lo stoccaggio.</li><li>Il sistema avvisa che la giacenza è stata registrata.</li></ol>
-    <h3 class="m-text-5">Lo script reale</h3>
-    <p class="live-note">È il test automatico che usiamo per verificare Stokka, scritto con Playwright. Premi “Esegui” per riprodurre il video: le righe si evidenziano in proporzione allo svolgimento (indicativo).</p>
-    <pre class="live-code" tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;shows a putaway plan and posts stock on completion&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Operator&quot;);</span><span class="ln">  await page.goto(&quot;/inbound&quot;);</span><span class="ln">  await page.getByRole(&quot;row&quot;, { name: /Putaway/ }).first().click();</span><span class="ln">  const sheet = page.getByRole(&quot;dialog&quot;);</span><span class="ln">  const plan = sheet.getByRole(&quot;list&quot;, { name: &quot;Suggested putaway locations&quot; });</span><span class="ln">  await expect(plan).toBeVisible();</span><span class="ln">  await expect(plan.getByText(&quot;Best fit&quot;).first()).toBeVisible();</span><span class="ln">  await sheet.getByRole(&quot;button&quot;, { name: /Confirm putaway/ }).click();</span><span class="ln">  await expect(toast(page, /Stock posted to inventory/)).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
-  </div>
-  <div class="live-case__media">
-    <video muted playsinline preload="metadata" controls poster="/assets/video/stokka-live/stoccaggio.webp" aria-label="Ricevimento: piano di stoccaggio suggerito e giacenza caricata: registrazione dell’esecuzione dello script"><source src="/assets/video/stokka-live/stoccaggio.mp4" type="video/mp4"></video>
-    <div class="live-ctrl"><button type="button" data-run>▶ Esegui lo script</button><button type="button" data-speed aria-pressed="false">Velocità 2×</button><button type="button" data-copy>Copia lo script</button></div>
-    <p class="live-note">Registrazione reale dell’esecuzione sull’app di prova, con dati dimostrativi. L’interfaccia dei test è in inglese, la lingua predefinita dell’app.</p>
-  </div>
-</section>
-<section class="live-case live-case--phone" id="prelievo" aria-labelledby="prelievo-t" data-live>
-  <div class="live-case__text">
-    <h2 class="m-text-4" id="prelievo-t">Prelievo da palmare: prima l’ubicazione, poi l’articolo</h2>
-    <p class="m-text">Sul palmare l’operatore scansiona prima l’ubicazione, poi l’articolo. Le scansioni sbagliate vengono rifiutate con un messaggio chiaro, quelle giuste fanno avanzare il prelievo.</p>
-    <h3 class="m-text-5">Cosa succede, passo per passo</h3>
-    <ol class="live-steps"><li>Si apre il primo prelievo in lista.</li><li>Un’ubicazione sbagliata viene rifiutata (“Wrong location”).</li><li>Con quella giusta compare “Location confirmed”.</li><li>Un articolo sbagliato viene rifiutato (“Wrong item”).</li><li>L’articolo corretto aggiorna il contatore: 1 prelevato.</li></ol>
-    <h3 class="m-text-5">Lo script reale</h3>
-    <p class="live-note">È il test automatico che usiamo per verificare Stokka, scritto con Playwright. Premi “Esegui” per riprodurre il video: le righe si evidenziano in proporzione allo svolgimento (indicativo).</p>
-    <pre class="live-code" tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;picking walks location, then item, and refuses wrong scans&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Admin&quot;);</span><span class="ln">  await page.goto(&quot;/handheld/pick&quot;);</span><span class="ln">  await page.locator(&quot;main button&quot;).first().click();</span><span class="ln">  const loc = await page.locator(&quot;section p.font-mono&quot;).first().innerText();</span><span class="ln">  const sku = (await page.locator(&quot;section p&quot;).nth(2).innerText()).split(&quot; · &quot;)[0];</span><span class="ln"> </span><span class="ln">  await scan(page, &quot;NOT-A-PLACE&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Wrong location&quot;);</span><span class="ln">  await scan(page, loc);</span><span class="ln">  await expect(page.getByText(&quot;Location confirmed&quot;)).toBeVisible();</span><span class="ln">  await scan(page, &quot;NOT-AN-ITEM&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Wrong item&quot;);</span><span class="ln">  await scan(page, sku);</span><span class="ln">  await expect(page.getByText(/^1 \/ \d+$/).first()).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
-  </div>
-  <div class="live-case__media">
-    <video muted playsinline preload="metadata" controls poster="/assets/video/stokka-live/prelievo.webp" aria-label="Prelievo da palmare: prima l’ubicazione, poi l’articolo: registrazione dell’esecuzione dello script"><source src="/assets/video/stokka-live/prelievo.mp4" type="video/mp4"></video>
-    <div class="live-ctrl"><button type="button" data-run>▶ Esegui lo script</button><button type="button" data-speed aria-pressed="false">Velocità 2×</button><button type="button" data-copy>Copia lo script</button></div>
-    <p class="live-note">Registrazione reale dell’esecuzione sull’app di prova, con dati dimostrativi. L’interfaccia dei test è in inglese, la lingua predefinita dell’app.</p>
-  </div>
-</section>
-<section class="live-case live-case--phone" id="spostamento" aria-labelledby="spostamento-t" data-live>
-  <div class="live-case__text">
-    <h2 class="m-text-4" id="spostamento-t">Spostamento merce da palmare, anche con etichette GS1</h2>
-    <p class="m-text">Dal palmare si sposta merce da un’ubicazione all’altra. Una etichetta GS1 di un prodotto non a catalogo viene riconosciuta e rifiutata, e un’ubicazione inesistente non viene accettata.</p>
-    <h3 class="m-text-5">Cosa succede, passo per passo</h3>
-    <ol class="live-steps"><li>Si scansiona una etichetta GS1 (GTIN, scadenza, lotto) di un articolo non gestito: viene rifiutata.</li><li>Si scansiona un articolo presente a magazzino e si sceglie da quale ubicazione prelevarlo.</li><li>Il palmare indica “Moving from…” e chiede l’ubicazione di destinazione.</li><li>Un’etichetta che non è una ubicazione viene rifiutata.</li></ol>
-    <h3 class="m-text-5">Lo script reale</h3>
-    <p class="live-note">È il test automatico che usiamo per verificare Stokka, scritto con Playwright. Premi “Esegui” per riprodurre il video: le righe si evidenziano in proporzione allo svolgimento (indicativo).</p>
-    <pre class="live-code" tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;move takes stock from one location to another and reads GS1 labels&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Admin&quot;);</span><span class="ln">  await page.goto(&quot;/handheld/move&quot;);</span><span class="ln">  await scan(page, &quot;(01)09506000134352(17)261231(10)LOT42&quot;); // a GS1 label for a GTIN we do not stock</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Scan an item or a pallet&quot;);</span><span class="ln"> </span><span class="ln">  await page.goto(&quot;/handheld/pick&quot;);</span><span class="ln">  await page.locator(&quot;main button&quot;).first().click();</span><span class="ln">  const sku = (await page.locator(&quot;section p&quot;).nth(2).innerText()).split(&quot; · &quot;)[0];</span><span class="ln">  await page.goto(&quot;/handheld/move&quot;);</span><span class="ln">  await scan(page, sku);</span><span class="ln">  const choices = page.locator(&quot;main button&quot;).filter({ hasText: &quot;available&quot; });</span><span class="ln">  await choices.first().click();</span><span class="ln">  await expect(page.getByText(/Moving from/)).toBeVisible();</span><span class="ln">  await scan(page, &quot;NOT-A-PLACE&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Scan a location label&quot;);</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
-  </div>
-  <div class="live-case__media">
-    <video muted playsinline preload="metadata" controls poster="/assets/video/stokka-live/spostamento.webp" aria-label="Spostamento merce da palmare, anche con etichette GS1: registrazione dell’esecuzione dello script"><source src="/assets/video/stokka-live/spostamento.mp4" type="video/mp4"></video>
-    <div class="live-ctrl"><button type="button" data-run>▶ Esegui lo script</button><button type="button" data-speed aria-pressed="false">Velocità 2×</button><button type="button" data-copy>Copia lo script</button></div>
-    <p class="live-note">Registrazione reale dell’esecuzione sull’app di prova, con dati dimostrativi. L’interfaccia dei test è in inglese, la lingua predefinita dell’app.</p>
-  </div>
-</section>
-<section class="live-case live-case--phone" id="ricevimento" aria-labelledby="ricevimento-t" data-live>
-  <div class="live-case__text">
-    <h2 class="m-text-4" id="ricevimento-t">Ricevimento da palmare: scansione e conferma della quantità</h2>
-    <p class="m-text">Alla banchina l’operatore sceglie la consegna, scansiona gli articoli e conferma la quantità ricevuta. Un codice che non è un articolo viene respinto.</p>
-    <h3 class="m-text-5">Cosa succede, passo per passo</h3>
-    <ol class="live-steps"><li>Si sceglie la consegna da ricevere.</li><li>Un codice non valido viene respinto (“Not an item”).</li><li>Si scansiona l’articolo della consegna.</li><li>Si conferma la quantità: la riga risulta ricevuta.</li></ol>
-    <h3 class="m-text-5">Lo script reale</h3>
-    <p class="live-note">È il test automatico che usiamo per verificare Stokka, scritto con Playwright. Premi “Esegui” per riprodurre il video: le righe si evidenziano in proporzione allo svolgimento (indicativo).</p>
-    <pre class="live-code" tabindex="0" aria-label="Script del test"><code><span class="ln">test(&quot;receiving: pick a delivery, scan an item, confirm the quantity&quot;, async ({ page }) =&gt; {</span><span class="ln">  const errs = watchErrors(page);</span><span class="ln">  await signInAs(page, &quot;Admin&quot;);</span><span class="ln">  await page.goto(&quot;/handheld/receive&quot;);</span><span class="ln">  await page.locator(&quot;main button&quot;).first().click();</span><span class="ln">  const sku = await page.locator(&quot;main li span.font-mono&quot;).first().innerText();</span><span class="ln">  await scan(page, &quot;BOGUS&quot;);</span><span class="ln">  await expect(page.locator(&quot;main [role=alert]&quot;)).toContainText(&quot;Not an item&quot;);</span><span class="ln">  await scan(page, sku);</span><span class="ln">  await page.getByRole(&quot;button&quot;, { name: /Add \d+ to receipt/ }).click();</span><span class="ln">  await expect(page.locator(&quot;main [role=status]&quot;).filter({ hasText: /received$/ })).toBeVisible();</span><span class="ln">  errs.expectClean();</span><span class="ln">});</span></code></pre>
-  </div>
-  <div class="live-case__media">
-    <video muted playsinline preload="metadata" controls poster="/assets/video/stokka-live/ricevimento.webp" aria-label="Ricevimento da palmare: scansione e conferma della quantità: registrazione dell’esecuzione dello script"><source src="/assets/video/stokka-live/ricevimento.mp4" type="video/mp4"></video>
-    <div class="live-ctrl"><button type="button" data-run>▶ Esegui lo script</button><button type="button" data-speed aria-pressed="false">Velocità 2×</button><button type="button" data-copy>Copia lo script</button></div>
-    <p class="live-note">Registrazione reale dell’esecuzione sull’app di prova, con dati dimostrativi. L’interfaccia dei test è in inglese, la lingua predefinita dell’app.</p>
-  </div>
-</section>
-    <section class="sect" aria-labelledby="come-title">
-      <div class="sect__top"><h2 class="m-text-4" id="come-title">Come sono fatti questi video</h2></div>
-      <p class="m-text">Per ogni scenario abbiamo eseguito il test sull’app di prova (dati dimostrativi, nessun cliente) con un browser che registra lo schermo, rallentando i gesti per renderli leggibili. Il codice mostrato è quello del test, senza modifiche.</p>
-      <p class="m-text">Vuoi vedere il tuo flusso? <a href="/contatti/">Scrivici</a>: lo proviamo sui tuoi articoli e le tue ubicazioni.</p>
+    <section class="lv-end" aria-labelledby="lv-end-t">
+      <h2 id="lv-end-t">Vuoi vedere il tuo flusso?</h2>
+      <p>Lo proviamo sui tuoi articoli e sulle tue ubicazioni, un passaggio alla volta.</p>
+      <div class="head__actions"><a class="m-btn" href="/contatti/"><span>Scrivici</span></a><a class="m-link" href="/stokka/"><span class="m-link__label">Cos’è Stokka</span></a></div>
     </section>
   </div>
 </main>
@@ -374,6 +421,6 @@
 <script src="/assets/js/domain-promo.js?v=6" defer></script>
 <script src="/assets/js/measure.js" defer></script>
 <script src="https://titechwebsite-chatbot.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot.onrender.com" defer></script>
-<script src="/assets/js/stokka-live.js?v=20261210" defer></script>
+<script src="/assets/js/stokka-live.js?v=20261211" defer></script>
 </body>
 </html>
