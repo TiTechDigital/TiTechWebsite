@@ -53,10 +53,13 @@ PAGES.append({
                        ('Collegamento con il gestionale', 'Un progetto di integrazione da costruire.', 'Con TiTechERP è già costruito (Stokka Connection); per altri gestionali API e webhook.'),
                        ('Prova prima di firmare', 'Dipende dal fornitore.', 'Prova guidata con i tuoi articoli e le tue ubicazioni.'),
                        ('Distribuzione', 'Server da installare e aggiornare, o servizio cloud, a seconda del prodotto.', 'Di norma servizio cloud (browser e palmare, senza server da gestire); su richiesta valutiamo l\'installazione sui tuoi server.')]),
-                lead="Il confronto è per categorie e dice cosa ci distingue, non che gli altri siano peggiori: alcuni prodotti maturi fanno cose che Stokka non fa ancora."),
-        section('limiti', 'Dove non siamo (ancora)', prose(
-            "Stokka è offerto di norma come servizio cloud; se il tuo magazzino richiede l'installazione sui tuoi server (policy interne, rete isolata) la valutiamo su richiesta, come progetto dedicato. Non è un sistema per l'automazione spinta (traslo-elevatori, sorter) né un modulo di produzione. I connettori verso corrieri, marketplace ed EDI esistono nel prodotto e si attivano e collaudano con le credenziali di ogni cliente.",
-            "Dirlo prima serve a te: la prova con i tuoi flussi mostra subito se Stokka è adatto o no.")),
+                lead="Il confronto è per categorie e dice cosa ci distingue, non che gli altri siano peggiori: alcuni prodotti maturi hanno funzioni che noi aggiungiamo su richiesta."),
+        section('limiti', 'Cosa aggiungiamo su richiesta', checks([
+            ('Installazione sui tuoi server', "Stokka è offerto di norma come servizio cloud. Se hai policy interne o una rete isolata, valutiamo l'installazione sui tuoi server come progetto dedicato."),
+            ('Collegamento con macchinari di automazione', "Per magazzini con traslo-elevatori, sorter o trasportatori sviluppiamo il collegamento con i loro sistemi di controllo, concordando protocolli e perimetro con te."),
+            ('Connettori su misura', "Corrieri, marketplace ed EDI sono già nel prodotto; li attiviamo e li collaudiamo con le credenziali e i partner di ogni cliente, e ne aggiungiamo altri se servono."),
+            ('Produzione', "Stokka gestisce il magazzino e i kit; la pianificazione di produzione resta nel gestionale, con cui Stokka scambia i dati."),
+        ]), lead="Quello che non c'è nel prodotto di serie, lo costruiamo con te: lo sviluppiamo noi, senza passare da terzi. Ogni sviluppo si concorda prima, con tempi e perimetro."),
         section('come', 'Come si decide', steps([
             ('Descrivi il magazzino', "Articoli, ubicazioni, persone, gestionale, dove perdi tempo."),
             ('Proviamo sui tuoi dati', "Un flusso alla volta, con i tuoi operatori e il tuo palmare."),
