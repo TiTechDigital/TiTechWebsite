@@ -308,7 +308,7 @@ PAGES.append({
         section('piccolo', 'Cosa cambia per un magazzino piccolo', tiles([
             ('Si parte da un flusso', "Ricevimento e stoccaggio, o solo il picking. Il resto si aggiunge quando serve."),
             ('Niente server', "Si usa dal browser e dal palmare. Non c'è un server da comprare e aggiornare."),
-            ('Anche con lo smartphone', "La scansione dei codici a barre funziona con la fotocamera: puoi cominciare senza comprare terminali dedicati, e passare ai palmari quando vuoi."),
+            ('Anche con lo smartphone', "La scansione dei codici a barre funziona con la fotocamera: puoi cominciare senza comprare terminali dedicati, e passare ai palmari quando vuoi. Con molto movimento al giorno un palmare dedicato è più veloce e resta la scelta consigliata."),
             ('Importi i dati che hai', "Articoli e ubicazioni si caricano da un file, anche da un foglio Excel."),
             ('Pochi utenti, ruoli semplici', "Cinque ruoli, dal sola lettura all'amministratore, per dare a ciascuno solo ciò che serve."),
             ('Una prova con i tuoi dati', "Un flusso per una o due settimane, con i tuoi articoli. Se non ti serve, lo vedi subito."),
