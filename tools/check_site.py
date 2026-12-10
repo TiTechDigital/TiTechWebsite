@@ -333,6 +333,16 @@ def audit_page(p):
 # Italian-only by design: local landing pages and the case study have no English
 # twin, and must not pretend to have one (hreflang would point at a missing page).
 ITALIAN_ONLY = {
+    'stokka/perche-scegliere-stokka/index.html',
+    'stokka/cosa-puo-fare-stokka/index.html',
+    'stokka/in-cosa-aiuta-stokka/index.html',
+    'stokka/stokka-connection/index.html',
+    'stokka/novita-stokka-wms/index.html',
+    'stokka/authenticator/index.html',
+    'stokka/numeri-stokka-codice/index.html',
+    'blog/cos-e-un-wms-definizione-funzioni/index.html',
+    'blog/quanto-costa-un-wms-in-italia/index.html',
+    'blog/serve-un-wms-se-hai-un-erp/index.html',
     'stokka/wms-novara/index.html',
     'blog/logistica-novara-magazzino-area-industriale/index.html',
     'blog/software-magazzino-novara-sviluppatore-o-rivenditore/index.html',
