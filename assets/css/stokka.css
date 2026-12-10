@@ -85,5 +85,7 @@
 .live-code .ln.is-on { background: rgba(37, 99, 235, .28); border-left-color: #60a5fa; }
 .live-code .ln.is-done { opacity: .55; }
 .live-note { font-size: 13px; opacity: .75; }
-@media (max-width: 860px) { .live-case { grid-template-columns: 1fr; } .live-case__media { position: static; } }
+.live-case > * { min-width: 0; }
+.live-case h2, .live-case__text p, .live-steps li { overflow-wrap: anywhere; }
+@media (max-width: 860px) { .live-case { grid-template-columns: minmax(0, 1fr); } .live-case__media { position: static; } }
 .live-case__text h3 { margin-top: 24px; margin-bottom: 8px; } .live-case__text .m-text { margin-bottom: 12px; }
