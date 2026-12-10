@@ -319,6 +319,16 @@ PAGES.append({
             ('Più aziende', "Un solo accesso per più società o più clienti in conto terzi."),
             ('Più integrazioni', "API, webhook e il collegamento con TiTechERP (Stokka Connection) quando il gestionale cresce."),
         ]), lead="Non devi cambiare sistema quando il magazzino diventa più grande."),
+        section('guide', 'Guide per le piccole imprese', cards([
+        ('/blog/gestione-magazzino-piccole-imprese-guida/', 'Gestione del magazzino per piccole imprese: guida pratica in sette passi', 'Come gestire il magazzino di una piccola impresa: ubicazioni, codici, ricevimento, picking, inventario e…'),
+        ('/blog/software-magazzino-piccole-imprese-come-scegliere/', 'Software di magazzino per piccole imprese: come scegliere e cosa evitare', 'Come scegliere un software di gestione del magazzino per una piccola impresa: funzioni davvero utili, costi…'),
+        ('/blog/errori-magazzino-pmi-come-evitarli/', 'Errori di magazzino nelle PMI: i dieci più comuni e come evitarli', 'I dieci errori più comuni nella gestione del magazzino di una piccola impresa: giacenze sbagliate, ricerche,…'),
+        ('/blog/codici-a-barre-magazzino-piccole-imprese/', 'Codici a barre in magazzino per piccole imprese: da dove cominciare', 'Come introdurre i codici a barre in un piccolo magazzino: codici articolo, etichette di ubicazione, lettori o…'),
+        ('/blog/ridurre-costi-magazzino-piccola-impresa/', 'Come ridurre i costi di magazzino in una piccola impresa', 'Dove si perdono i soldi in un piccolo magazzino: scorte ferme, ricerche, errori, spazio, resi. Come ridurre i…'),
+        ('/blog/magazzino-ecommerce-piccole-dimensioni/', 'Magazzino per un piccolo e-commerce: quando passare dal garage a un sistema', 'Come organizzare il magazzino di un piccolo e-commerce: ordini da più canali, spedizioni giornaliere, resi.…'),
+        ('/blog/digitalizzare-magazzino-piano-30-giorni/', 'Digitalizzare il magazzino in 30 giorni: un piano per una piccola impresa', 'Un piano in quattro settimane per digitalizzare il magazzino di una piccola impresa: regole, indirizzi,…'),
+        ('/blog/magazzino-piccole-imprese-novara-provincia/', 'Magazzino per piccole imprese a Novara e provincia: da dove cominciare', 'Come organizzare il magazzino di una piccola impresa a Novara e dintorni: ordine, ubicazioni, codici,…'),
+        ])),
         section('quando', 'Quando ha senso, e quando no', prose(
             "Ha senso quando gli errori di spedizione, il tempo perso a cercare o la mancanza di tracciabilità costano più del software. Se hai un solo magazzino piccolo, una persona e pochissime righe, un foglio ben tenuto può bastare: ne parliamo apertamente in <a href=\"/blog/da-excel-a-wms-quando-passare/\">da Excel a un WMS</a>.")),
     ],

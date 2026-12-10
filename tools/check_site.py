@@ -333,6 +333,14 @@ def audit_page(p):
 # Italian-only by design: local landing pages and the case study have no English
 # twin, and must not pretend to have one (hreflang would point at a missing page).
 ITALIAN_ONLY = {
+    'blog/gestione-magazzino-piccole-imprese-guida/index.html',
+    'blog/software-magazzino-piccole-imprese-come-scegliere/index.html',
+    'blog/errori-magazzino-pmi-come-evitarli/index.html',
+    'blog/codici-a-barre-magazzino-piccole-imprese/index.html',
+    'blog/ridurre-costi-magazzino-piccola-impresa/index.html',
+    'blog/magazzino-ecommerce-piccole-dimensioni/index.html',
+    'blog/digitalizzare-magazzino-piano-30-giorni/index.html',
+    'blog/magazzino-piccole-imprese-novara-provincia/index.html',
     'stokka/wms-per-pmi/index.html',
     'stokka/perche-scegliere-stokka/index.html',
     'stokka/cosa-puo-fare-stokka/index.html',
