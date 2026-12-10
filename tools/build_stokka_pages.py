@@ -43,6 +43,9 @@ PAGES.append({
             ('Sicurezza documentata', "Autovalutazione CSA STAR Level 1 e voce Level 2 pubblicate nel registro della Cloud Security Alliance; verifica in due passaggi, ruoli e registro delle operazioni."),
             ('Trasparenza sul perimetro', "Scriviamo cosa fa Stokka e cosa non fa ancora. Una prova con i tuoi dati prima di impegnarti, non una demo con dati di esempio."),
         ]), lead="Le prime tre riguardano il magazzino, le altre il rapporto con chi lo fornisce."),
+        section('piccoli', 'Non solo per i magazzini grandi', prose(
+            "Stokka non è pensato solo per i grandi centri di distribuzione. È fatto anche per il magazzino di una PMI con poche persone, qualche centinaio o qualche migliaio di articoli e un solo capannone: si parte da un flusso, si usa il browser e uno smartphone, non servono server né un progetto di mesi.",
+            "Cresce con te: quando arrivano più persone, più sedi o più aziende, lo stesso sistema li gestisce. Vedi <a href=\"/stokka/wms-per-pmi/\">Stokka per piccole e medie imprese</a>.")),
         section('differenze', 'Dove siamo diversi',
                 table("Confronto per categorie di fornitore: non citiamo nomi, perché le condizioni cambiano da prodotto a prodotto.",
                       ['Aspetto', 'Rivenditore o integratore di un WMS di terzi', 'Stokka'],
@@ -56,7 +59,6 @@ PAGES.append({
                 lead="Il confronto è per categorie e dice cosa ci distingue, non che gli altri siano peggiori: alcuni prodotti maturi hanno funzioni che noi aggiungiamo su richiesta."),
         section('limiti', 'Cosa aggiungiamo su richiesta', checks([
             ('Installazione sui tuoi server', "Stokka è offerto di norma come servizio cloud. Se hai policy interne o una rete isolata, valutiamo l'installazione sui tuoi server come progetto dedicato."),
-            ('Collegamento con macchinari di automazione', "Per magazzini con traslo-elevatori, sorter o trasportatori sviluppiamo il collegamento con i loro sistemi di controllo, concordando protocolli e perimetro con te."),
             ('Connettori su misura', "Corrieri, marketplace ed EDI sono già nel prodotto; li attiviamo e li collaudiamo con le credenziali e i partner di ogni cliente, e ne aggiungiamo altri se servono."),
             ('Produzione', "Stokka gestisce il magazzino e i kit; la pianificazione di produzione resta nel gestionale, con cui Stokka scambia i dati."),
         ]), lead="Quello che non c'è nel prodotto di serie, lo costruiamo con te: lo sviluppiamo noi, senza passare da terzi. Ogni sviluppo si concorda prima, con tempi e perimetro."),
@@ -290,6 +292,42 @@ PAGES.append({
         ("Posso vedere il codice?", "Il repository è pubblico su GitHub: <a href=\"https://github.com/TiTechDigital/WMS\">TiTechDigital/WMS</a>."),
     ],
     'related': [REL_CAN, REL_NEW, ('/blog/come-nasce-stokka-wms/', 'Come nasce Stokka WMS', 'La storia del prodotto.')],
+})
+
+# ---------------------------------------------------------------- PMI
+PAGES.append({
+    'slug': 'wms-per-pmi', 'software': True,
+    'title': 'WMS per piccole e medie imprese: Stokka non è solo per i grandi magazzini',
+    'description': "Stokka WMS per piccole e medie imprese: si parte da un flusso, si usa il browser e lo smartphone, niente server. Un WMS che cresce con il magazzino, senza progetti infiniti.",
+    'h1': 'WMS per piccole e medie imprese', 'eyebrow': 'Stokka WMS · PMI',
+    'lead': "Un WMS non è un lusso per i grandi centri logistici. Un magazzino con cinque persone e un solo capannone perde tempo ed errori quanto uno grande, in proporzione. Stokka è pensato anche per lui.",
+    'sections': [
+        section('perche', 'Perché una PMI ne ha bisogno', prose(
+            "Nei magazzini piccoli la conoscenza sta nella testa di una o due persone: sanno dove sta tutto. Finché ci sono. Quando una è in ferie, il lavoro rallenta; quando arriva un nuovo operatore, gli errori salgono.",
+            "Un WMS mette quella conoscenza nel sistema: ogni articolo ha un indirizzo, il palmare indica cosa prendere e la giacenza è aggiornata a ogni movimento.")),
+        section('piccolo', 'Cosa cambia per un magazzino piccolo', tiles([
+            ('Si parte da un flusso', "Ricevimento e stoccaggio, o solo il picking. Il resto si aggiunge quando serve."),
+            ('Niente server', "Si usa dal browser e dal palmare. Non c'è un server da comprare e aggiornare."),
+            ('Anche con lo smartphone', "La scansione dei codici a barre funziona con la fotocamera: puoi cominciare senza comprare terminali dedicati, e passare ai palmari quando vuoi."),
+            ('Importi i dati che hai', "Articoli e ubicazioni si caricano da un file, anche da un foglio Excel."),
+            ('Pochi utenti, ruoli semplici', "Cinque ruoli, dal sola lettura all'amministratore, per dare a ciascuno solo ciò che serve."),
+            ('Una prova con i tuoi dati', "Un flusso per una o due settimane, con i tuoi articoli. Se non ti serve, lo vedi subito."),
+        ])),
+        section('crescere', 'Cresce con te', checks([
+            ('Più persone', "Picking a ondate, assegnazione del lavoro, controllo degli errori per operatore."),
+            ('Più sedi', "Trasferimenti tra magazzini con merce in transito."),
+            ('Più aziende', "Un solo accesso per più società o più clienti in conto terzi."),
+            ('Più integrazioni', "API, webhook e il collegamento con TiTechERP (Stokka Connection) quando il gestionale cresce."),
+        ]), lead="Non devi cambiare sistema quando il magazzino diventa più grande."),
+        section('quando', 'Quando ha senso, e quando no', prose(
+            "Ha senso quando gli errori di spedizione, il tempo perso a cercare o la mancanza di tracciabilità costano più del software. Se hai un solo magazzino piccolo, una persona e pochissime righe, un foglio ben tenuto può bastare: ne parliamo apertamente in <a href=\"/blog/da-excel-a-wms-quando-passare/\">da Excel a un WMS</a>.")),
+    ],
+    'faq': [
+        ("Stokka è adatto a un magazzino piccolo?", "Sì. Si parte da un flusso solo, senza server e anche con lo smartphone come lettore. Non serve un progetto lungo."),
+        ("Quanti utenti servono per averne bisogno?", "Non c'è una soglia fissa. Contano errori, ricerche e tracciabilità, più che il numero di persone."),
+        ("Quanto costa per una PMI?", "Dipende da sedi, utenti e integrazioni. Non pubblichiamo cifre generiche: dopo una prima conversazione ti inviamo una proposta scritta. Leggi anche <a href=\"/blog/quanto-costa-un-wms-in-italia/\">quanto costa un WMS in Italia</a>."),
+    ],
+    'related': [REL_WHY, REL_COST, ('/stokka/wms-novara/', 'Stokka WMS a Novara', 'Il WMS sviluppato a Novara.')],
 })
 
 if __name__ == '__main__':

@@ -333,6 +333,7 @@ def audit_page(p):
 # Italian-only by design: local landing pages and the case study have no English
 # twin, and must not pretend to have one (hreflang would point at a missing page).
 ITALIAN_ONLY = {
+    'stokka/wms-per-pmi/index.html',
     'stokka/perche-scegliere-stokka/index.html',
     'stokka/cosa-puo-fare-stokka/index.html',
     'stokka/in-cosa-aiuta-stokka/index.html',
