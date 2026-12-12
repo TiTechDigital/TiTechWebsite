@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stokka Connection: TiTechERP and the Stokka warehouse</title>
+<meta name="description" content="Stokka Connection links TiTechERP to Stokka WMS: items and stock, orders to the warehouse, draft delivery notes at shipping, returns and incoming goods.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erp.titechdigital.it/en/stokka-connection/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="TiTechERP">
+<meta property="og:title" content="Stokka Connection: TiTechERP and the Stokka warehouse">
+<meta property="og:description" content="Stokka Connection links TiTechERP to Stokka WMS: items and stock, orders to the warehouse, draft delivery notes at shipping, returns and incoming goods.">
+<meta property="og:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<link rel="canonical" href="https://erp.titechdigital.it/en/stokka-connection/">
+<link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/stokka-connection/">
+<link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/stokka-connection/">
+<link rel="alternate" hreflang="x-default" href="https://erp.titechdigital.it/stokka-connection/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/titecherp-icon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/assets/img/titecherp-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/titecherp-apple-touch.png?v=3">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/erp-home.css?v=4">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://erp.titechdigital.it/en/#website",
+      "url": "https://erp.titechdigital.it/en/",
+      "name": "TiTechERP",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erp.titechdigital.it/en/stokka-connection/#webpage",
+      "url": "https://erp.titechdigital.it/en/stokka-connection/",
+      "name": "Stokka Connection: TiTechERP and the Stokka warehouse",
+      "inLanguage": "en",
+      "description": "Stokka Connection links TiTechERP to Stokka WMS: items and stock, orders to the warehouse, draft delivery notes at shipping, returns and incoming goods.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/en/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://erp.titechdigital.it/en/stokka-connection/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TiTechERP",
+          "item": "https://erp.titechdigital.it/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stokka Connection",
+          "item": "https://erp.titechdigital.it/en/stokka-connection/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erp.titechdigital.it/en/stokka-connection/#faq",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/en/stokka-connection/#webpage"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need Stokka to use TiTechERP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The ERP works on its own. Stokka Connection is for those who want the warehouse connected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who decides the stock level?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stokka reports warehouse quantities as a reference figure. The ERP's accounting stock only goes down when you confirm a normal delivery note."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the ERP can't be reached from the internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Leave the return address empty: a scheduled check looks at confirmed shipments by itself and prepares the drafts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it handle partial shipments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This version covers complete shipments from one warehouse per order. Partial shipments, tracked goods and automatic cancellations need separate flows."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav__brand" href="/en/" aria-label="TiTechERP, home"><img src="/assets/img/titecherp-logo.svg?v=3" width="30" height="30" alt=""><span>TiTech<span class="nav__erp">ERP</span></span></a>
+  <nav class="nav__links" aria-label="Main navigation"><ul><li><a class="m-link-2" href="/en/features/">Features</a></li><li><a class="m-link-2" href="/en/stokka-connection/">Stokka Connection</a></li><li><a class="m-link-2" href="/en/e-invoicing/">E-invoicing</a></li><li><a class="m-link-2" href="/en/blog/">Blog</a></li><li><a class="m-link-2" href="https://www.titechdigital.it/en/stokka/">Stokka WMS</a></li></ul></nav>
+  <a class="nav__lang" href="/stokka-connection/" hreflang="it" lang="it" aria-label="Passa all'italiano">IT</a>
+  <a class="m-btn nav__cta" href="https://www.titechdigital.it/en/contact/"><span class="m-btn__label">Book a demo</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/en/" aria-label="TiTechERP, home"><img src="/assets/img/logo.svg?v=3" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/stokka-connection/" hreflang="it" lang="it" aria-label="Passa all'italiano">Italiano</a>
+      <button class="m-icon menu__close" type="button" aria-label="Close the menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list"><li><a href="/en/">TiTechERP<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/features/">Features<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/stokka-connection/">Stokka Connection<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/e-invoicing/">E-invoicing<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="https://www.titechdigital.it/en/contact/">Contact<span class="m-dot" aria-hidden="true"></span></a></li></ul>
+    <p class="m-text menu__foot">TiTechERP · a product by TiTech Digital, Novara, Italy</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+<nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/en/">TiTechERP</a></li><li aria-current="page">Stokka Connection</li></ol></nav>
+    <div class="head">
+      <p class="m-eyebrow">TiTechERP · Integration</p>
+      <h1 class="m-text-3 head__title">Stokka Connection<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">The ERP and the warehouse talk to each other: each does its own job and information flows by itself, with no retyping.</p>
+      <div class="head__actions"><a class="m-btn" href="https://www.titechdigital.it/en/contact/"><span>Let's talk about your warehouse</span></a><a class="m-link" href="https://www.titechdigital.it/en/stokka/"><span class="m-link__label">What is Stokka WMS</span></a></div>
+    </div>
+    <section class="sect" id="chi" aria-labelledby="chi-title">
+      <div class="sect__top"><h2 class="m-text-4" id="chi-title">Who does what</h2></div>
+      <div class="tiles">
+        <article class="tile"><h3>TiTechERP</h3><p>Owns the codes, names and units of the items you choose to sync, plus prices, customers and invoices.</p></article>
+        <article class="tile"><h3>Stokka WMS</h3><p>Reports the quantities in the warehouse, prepares orders and ships them.</p></article>
+        <article class="tile"><h3>The delivery note</h3><p>Only the confirmation of a normal delivery note reduces stock in the ERP's warehouse accounting. Stokka's balances stay a reference figure.</p></article>
+      </div>
+    </section>
+    <section class="sect" id="flussi" aria-labelledby="flussi-title">
+      <div class="sect__top"><h2 class="m-text-4" id="flussi-title">What flows each way</h2><p class="m-text">Four flows and one check.</p></div>
+      <div class="tiles">
+        <article class="tile"><h3>Items and stock</h3><p>Selected items go to Stokka as SKUs; stock levels come back to the ERP every 15 minutes, with available and reserved balances.</p></article>
+        <article class="tile"><h3>Sales orders</h3><p>A confirmed order is sent to Stokka (also automatically, with retries if something fails). If the first reply gets lost, the second send returns the same order.</p></article>
+        <article class="tile"><h3>Shipments</h3><p>When Stokka ships, the ERP checks the quantities and prepares a draft delivery note with items, warehouse and links to the order. You can also have it confirmed automatically when the shipment is exact.</p></article>
+        <article class="tile"><h3>Incoming goods and returns</h3><p>Purchase receipts go to the warehouse; customer returns become a draft return note and a credit note linked to the invoice.</p></article>
+        <article class="tile"><h3>Nightly comparison</h3><p>Every night the stock levels of the two systems are compared, so differences show up right away.</p></article>
+        <article class="tile"><h3>Multiple warehouses</h3><p>Each ERP warehouse maps to one Stokka warehouse; a second warehouse doesn't disturb the first.</p></article>
+      </div>
+    </section>
+    <section class="sect" id="sicurezza" aria-labelledby="sicurezza-title">
+      <div class="sect__top"><h2 class="m-text-4" id="sicurezza-title">A secure connection</h2></div>
+      <div class="prose">
+        <p>Pairing is done by the Stokka administrator: connection ID, token and link secret are shown only once and stay encrypted in the ERP. The token is stored as a fingerprint in Stokka and a new pairing replaces it without changing the connection. If the token is rejected, the system says so clearly instead of silently stalling. If you disconnect from Stokka, the token is revoked.</p>
+      </div>
+    </section>
+    <section class="sect" id="limiti" aria-labelledby="limiti-title">
+      <div class="sect__top"><h2 class="m-text-4" id="limiti-title">What it covers and what it doesn't</h2></div>
+      <div class="prose">
+        <p>This version covers complete shipments from one warehouse per order and untracked items. Partial shipments, goods tracked by lot or serial number, automatic cancellations and more complex returns need separate flows, which we define with you.</p>
+        <p>The connection has been tested with scripts that do the pairing, order sending, shipping and confirmation, and with a simulation of a whole day between the two systems. As with any integration, it is tested with your own items before being used for real orders.</p>
+      </div>
+    </section>
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top"><h2 class="m-text-4" id="faq-title">Frequently asked questions</h2></div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Do I need Stokka to use TiTechERP?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No. The ERP works on its own. Stokka Connection is for those who want the warehouse connected.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Who decides the stock level?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Stokka reports warehouse quantities as a reference figure. The ERP's accounting stock only goes down when you confirm a normal delivery note.</p></details>
+        <details class="faq__item"><summary class="m-text-7">What if the ERP can't be reached from the internet?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Leave the return address empty: a scheduled check looks at confirmed shipments by itself and prepares the drafts.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Does it handle partial shipments?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">This version covers complete shipments from one warehouse per order. Partial shipments, tracked goods and automatic cancellations need separate flows.</p></details>
+      </div>
+    </section>
+    <section class="sect" id="guide" aria-labelledby="guide-title">
+      <div class="sect__top"><h2 class="m-text-4" id="guide-title">Further reading</h2></div>
+      <div class="cards">
+        <article class="card card--link"><h3 class="card__title"><a href="/en/blog/connecting-erp-and-wms-stokka-connection/">Connecting ERP and WMS</a></h3><p class="card__text">What Stokka Connection does, step by step.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="https://www.titechdigital.it/en/blog/">TiTech Digital blog</a></h3><p class="card__text">Guides on warehouse software and more.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="https://www.titechdigital.it/en/stokka/">Stokka WMS</a></h3><p class="card__text">TiTech Digital's warehouse management software.</p></article>
+      </div>
+    </section>
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Let's connect your ERP to the warehouse<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Tell us how you work today and what you want to keep under control. We reply with a first assessment, no strings attached.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="https://www.titechdigital.it/en/contact/"><span>Write to TiTech</span></a>
+          <a class="m-link" href="mailto:info@titechdigital.it" style="color:inherit"><span class="m-link__label">info@titechdigital.it</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" class="footer--erp" data-8b-section="footer">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTechERP</p>
+      <p class="m-text">The Italian ERP that talks to the warehouse. Built in Novara by TiTech Digital.</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/contact/">Book a demo</a>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <nav class="footer__col" aria-label="Product">
+      <p class="m-text-6 footer__label">Product</p>
+      <a class="m-link-2" href="/en/features/">Features and status</a><a class="m-link-2" href="/en/e-invoicing/">E-invoicing</a><a class="m-link-2" href="/en/stokka-connection/">Stokka Connection</a><a class="m-link-2" href="/en/blog/erp-small-business-simple-mode/">Simple mode</a><a class="m-link-2" href="/en/blog/italian-chart-of-accounts-erp/">Italian chart of accounts</a><a class="m-link-2" href="https://www.titechdigital.it/en/stokka/">Stokka WMS</a>
+    </nav>
+    <nav class="footer__col" aria-label="Guides">
+      <p class="m-text-6 footer__label">Guides</p>
+      <a class="m-link-2" href="/en/blog/what-is-an-erp-guide-for-smes/">What is an ERP</a><a class="m-link-2" href="/en/blog/how-much-does-an-erp-cost/">How much does an ERP cost</a><a class="m-link-2" href="/en/blog/e-invoicing-erp-sdi-submission/">E-invoicing and the SdI</a><a class="m-link-2" href="/en/blog/sales-cycle-erp-quote-order-delivery-note-invoice/">Quote, order, delivery note, invoice</a><a class="m-link-2" href="/en/blog/automatic-bank-reconciliation-erp/">Bank reconciliation</a><a class="m-link-2" href="/en/blog/from-excel-to-erp-importing-data/">From Excel to ERP</a><a class="m-link-2" href="/en/blog/">All guides</a>
+    </nav>
+    <nav class="footer__col" aria-label="TiTech Digital">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/">TiTech Digital website</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/about/">About us</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/services/">Services</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/contact/">Contact</a>
+    </nav>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Hello%20TiTech,%20I'm%20writing%20from%20the%20TiTechERP%20website.">WhatsApp</a>
+    <span>Novara, Italy</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · VAT no. IT02829190038 · <a href="https://www.titechdigital.it/en/privacy/" style="color:inherit">Privacy</a> · <a href="https://www.titechdigital.it/en/cookies/" style="color:inherit">Cookies</a></p><p>TiTechERP is a product of <a href="https://www.titechdigital.it/en/" style="color:inherit">TiTech Digital</a></p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261212" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/flow.js?v=2" defer></script>
+</body>
+</html>

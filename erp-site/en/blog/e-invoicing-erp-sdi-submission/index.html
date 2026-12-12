@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-invoicing from an ERP: how submission to the SdI works</title>
+<meta name="description" content="How an ERP creates the FatturaPA file and sends it to the SdI through an intermediary, what can go wrong and what to verify with your accountant before using it.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="TiTechERP">
+<meta property="og:title" content="E-invoicing from an ERP: how submission to the SdI works">
+<meta property="og:description" content="How an ERP creates the FatturaPA file and sends it to the SdI through an intermediary, what can go wrong and what to verify with your accountant before using it.">
+<meta property="og:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:modified_time" content="2026-12-12">
+<meta property="article:section" content="Italy">
+<link rel="canonical" href="https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/">
+<link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/fattura-elettronica-erp-invio-sdi/">
+<link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/">
+<link rel="alternate" hreflang="x-default" href="https://erp.titechdigital.it/blog/fattura-elettronica-erp-invio-sdi/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/titecherp-icon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/assets/img/titecherp-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/titecherp-apple-touch.png?v=3">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/erp-home.css?v=4">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://erp.titechdigital.it/en/#website",
+      "url": "https://erp.titechdigital.it/en/",
+      "name": "TiTechERP",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TiTechERP",
+          "item": "https://erp.titechdigital.it/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://erp.titechdigital.it/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "E-invoicing from an ERP: how submission to the SdI works",
+          "item": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/#article",
+      "headline": "E-invoicing from an ERP: how submission to the SdI works",
+      "description": "How an ERP creates the FatturaPA file and sends it to the SdI through an intermediary, what can go wrong and what to verify with your accountant before using it.",
+      "url": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/",
+      "mainEntityOfPage": {
+        "@id": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/#webpage"
+      },
+      "inLanguage": "en",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "articleSection": "Italy",
+      "keywords": "e-invoicing ERP, SdI submission, FatturaPA, SdI intermediary, e-invoice management software",
+      "image": "https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://erp.titechdigital.it/en/blog/#blog",
+        "name": "TiTechERP Blog",
+        "url": "https://erp.titechdigital.it/en/blog/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/#webpage",
+      "url": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/",
+      "name": "E-invoicing from an ERP: how submission to the SdI works",
+      "inLanguage": "en",
+      "description": "How an ERP creates the FatturaPA file and sends it to the SdI through an intermediary, what can go wrong and what to verify with your accountant before using it.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/en/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/#faq",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/#webpage"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a valid file enough?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No: you also need submission to the SdI and a check of the outcome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the invoice is rejected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is considered not issued: it must be corrected and resent in time. Ask your accountant how to count the days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the ERP archive invoices for ten years?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In TiTechERP archiving is not handled: it has to be arranged with the intermediary or the Revenue Agency service."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav__brand" href="/en/" aria-label="TiTechERP, home"><img src="/assets/img/titecherp-logo.svg?v=3" width="30" height="30" alt=""><span>TiTech<span class="nav__erp">ERP</span></span></a>
+  <nav class="nav__links" aria-label="Main navigation"><ul><li><a class="m-link-2" href="/en/features/">Features</a></li><li><a class="m-link-2" href="/en/stokka-connection/">Stokka Connection</a></li><li><a class="m-link-2" href="/en/e-invoicing/">E-invoicing</a></li><li><a class="m-link-2" href="/en/blog/">Blog</a></li><li><a class="m-link-2" href="https://www.titechdigital.it/en/stokka/">Stokka WMS</a></li></ul></nav>
+  <a class="nav__lang" href="/blog/fattura-elettronica-erp-invio-sdi/" hreflang="it" lang="it" aria-label="Passa all'italiano">IT</a>
+  <a class="m-btn nav__cta" href="https://www.titechdigital.it/en/contact/"><span class="m-btn__label">Book a demo</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/en/" aria-label="TiTechERP, home"><img src="/assets/img/logo.svg?v=3" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/blog/fattura-elettronica-erp-invio-sdi/" hreflang="it" lang="it" aria-label="Passa all'italiano">Italiano</a>
+      <button class="m-icon menu__close" type="button" aria-label="Close the menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list"><li><a href="/en/">TiTechERP<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/features/">Features<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/stokka-connection/">Stokka Connection<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/e-invoicing/">E-invoicing<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/en/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="https://www.titechdigital.it/en/contact/">Contact<span class="m-dot" aria-hidden="true"></span></a></li></ul>
+    <p class="m-text menu__foot">TiTechERP · a product by TiTech Digital, Novara, Italy</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/en/">TiTechERP</a></li><li><a href="/en/blog/">Blog</a></li><li aria-current="page">E-invoicing from an ERP: how submission to the SdI works</li></ol></nav>
+    <div class="head">
+      <p class="m-eyebrow">Blog · Italy</p>
+      <h1 class="m-text-3 head__title">E-invoicing from an ERP: how submission to the SdI works<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">To issue an e-invoice in Italy you need an XML file in the FatturaPA format and a submission to the Exchange System (SdI). An ERP can do both, but there are points to verify before relying on it.</p>
+      <div class="head__actions"><a class="m-btn" href="https://www.titechdigital.it/en/contact/"><span>Let's talk</span></a><a class="m-link" href="/en/features/"><span class="m-link__label">TiTechERP features</span></a></div>
+      <p class="byline"><span class="byline__name">TiTech Digital</span><span class="byline__role">Novara · 8 min read</span><time class="byline__date" datetime="2026-12-12">Updated 12 December 2026</time></p>
+    </div>
+    <aside class="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="m-text-7" id="takeaways-title">In brief</h2>
+      <ul>
+        <li><strong>The file and the submission are two things.</strong> A valid file is not yet a delivered invoice.</li>
+        <li><strong>Submission goes through an intermediary.</strong> With a data processing agreement.</li>
+        <li><strong>Rejections must be resent in time.</strong> Your accountant helps you avoid mistakes.</li>
+        <li><strong>Archiving is separate.</strong> It has to be decided.</li>
+      </ul>
+    </aside>
+    <nav class="toc" aria-label="On this page">
+      <ol>
+        <li><a href="#file"><span class="toc__num">01</span><span>The FatturaPA file</span></a></li>
+        <li><a href="#invio"><span class="toc__num">02</span><span>Submission to the SdI</span></a></li>
+        <li><a href="#verifiche"><span class="toc__num">03</span><span>What to verify</span></a></li>
+        <li><a href="#limiti"><span class="toc__num">04</span><span>What isn't there yet</span></a></li>
+      </ol>
+    </nav>
+    <section class="sect" id="file" aria-labelledby="file-title">
+      <div class="sect__top"><h2 class="m-text-4" id="file-title">The FatturaPA file</h2><p class="m-text">The official schema.</p></div>
+      <div class="prose">
+        <p>The file has a format defined by the Italian Revenue Agency. A good ERP generates it when you confirm the invoice and checks it against the official schema. TiTechERP produces the FatturaPA 1.2.2 format and checks it on 12 document types: recipient code, PEC, reason, payment instalments and VAT chargeability are covered.</p>
+      </div>
+    </section>
+    <section class="sect" id="invio" aria-labelledby="invio-title">
+      <div class="sect__top"><h2 class="m-text-4" id="invio-title">Submission to the SdI</h2><p class="m-text">Through an intermediary.</p></div>
+      <div class="prose">
+        <p>The file can leave the ERP for the SdI through an intermediary that has access to the system. The issuing company must be registered with the intermediary using its VAT number. On the invoice you see the status and the outcome message.</p><p>In TiTechERP, submission is tested only in the intermediary's test environment: that is why we do not write “compliant” until the checks are completed. More details on the <a href="/en/e-invoicing/">e-invoicing</a> page.</p>
+      </div>
+    </section>
+    <section class="sect" id="verifiche" aria-labelledby="verifiche-title">
+      <div class="sect__top"><h2 class="m-text-4" id="verifiche-title">What to verify</h2><p class="m-text">With your accountant.</p></div>
+      <div class="prose">
+        <ul><li>The data processing agreement with the intermediary and where the servers are.</li><li>A test invoice for each case: ordinary, credit note, exempt, stamp duty, split payment, foreign.</li><li>How to archive invoices for ten years.</li><li>What to do when an invoice is rejected: it has to be resent within the deadlines.</li></ul>
+      </div>
+    </section>
+    <section class="sect" id="limiti" aria-labelledby="limiti-title">
+      <div class="sect__top"><h2 class="m-text-4" id="limiti-title">What isn't there yet</h2><p class="m-text">Honesty.</p></div>
+      <div class="prose">
+        <p>Suppliers' invoices (purchase invoices) and the copy to private customers are not handled. Withholding tax and pension fund contributions in the file are indicative: see <a href="/en/blog/withholding-tax-pension-fund-erp/">withholding tax and pension fund</a>.</p>
+      </div>
+    </section>
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top"><h2 class="m-text-4" id="faq-title">Frequently asked questions</h2></div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Is a valid file enough?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No: you also need submission to the SdI and a check of the outcome.</p></details>
+        <details class="faq__item"><summary class="m-text-7">What happens if the invoice is rejected?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">It is considered not issued: it must be corrected and resent in time. Ask your accountant how to count the days.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Does the ERP archive invoices for ten years?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">In TiTechERP archiving is not handled: it has to be arranged with the intermediary or the Revenue Agency service.</p></details>
+      </div>
+    </section>
+    <section class="sect" id="related" aria-labelledby="related-title">
+      <div class="sect__top"><h2 class="m-text-4" id="related-title">Keep reading</h2></div>
+      <div class="cards">
+        <article class="card card--link"><h3 class="card__title"><a href="/en/blog/withholding-tax-pension-fund-erp/">Withholding tax and pension fund in an ERP: what it must calculate</a></h3><p class="card__text">How an ERP handles withholding tax, INPS surcharge and professional pension fund contributions on the…</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/en/blog/italian-chart-of-accounts-erp/">Italian chart of accounts: what it is and how to use it in an ERP</a></h3><p class="card__text">What a chart of accounts is, how the standard Italian one is built (articles 2424 and 2425 of the Civil Code)…</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/en/blog/sales-cycle-erp-quote-order-delivery-note-invoice/">The sales cycle in an ERP: quote, order, delivery note and invoice</a></h3><p class="card__text">How an ERP follows a sale from quote to invoice: sales order, delivery note, invoicing, collection and…</p></article>
+      </div>
+    </section>
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Let's talk about your ERP<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Tell us how you work today and what you want to keep under control. We reply with a first assessment, no strings attached.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="https://www.titechdigital.it/en/contact/"><span>Write to TiTech</span></a>
+          <a class="m-link" href="mailto:info@titechdigital.it" style="color:inherit"><span class="m-link__label">info@titechdigital.it</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" class="footer--erp" data-8b-section="footer">
+  <div class="footer__grid">
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTechERP</p>
+      <p class="m-text">The Italian ERP that talks to the warehouse. Built in Novara by TiTech Digital.</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/contact/">Book a demo</a>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <nav class="footer__col" aria-label="Product">
+      <p class="m-text-6 footer__label">Product</p>
+      <a class="m-link-2" href="/en/features/">Features and status</a><a class="m-link-2" href="/en/e-invoicing/">E-invoicing</a><a class="m-link-2" href="/en/stokka-connection/">Stokka Connection</a><a class="m-link-2" href="/en/blog/erp-small-business-simple-mode/">Simple mode</a><a class="m-link-2" href="/en/blog/italian-chart-of-accounts-erp/">Italian chart of accounts</a><a class="m-link-2" href="https://www.titechdigital.it/en/stokka/">Stokka WMS</a>
+    </nav>
+    <nav class="footer__col" aria-label="Guides">
+      <p class="m-text-6 footer__label">Guides</p>
+      <a class="m-link-2" href="/en/blog/what-is-an-erp-guide-for-smes/">What is an ERP</a><a class="m-link-2" href="/en/blog/how-much-does-an-erp-cost/">How much does an ERP cost</a><a class="m-link-2" href="/en/blog/e-invoicing-erp-sdi-submission/">E-invoicing and the SdI</a><a class="m-link-2" href="/en/blog/sales-cycle-erp-quote-order-delivery-note-invoice/">Quote, order, delivery note, invoice</a><a class="m-link-2" href="/en/blog/automatic-bank-reconciliation-erp/">Bank reconciliation</a><a class="m-link-2" href="/en/blog/from-excel-to-erp-importing-data/">From Excel to ERP</a><a class="m-link-2" href="/en/blog/">All guides</a>
+    </nav>
+    <nav class="footer__col" aria-label="TiTech Digital">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/">TiTech Digital website</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/about/">About us</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/services/">Services</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/en/contact/">Contact</a>
+    </nav>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Hello%20TiTech,%20I'm%20writing%20from%20the%20TiTechERP%20website.">WhatsApp</a>
+    <span>Novara, Italy</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · VAT no. IT02829190038 · <a href="https://www.titechdigital.it/en/privacy/" style="color:inherit">Privacy</a> · <a href="https://www.titechdigital.it/en/cookies/" style="color:inherit">Cookies</a></p><p>TiTechERP is a product of <a href="https://www.titechdigital.it/en/" style="color:inherit">TiTech Digital</a></p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261212" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/flow.js?v=2" defer></script>
+</body>
+</html>

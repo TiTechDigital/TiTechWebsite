@@ -1,79 +1,231 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://erp.titechdigital.it/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/funzioni/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/funzioni/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/features/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/stokka-connection/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/stokka-connection/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/stokka-connection/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/fattura-elettronica/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/fattura-elettronica/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/e-invoicing/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/cose-un-erp-guida-pmi/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/cose-un-erp-guida-pmi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/what-is-an-erp-guide-for-smes/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/connecting-erp-and-wms-stokka-connection/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/fattura-elettronica-erp-invio-sdi/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/fattura-elettronica-erp-invio-sdi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/ritenuta-acconto-cassa-previdenziale-gestionale/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/ritenuta-acconto-cassa-previdenziale-gestionale/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/withholding-tax-pension-fund-erp/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/piano-dei-conti-italiano-erp/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/piano-dei-conti-italiano-erp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/italian-chart-of-accounts-erp/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/erp-piccole-imprese-modalita-semplice/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-piccole-imprese-modalita-semplice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/erp-small-business-simple-mode/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/da-excel-a-erp-importare-dati/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/da-excel-a-erp-importare-dati/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/from-excel-to-erp-importing-data/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/erp-cloud-backup-accessi-sicurezza/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-cloud-backup-accessi-sicurezza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/cloud-erp-backup-access-security/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/erp-punto-vendita-cassa-giacenza/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-punto-vendita-cassa-giacenza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/erp-point-of-sale-till-stock/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/quanto-costa-un-erp-cosa-incide/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/quanto-costa-un-erp-cosa-incide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/how-much-does-an-erp-cost/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/erp-aziende-manifatturiere-distinta-base-ordini-di-lavoro/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-aziende-manifatturiere-distinta-base-ordini-di-lavoro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/erp-manufacturing-bill-of-materials-work-orders/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/lotti-numeri-di-serie-erp/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/lotti-numeri-di-serie-erp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/lots-serial-numbers-erp-traceability/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/ciclo-attivo-ordine-ddt-fattura-erp/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/ciclo-attivo-ordine-ddt-fattura-erp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/sales-cycle-erp-quote-order-delivery-note-invoice/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/blog/riconciliazione-bancaria-automatica-erp/</loc>
     <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/riconciliazione-bancaria-automatica-erp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/automatic-bank-reconciliation-erp/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/features/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/features/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/funzioni/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/stokka-connection/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/stokka-connection/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/stokka-connection/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/e-invoicing/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/e-invoicing/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/fattura-elettronica/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/what-is-an-erp-guide-for-smes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/what-is-an-erp-guide-for-smes/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/cose-un-erp-guida-pmi/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/connecting-erp-and-wms-stokka-connection/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/connecting-erp-and-wms-stokka-connection/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/e-invoicing-erp-sdi-submission/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/fattura-elettronica-erp-invio-sdi/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/withholding-tax-pension-fund-erp/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/withholding-tax-pension-fund-erp/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/ritenuta-acconto-cassa-previdenziale-gestionale/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/italian-chart-of-accounts-erp/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/italian-chart-of-accounts-erp/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/piano-dei-conti-italiano-erp/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/erp-small-business-simple-mode/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/erp-small-business-simple-mode/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-piccole-imprese-modalita-semplice/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/from-excel-to-erp-importing-data/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/from-excel-to-erp-importing-data/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/da-excel-a-erp-importare-dati/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/cloud-erp-backup-access-security/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/cloud-erp-backup-access-security/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-cloud-backup-accessi-sicurezza/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/erp-point-of-sale-till-stock/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/erp-point-of-sale-till-stock/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-punto-vendita-cassa-giacenza/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/how-much-does-an-erp-cost/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/how-much-does-an-erp-cost/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/quanto-costa-un-erp-cosa-incide/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/erp-manufacturing-bill-of-materials-work-orders/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/erp-manufacturing-bill-of-materials-work-orders/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/erp-aziende-manifatturiere-distinta-base-ordini-di-lavoro/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/lots-serial-numbers-erp-traceability/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/lots-serial-numbers-erp-traceability/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/lotti-numeri-di-serie-erp/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/sales-cycle-erp-quote-order-delivery-note-invoice/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/sales-cycle-erp-quote-order-delivery-note-invoice/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/ciclo-attivo-ordine-ddt-fattura-erp/"/>
+  </url>
+  <url>
+    <loc>https://erp.titechdigital.it/en/blog/automatic-bank-reconciliation-erp/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/blog/automatic-bank-reconciliation-erp/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/riconciliazione-bancaria-automatica-erp/"/>
   </url>
 </urlset>
