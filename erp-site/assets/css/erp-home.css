@@ -165,3 +165,14 @@
 @media (hover:hover){.xplay:hover{background:rgba(16,25,35,.92)}}
 .xt__tabs{display:flex;width:max-content}
 .nav__erp{color:#38BDF8;margin-left:.16em}
+
+/* italian parts: simple rows */
+.xrows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ln-d)}
+.xrows li{display:grid;grid-template-columns:40px 1fr;gap:6px 16px;align-items:start;padding:22px 0;border-bottom:1px solid var(--ln-d)}
+.xrows__i{grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:color-mix(in srgb,#fff 7%,var(--ink));color:#7DD3FC}
+.xrows__i svg{width:20px;height:20px}
+.xrows h3{margin:0 0 6px;font-size:1.125rem;font-weight:600}
+.xrows p{margin:0;color:var(--mut-d);font-size:1rem;line-height:1.55;max-width:62ch}
+.xrows p a{color:#7DD3FC;text-underline-offset:3px}
+.xrows .xs{grid-column:2;justify-self:start;margin-top:8px}
+@media(min-width:760px){.xrows li{grid-template-columns:40px 1fr auto;align-items:center}.xrows__i{grid-row:auto}.xrows .xs{grid-column:auto;margin-top:0}}
