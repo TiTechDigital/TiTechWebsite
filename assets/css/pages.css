@@ -724,3 +724,8 @@ body {
   .mbar a.mbar__tel { flex: 1 1 0; }
 }
 @media (max-width: 359px) { .mbar a { font-size: 13px; } }
+
+/* Founder block */
+.founder { display: grid; gap: 28px; align-items: start; }
+.founder__img { width: 100%; max-width: 320px; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; }
+@media (min-width: 800px) { .founder { grid-template-columns: 320px 1fr; gap: 48px; } }
