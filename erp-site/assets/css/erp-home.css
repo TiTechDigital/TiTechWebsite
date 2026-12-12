@@ -1,0 +1,17 @@
+.hv{margin-top:48px;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.1)}
+.hv video{display:block;width:100%;height:auto;background:#0f1722}
+.hv__cap{margin:10px 0 0;font-size:.85rem;opacity:.7}
+.flow__tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:28px}
+.flow__tabs [role=tab]{flex:none;border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer;background:transparent;color:inherit;opacity:.7}
+.flow__tabs [role=tab][aria-selected=true]{background:#3158d8;color:#fff;opacity:1}
+.flow__pan{display:grid;gap:28px;grid-template-columns:1fr;align-items:start}
+@media(min-width:900px){.flow__pan{grid-template-columns:.85fr 1.6fr}}
+.flow__pan[hidden]{display:none}
+.flow__pan h3{margin:0 0 10px;font-size:1.5rem;line-height:1.2}
+.flow__pan ul{margin:16px 0 0;padding-left:1.1em}
+.flow__pan picture img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 18px 44px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.1)}
+.flow:not(.is-js) .flow__tabs{display:none}
+.flow:not(.is-js) .flow__pan{margin-bottom:56px}
+.hand{display:grid;gap:36px;align-items:center;margin-top:56px}
+@media(min-width:900px){.hand{grid-template-columns:1fr 280px}}
+.hand img{display:block;width:260px;max-width:100%;height:auto;border-radius:28px;box-shadow:0 18px 44px rgba(0,0,0,.3);margin:0 auto}

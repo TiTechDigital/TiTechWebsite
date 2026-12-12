@@ -28,6 +28,7 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/erp-home.css?v=1">
 <link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
 <script type="application/ld+json">
 {
@@ -180,6 +181,8 @@
         </div>
       </div>
     </div>
+    <div class="hv"><video autoplay muted loop playsinline controls preload="metadata" poster="/assets/site/stokka-in-azione-poster.webp" aria-label="Il magazzino collegato al gestionale: Stokka in azione, con cruscotto, giacenze, ricevimento, prelievo guidato, ubicazioni e ordini"><source src="/assets/site/stokka-in-azione.mp4" type="video/mp4"></video></div>
+    <p class="hv__cap">Il magazzino collegato al gestionale: Stokka WMS in azione.</p>
     <section class="sect" id="dentro" aria-labelledby="dentro-title">
       <div class="sect__top"><h2 class="m-text-4" id="dentro-title">Cosa c'è dentro</h2><p class="m-text">Un gestionale completo, basato su ERPNext.</p></div>
       <div class="tiles">
@@ -204,6 +207,20 @@
         <article class="tile"><h3>Documentazione in italiano</h3><p><strong>Pronto.</strong> Guide passo per passo in italiano dentro il prodotto, con i limiti scritti chiari.</p></article>
       </div>
       <p class="m-text">Per ogni voce scriviamo lo stato reale: <strong>Pronto</strong>, <strong>In prova</strong> o <strong>Da verificare</strong>. Non diciamo «a norma» dove non lo abbiamo ancora verificato.</p>
+    </section>
+    <section class="sect" id="flusso" aria-labelledby="flusso-title">
+      <div class="sect__top"><h2 class="m-text-4" id="flusso-title">Dal camion al cliente, un passaggio alla volta</h2><p class="m-text">Quattro momenti del magazzino, schermate vere di Stokka, il WMS che si collega al gestionale.</p></div>
+<div class="flow" data-flow><div class="flow__tabs" role="tablist" aria-label="Il flusso di magazzino"><button type="button" role="tab" id="tab-ricevi" aria-controls="pan-ricevi" aria-selected="true" class="m-link"><span class="m-link__label">01 Ricevi</span></button><button type="button" role="tab" id="tab-stocca" aria-controls="pan-stocca" aria-selected="false" class="m-link"><span class="m-link__label">02 Stocca</span></button><button type="button" role="tab" id="tab-preleva" aria-controls="pan-preleva" aria-selected="false" class="m-link"><span class="m-link__label">03 Preleva</span></button><button type="button" role="tab" id="tab-spedisci" aria-controls="pan-spedisci" aria-selected="false" class="m-link"><span class="m-link__label">04 Spedisci</span></button></div><div class="flow__pan" role="tabpanel" id="pan-ricevi" aria-labelledby="tab-ricevi"><div><h3>La merce arriva, il sistema sa già cosa aspettarsi</h3><p class="m-text">L'arrivo è registrato prima che il camion attracchi. In banchina si contano i colli e le differenze restano scritte, con chi le ha viste e quando.</p><ul><li>Arrivi attesi con quantità per riga</li><li>Differenze e danni registrati alla banchina</li><li>Ubicazione suggerita per lo stoccaggio</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-entrate.webp"><img src="/assets/site/entrate.webp" alt="Ricevimenti attesi in Stokka, con fornitore, arrivo e stato" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="pan-stocca" aria-labelledby="tab-stocca"><div><h3>Ogni articolo ha un indirizzo</h3><p class="m-text">La giacenza è per sede, zona e scaffale. Le quantità tornano nel gestionale come dato di riferimento.</p><ul><li>Giacenza per ubicazione, aggiornata a ogni movimento</li><li>Mappa del magazzino con l'utilizzo per zona</li><li>Rettifiche solo con approvazione</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-ubicazioni.webp"><img src="/assets/site/ubicazioni.webp" alt="La mappa delle ubicazioni di Stokka con l'utilizzo per zona" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="pan-preleva" aria-labelledby="tab-preleva"><div><h3>Il palmare ferma l'errore prima che parta</h3><p class="m-text">L'operatore scansiona prima lo scaffale, poi l'articolo. Se uno dei due è sbagliato il palmare lo dice subito.</p><ul><li>Prelievo guidato per priorità</li><li>Scansione di ubicazione e articolo</li><li>Mancanti e salti con il motivo</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-prelievo.webp"><img src="/assets/site/prelievo.webp" alt="Prelievo guidato in Stokka: ubicazione da raggiungere, articolo e quantità" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="pan-spedisci" aria-labelledby="tab-spedisci"><div><h3>Ogni ordine ha uno stato che tutti vedono</h3><p class="m-text">Un ordine di vendita confermato nel gestionale arriva al magazzino; alla spedizione il gestionale prepara la bozza del documento di trasporto da confermare.</p><ul><li>Stato di ogni ordine in un colpo d'occhio</li><li>Bozza di DDT nel gestionale alla spedizione</li><li>Etichette e link di tracking</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-ordini.webp"><img src="/assets/site/ordini.webp" alt="Elenco ordini di Stokka per canale e stato" width="1800" height="1125" loading="lazy"></picture></div></div>
+<div class="hand"><div><p class="m-text">Dal capannone il segnale non sempre arriva. Il palmare di Stokka continua a lavorare offline: ricevimento, prelievo, spostamenti e conteggi restano sul dispositivo finché la rete non torna, senza doppioni, e si blocca da solo dopo un po' di inattività.</p></div><img src="/assets/site/palmare.webp" alt="Il menu del palmare di Stokka: ricevi, stoccaggio, preleva, conteggio, sposta, cerca" width="780" height="1316" loading="lazy"></div>
+    </section>
+    <section class="sect" id="fiducia" aria-labelledby="fiducia-title">
+      <div class="sect__top"><h2 class="m-text-4" id="fiducia-title">Perché puoi fidarti di un gestionale che non conosci ancora</h2></div>
+      <div class="tiles">
+        <article class="tile"><h3>Lo scriviamo noi, a Novara</h3><p>TiTechERP è basato su ERPNext (GPL v3) e lo adattiamo noi. Chi risponde alle tue domande è la squadra che lo configura.</p></article>
+        <article class="tile"><h3>Stato scritto chiaro</h3><p>Per ogni parte diciamo se è pronta, in prova o da verificare. Non scriviamo «a norma» dove non è stato verificato.</p></article>
+        <article class="tile"><h3>Un magazzino fatto da noi</h3><p>Il magazzino si collega a Stokka WMS, sviluppato da TiTech Digital, con test automatici e sicurezza documentata nel registro CSA STAR.</p></article>
+        <article class="tile"><h3>I dati restano tuoi</h3><p>Software open source: nessun vincolo di licenza e dati sempre esportabili. Backup notturno fuori dal server.</p></article>
+      </div>
     </section>
     <section class="sect" id="connection" aria-labelledby="connection-title">
       <div class="sect__top"><h2 class="m-text-4" id="connection-title">Gestionale e magazzino, ognuno al suo posto</h2></div>
@@ -304,5 +321,6 @@
 </footer>
 <script src="/assets/js/pages.js?v=20261115" defer></script>
 <script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/flow.js" defer></script>
 </body>
 </html>
