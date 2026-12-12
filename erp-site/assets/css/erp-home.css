@@ -176,3 +176,16 @@
 .xrows p a{color:#7DD3FC;text-underline-offset:3px}
 .xrows .xs{grid-column:2;justify-self:start;margin-top:8px}
 @media(min-width:760px){.xrows li{grid-template-columns:40px 1fr auto;align-items:center}.xrows__i{grid-row:auto}.xrows .xs{grid-column:auto;margin-top:0}}
+
+/* header: full-width bar instead of floating pills */
+.nav{height:64px;padding:0 clamp(16px,4vw,32px);gap:16px;pointer-events:auto}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(16,25,35,.84);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav__brand{background:transparent;padding:0;min-height:44px;color:#fff}
+.nav__links{background:transparent;padding:0;margin-inline:auto}
+.nav__links a{margin:0 12px;padding-block:12px;color:rgba(255,255,255,.78);font-size:15px}
+.nav__links a:hover{color:#fff}
+.nav__cta{box-shadow:none;min-height:44px}
+.nav__menu{margin-left:auto;min-height:44px;background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
+.nav__menu::before,.nav__menu::after{display:none}
+.nav__menu .m-btn__label{color:#fff}
+@media(max-width:959px){.nav__menu{margin-left:auto}}
