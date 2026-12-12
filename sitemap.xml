@@ -1769,4 +1769,60 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/wms-edi-erp-novara-interport/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/wms-edi-erp-novara-interporto/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/claude-and-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/stokka/claude-and-chatgpt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/claude-and-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/cose-mcp-in-parole-semplici/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/cose-mcp-in-parole-semplici/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/what-is-mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/cose-mcp-in-parole-semplici/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/what-is-mcp/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/cose-mcp-in-parole-semplici/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/what-is-mcp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/cose-mcp-in-parole-semplici/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/chiedere-a-claude-le-giacenze-del-magazzino/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/chiedere-a-claude-le-giacenze-del-magazzino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/asking-claude-for-warehouse-stock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/chiedere-a-claude-le-giacenze-del-magazzino/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/asking-claude-for-warehouse-stock/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/chiedere-a-claude-le-giacenze-del-magazzino/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/asking-claude-for-warehouse-stock/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/chiedere-a-claude-le-giacenze-del-magazzino/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/collegare-stokka-a-claude-o-chatgpt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/collegare-stokka-a-claude-o-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/connect-stokka-to-claude-or-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/collegare-stokka-a-claude-o-chatgpt/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/connect-stokka-to-claude-or-chatgpt/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/collegare-stokka-a-claude-o-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/connect-stokka-to-claude-or-chatgpt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/collegare-stokka-a-claude-o-chatgpt/"/>
+  </url>
 </urlset>

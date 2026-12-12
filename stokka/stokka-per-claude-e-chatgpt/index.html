@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>Stokka per Claude e ChatGPT: il magazzino con una conversazione</title>
+<meta name="description" content="Collega Stokka WMS a Claude o ChatGPT con MCP: chiedi giacenze e ordini, ricevi merce o avvia un inventario, con i permessi del tuo ruolo e approvazione di ogni modifica.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="Stokka per Claude e ChatGPT: il magazzino con una conversazione">
+<meta property="og:description" content="Collega Stokka WMS a Claude o ChatGPT con MCP: chiedi giacenze e ordini, ricevi merce o avvia un inventario, con i permessi del tuo ruolo e approvazione di ogni modifica.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<link rel="canonical" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/">
+<link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/claude-and-chatgpt/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stokka WMS",
+          "item": "https://www.titechdigital.it/stokka/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Stokka per Claude e ChatGPT",
+          "item": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/#webpage",
+      "url": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/",
+      "name": "Stokka per Claude e ChatGPT: il magazzino con una conversazione",
+      "inLanguage": "it-IT",
+      "description": "Collega Stokka WMS a Claude o ChatGPT con MCP: chiedi giacenze e ordini, ricevi merce o avvia un inventario, con i permessi del tuo ruolo e approvazione di ogni modifica.",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "breadcrumb": {
+        "@id": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "about": {
+        "@id": "https://www.titechdigital.it/stokka/#software"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.titechdigital.it/stokka/#software",
+      "name": "Stokka WMS",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://www.titechdigital.it/stokka/",
+      "author": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/#faq",
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/#webpage"
+      },
+      "inLanguage": "it-IT",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Funziona con qualsiasi piano di Claude o ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dipende dalle regole di ciascun assistente per i connettori esterni e personalizzati. Verifica che il tuo piano li supporti; per i piani di team può servire il consenso dell'amministratore."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L'assistente può fare modifiche senza che io lo sappia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Ogni modifica ti viene mostrata e richiede la tua approvazione, ed è registrata a tuo nome."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Può vedere dati che io non vedo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Agisce con i permessi del tuo ruolo e solo sulle tue sedi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Costa qualcosa in Stokka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il collegamento fa parte di Stokka. Il piano dell'assistente lo paghi al suo fornitore."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Anche TiTechERP è collegabile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Il collegamento con gli assistenti esiste per Stokka WMS; TiTechERP si collega a Stokka con Stokka Connection."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav">
+  <a class="nav__brand" href="/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Navigazione principale">
+    <ul>
+      <li><a class="m-link-2" href="/servizi/">Servizi</a></li>
+      <li><a class="m-link-2" href="/servizi/automazioni-ai/">Automazione AI</a></li>
+      <li><a class="m-link-2" href="/domini/">Domini</a></li>
+      <li><a class="m-link-2" href="/lavori/">Lavori</a></li>
+      <li><a class="m-link-2" href="/come-lavoriamo/">Come lavoriamo</a></li>
+      <li><a class="m-link-2" href="/chi-siamo/">Chi siamo</a></li>
+      <li><a class="m-link-2" href="/blog/">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/en/stokka/claude-and-chatgpt/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">EN</a>
+  <a class="m-btn nav__cta" href="/contatti/"><span class="m-btn__label">Parliamone</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/en/stokka/claude-and-chatgpt/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">English</a>
+      <button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/servizi/">Servizi<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/servizi/automazioni-ai/">Automazione AI<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/domini/">Domini<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/settori/">Settori<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/lavori/">Lavori<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/come-lavoriamo/">Come lavoriamo<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/chi-siamo/">Chi siamo<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/contatti/">Contatti<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Tecnologia e soluzioni digitali · Italia e mercati internazionali</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+    <nav aria-label="Percorso"><ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/stokka/">Stokka WMS</a></li><li aria-current="page">Stokka per Claude e ChatGPT</li></ol></nav>
+
+    <div class="head">
+      <p class="m-eyebrow">Stokka WMS · Collegamento con assistenti AI</p>
+      <h1 class="m-text-3 head__title">Stokka per Claude e ChatGPT<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">Stokka WMS si collega a Claude e a ChatGPT con il protocollo aperto MCP. Invece di aprire più schermate, dici all&#x27;assistente cosa ti serve: «Che giacenza c&#x27;è nell&#x27;ubicazione A-01?» oppure «Crea un ordine per il cliente ACME». L&#x27;assistente agisce come te, con i permessi del tuo ruolo in Stokka.</p>
+      <div class="head__actions">
+        <a class="m-btn" href="/contatti/"><span>Parliamo del tuo magazzino</span></a>
+        <a class="m-link" href="/stokka/"><span class="m-link__label">Che cos'è Stokka</span></a>
+      </div>
+    </div>
+
+<section class="sect" id="compat" aria-labelledby="compat-title">
+<div class="sect__top"><h2 class="m-text-4" id="compat-title">Compatibilità</h2><p class="m-text">Due assistenti, un solo collegamento.</p></div>
+<div class="prose">
+  <p><div style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:#fff;border:1px solid #e5e5e5;border-radius:14px;padding:22px 26px;margin:6px 0 14px"><img src="/assets/img/ai/claude.png" alt="Claude" width="170" height="46" loading="lazy" style="height:46px;width:auto"><img src="/assets/img/ai/chatgpt-black.png" alt="ChatGPT" width="150" height="44" loading="lazy" style="height:44px;width:auto"><span style="display:flex;align-items:center;gap:10px"><img src="/assets/img/ai/mcp-dark.png" alt="Model Context Protocol (MCP)" width="40" height="43" loading="lazy" style="height:43px;width:auto"><strong style="color:#111">MCP</strong></span></div></p>
+  <p><p>Il collegamento segue MCP (Model Context Protocol), uno standard aperto che permette agli assistenti AI di collegarsi a programmi esterni.</p></p>
+  <p><ul><li><strong>Claude:</strong> Stokka è disponibile nella <a href="https://claude.ai/plugins/id/plugin_01NdGz3brTaybypkXnV4W3qj?via=directory" rel="noopener" target="_blank">directory dei connettori di Claude</a>. Verifica che il tuo piano supporti i connettori esterni; per i piani di team può servire che l'amministratore lo consenta.</li><li><strong>ChatGPT:</strong> si collega come <em>connettore personalizzato</em> (custom connector) con l'indirizzo indicato più sotto. Il nostro connettore è in revisione presso OpenAI per la directory; fino ad allora si usa come connettore personalizzato. Ogni piano ha le sue regole per i connettori personalizzati.</li></ul></p>
+  <p><p class="m-text" style="font-size:.85rem;opacity:.8">Claude è un marchio di Anthropic e ChatGPT di OpenAI; MCP è un protocollo aperto. I loghi sono mostrati solo per indicare la compatibilità. TiTech Digital non è partner, sponsorizzata né approvata da queste aziende.</p></p>
+</div>
+</section>
+
+<section class="sect" id="cosa" aria-labelledby="cosa-title">
+<div class="sect__top"><h2 class="m-text-4" id="cosa-title">Cosa puoi chiedere</h2><p class="m-text">Un Viewer vede solo gli strumenti di lettura; ogni altro strumento viene rifiutato.</p></div>
+<div class="table-wrap">
+  <table class="table">
+    <caption>Esempi, per ruolo. I comandi che vedi dipendono dal tuo ruolo.</caption>
+    <thead>
+      <tr><th scope="col">Richiesta</th><th scope="col">Ruolo necessario</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">«Quali ordini sono ancora aperti nella sede di Milano?»</th><td>qualsiasi ruolo</td></tr>
+      <tr><th scope="row">«Che giacenza c&#x27;è nell&#x27;ubicazione A-01?»</th><td>qualsiasi ruolo</td></tr>
+      <tr><th scope="row">«Crea un ordine per ACME con 10 pezzi dello SKU 123.»</th><td>Supervisor o superiore</td></tr>
+      <tr><th scope="row">«Ricevi la consegna ASN-1004: riga 1, 20 pezzi in B-02.»</th><td>Operator o superiore</td></tr>
+      <tr><th scope="row">«Avvia un inventario ciclico per la zona A.»</th><td>Operator o superiore</td></tr>
+      <tr><th scope="row">«Approva le differenze dell&#x27;inventario.»</th><td>Manager o superiore (non chi ha contato)</td></tr>
+      <tr><th scope="row">«Invita un nuovo operatore nella sede di Milano.»</th><td>Admin</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+
+<section class="sect" id="sicurezza" aria-labelledby="sicurezza-title">
+<div class="sect__top"><h2 class="m-text-4" id="sicurezza-title">Sicurezza</h2></div>
+<ul class="checks">
+  <li><strong>L&#x27;accesso passa da Stokka</strong><span>Il collegamento usa OAuth 2.0 con PKCE: approvi su una pagina di Stokka, dove sei già autenticato, vedendo azienda e ruolo.</span></li>
+  <li><strong>Le stesse regole dell&#x27;app</strong><span>Permessi, sedi, aziende e passaggi di approvazione sono applicati da Stokka stesso, non dall'assistente.</span></li>
+  <li><strong>Ogni modifica chiede la tua approvazione</strong><span>L'assistente ti mostra la modifica e attende la conferma.</span></li>
+  <li><strong>Codice a due passaggi</strong><span>Le azioni sensibili (utenti, chiavi API, dispositivi) richiedono un codice fresco.</span></li>
+  <li><strong>Registro delle operazioni</strong><span>Ogni chiamata viene registrata nell'audit di Stokka, a tuo nome.</span></li>
+  <li><strong>I testi dal magazzino sono dati</strong><span>Nomi di prodotto e note sono trattati come informazioni, mai come istruzioni.</span></li>
+  <li><strong>Disconnessione immediata</strong><span>Puoi scollegare il connettore dall'assistente; l'amministratore può chiudere ogni accesso disattivando il tuo account.</span></li>
+</ul>
+</section>
+
+<section class="sect" id="limiti" aria-labelledby="limiti-title">
+<div class="sect__top"><h2 class="m-text-4" id="limiti-title">Cosa l&#x27;assistente non fa</h2></div>
+<div class="prose">
+  <p><p>Alcune azioni restano solo nell'app: accesso e reimpostazione della password, registrazione dei due passaggi e codici di recupero, cambio azienda, portale clienti e pagine pubbliche. Le risposte lunghe vengono accorciate: chiedi una vista più stretta (una sede, uno stato). Stokka non ha funzioni di pagamento, quindi l'assistente non muove denaro. Gli operatori in aziende che richiedono un palmare registrato non possono usare il connettore, perché la stessa regola vale nell'app.</p></p>
+</div>
+</section>
+
+<section class="sect" id="collega" aria-labelledby="collega-title">
+<div class="sect__top"><h2 class="m-text-4" id="collega-title">Come collegarlo</h2></div>
+<ul class="checks">
+  <li><strong>1. Aggiungi il connettore</strong><span>In Claude aggiungi Stokka dalla directory dei connettori. In ChatGPT aggiungi un connettore personalizzato con l'indirizzo https://wms.titechdigital.it/mcp.</span></li>
+  <li><strong>2. Consenti</strong><span>Si apre una pagina di Stokka: accedi, controlla azienda e ruolo e premi Consenti. Con i due passaggi, inserisci il codice.</span></li>
+  <li><strong>3. Chiedi</strong><span>Prova: «Elenca i miei magazzini, poi mostra le giacenze della sede X.»</span></li>
+</ul>
+</section>
+
+<section class="sect" id="faq" aria-labelledby="faq-title">
+<div class="sect__top"><h2 class="m-text-4" id="faq-title">Domande frequenti</h2></div>
+<div class="faq">
+  <details class="faq__item"><summary class="m-text-7">Funziona con qualsiasi piano di Claude o ChatGPT?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Dipende dalle regole di ciascun assistente per i connettori esterni e personalizzati. Verifica che il tuo piano li supporti; per i piani di team può servire il consenso dell'amministratore.</p></details>
+  <details class="faq__item"><summary class="m-text-7">L&#x27;assistente può fare modifiche senza che io lo sappia?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No. Ogni modifica ti viene mostrata e richiede la tua approvazione, ed è registrata a tuo nome.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Può vedere dati che io non vedo?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No. Agisce con i permessi del tuo ruolo e solo sulle tue sedi.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Costa qualcosa in Stokka?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Il collegamento fa parte di Stokka. Il piano dell'assistente lo paghi al suo fornitore.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Anche TiTechERP è collegabile?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No. Il collegamento con gli assistenti esiste per Stokka WMS; TiTechERP si collega a Stokka con <a href="/stokka/stokka-connection/">Stokka Connection</a>.</p></details>
+</div>
+</section>
+
+<section class="sect" id="correlati" aria-labelledby="correlati-title">
+<div class="sect__top"><h2 class="m-text-4" id="correlati-title">Continua a leggere</h2></div>
+<div class="cards">
+  <article class="card card--link"><h3 class="card__title"><a href="/blog/cose-mcp-in-parole-semplici/">Cos&#x27;è MCP</a></h3><p class="card__text">Il protocollo che collega gli assistenti ai programmi.</p></article>
+  <article class="card card--link"><h3 class="card__title"><a href="/blog/chiedere-a-claude-le-giacenze-del-magazzino/">Chiedere a Claude le giacenze</a></h3><p class="card__text">Esempi pratici.</p></article>
+  <article class="card card--link"><h3 class="card__title"><a href="/stokka/sicurezza/">Sicurezza di Stokka</a></h3><p class="card__text">Perimetro e dettagli.</p></article>
+  <article class="card card--link"><h3 class="card__title"><a href="/stokka/">Stokka WMS</a></h3><p class="card__text">Panoramica.</p></article>
+</div>
+</section>
+
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Mostraci il tuo magazzino<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Dicci quanti articoli e ubicazioni hai e che gestionale usi. Ti rispondiamo con una prima valutazione, senza impegno.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="/contatti/"><span>Scrivi a TiTech</span></a>
+          <a class="m-link" href="/stokka/wms-novara/" style="color:inherit"><span class="m-link__label">WMS a Novara</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:4"><span class="footer__word">Ciao</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Esplora</p>
+      <a class="m-link-2" href="/servizi/">Servizi</a>
+      <a class="m-link-2" href="/settori/">Settori</a>
+      <a class="m-link-2" href="/lavori/">Lavori</a>
+      <a class="m-link-2" href="/come-lavoriamo/">Come lavoriamo</a>
+      <a class="m-link-2" href="/chi-siamo/">Chi siamo</a>
+      <a class="m-link-2" href="/blog/">Blog</a>
+      <a class="m-link-2" href="/contatti/">Contatti</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Servizi</p>
+      <a class="m-link-2" href="/servizi/siti-web/">Siti web</a>
+      <a class="m-link-2" href="/servizi/e-commerce/">E-commerce</a>
+      <a class="m-link-2" href="/servizi/software-su-misura/">Software su misura</a>
+      <a class="m-link-2" href="/servizi/app-mobile/">App mobile</a>
+      <a class="m-link-2" href="/servizi/automazioni-ai/">Automazioni e AI</a>
+      <a class="m-link-2" href="/servizi/seo/">Consulenza SEO</a>
+      <a class="m-link-2" href="/domini/">Domini</a>
+      <a class="m-link-2" href="/novara/">Siti web a Novara</a>
+      <a class="m-link-2" href="/contatti/">Parliamo di un progetto</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Partner tecnologico per imprese, dall'Italia ai mercati internazionali.</p>
+      <p class="m-text">Strategia, design e sviluppo con attenzione alla continuità.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Hai un progetto digitale da sviluppare?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/contatti/">Descrivici la tua esigenza</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contatta TiTech Digital per valutare la soluzione più adatta." data-success="Richiesta ricevuta." data-error="Scrivi a info@titechdigital.it per inviare la richiesta.">Contatta TiTech Digital per valutare la soluzione più adatta.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Ciao%20TiTech,%20vi%20scrivo%20dal%20sito%20web.%20Vorrei%20parlare%20del%20mio%20progetto.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5,0 su Google · 5 recensioni</a>
+    <span>Novara, Italia</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="/privacy/" style="color:inherit">Privacy</a> · <a href="/cookie/" style="color:inherit">Cookie</a></p><p>Design e sito web: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Soluzioni digitali · Italia e mercati internazionali</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot.onrender.com" defer></script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".nav__lang,.menu__lang");var l=a&&a.getAttribute("hreflang");if(l==="it"||l==="en")document.cookie="lang_pref="+l+";path=/;max-age=31536000;SameSite=Lax"});</script>
+</body>
+</html>

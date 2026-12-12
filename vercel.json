@@ -4392,6 +4392,190 @@
       "statusCode": 307
     },
     {
+      "source": "/stokka/stokka-per-claude-e-chatgpt/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/claude-and-chatgpt/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/claude-and-chatgpt/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/stokka-per-claude-e-chatgpt/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/cose-mcp-in-parole-semplici/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/what-is-mcp/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/what-is-mcp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/cose-mcp-in-parole-semplici/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/chiedere-a-claude-le-giacenze-del-magazzino/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/asking-claude-for-warehouse-stock/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/asking-claude-for-warehouse-stock/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/chiedere-a-claude-le-giacenze-del-magazzino/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/collegare-stokka-a-claude-o-chatgpt/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/connect-stokka-to-claude-or-chatgpt/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/connect-stokka-to-claude-or-chatgpt/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/collegare-stokka-a-claude-o-chatgpt/",
+      "statusCode": 307
+    },
+    {
       "source": "/stokka/wms-novara/",
       "has": [
         {
