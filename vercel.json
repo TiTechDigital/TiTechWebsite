@@ -22,6 +22,4606 @@
       "statusCode": 308
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/app-mobile-aziendale-quando-conviene/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/business-mobile-app-when-worth-it/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/business-mobile-app-when-worth-it/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/app-mobile-aziendale-quando-conviene/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/applicazioni-web-personalizzate/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/custom-web-applications/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/custom-web-applications/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/applicazioni-web-personalizzate/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/automazione-ai-pmi-5-processi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/ai-automation-smes-5-processes/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/ai-automation-smes-5-processes/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/automazione-ai-pmi-5-processi/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/chatbot-ai-per-aziende/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/ai-chatbot-for-business/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/ai-chatbot-for-business/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/chatbot-ai-per-aziende/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/codici-a-barre-magazzino-piccole-imprese/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/barcodes-warehouse-small-business/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/barcodes-warehouse-small-business/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/codici-a-barre-magazzino-piccole-imprese/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/come-nasce-stokka-wms/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/how-stokka-wms-started/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/how-stokka-wms-started/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/come-nasce-stokka-wms/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/come-scegliere-hosting-sito-web/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/how-to-choose-website-hosting/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/how-to-choose-website-hosting/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/come-scegliere-hosting-sito-web/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/come-scegliere-una-web-agency/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/how-to-choose-a-web-agency/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/how-to-choose-a-web-agency/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/come-scegliere-una-web-agency/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/come-trovare-clienti-online/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/find-customers-online/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/find-customers-online/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/come-trovare-clienti-online/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/come-vendere-online/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/how-to-sell-online/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/how-to-sell-online/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/come-vendere-online/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/cos-e-un-wms-definizione-funzioni/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/what-is-a-wms-definition-functions/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/what-is-a-wms-definition-functions/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/cos-e-un-wms-definizione-funzioni/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/costo-software-gestionale-personalizzato/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/custom-management-software-cost/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/custom-management-software-cost/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/costo-software-gestionale-personalizzato/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/crm-aziendale-cos-e-come-aiuta/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/business-crm-what-it-is/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/business-crm-what-it-is/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/crm-aziendale-cos-e-come-aiuta/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/da-excel-a-wms-quando-passare/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/from-excel-to-wms-when-to-switch/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/from-excel-to-wms-when-to-switch/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/da-excel-a-wms-quando-passare/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/digitalizzare-magazzino-piano-30-giorni/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/digitalize-warehouse-30-days-plan/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/digitalize-warehouse-30-days-plan/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/digitalizzare-magazzino-piano-30-giorni/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/digitalizzare-piccola-impresa-guida/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/digitalise-small-business-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/digitalise-small-business-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/digitalizzare-piccola-impresa-guida/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/e-commerce-b2b-quando-conviene/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/b2b-ecommerce-when-it-pays-off/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/b2b-ecommerce-when-it-pays-off/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/e-commerce-b2b-quando-conviene/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/errori-magazzino-pmi-come-evitarli/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-errors-smes-how-to-avoid/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-errors-smes-how-to-avoid/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/errori-magazzino-pmi-come-evitarli/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/gestionale-magazzino-aziende-manifatturiere-novarese/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-management-system-manufacturers-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-management-system-manufacturers-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/gestionale-magazzino-aziende-manifatturiere-novarese/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/gestione-magazzino-piccole-imprese-guida/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/small-business-warehouse-management-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/small-business-warehouse-management-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/gestione-magazzino-piccole-imprese-guida/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/gestione-materiali-studio-dentistico-medico/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/dental-medical-practice-materials-management/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/dental-medical-practice-materials-management/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/gestione-materiali-studio-dentistico-medico/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/gestione-scorte-negozio-punto-vendita/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/shop-stock-management-retail/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/shop-stock-management-retail/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/gestione-scorte-negozio-punto-vendita/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/integrazione-wms-erp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/wms-erp-integration-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/wms-erp-integration-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/integrazione-wms-erp/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/inventario-ciclico-magazzino/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-cycle-counting-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-cycle-counting-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/inventario-ciclico-magazzino/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/logistica-novara-magazzino-area-industriale/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/logistics-novara-warehouse-industrial-area/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/logistics-novara-warehouse-industrial-area/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/logistica-novara-magazzino-area-industriale/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/magazzino-ecommerce-piccole-dimensioni/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/small-ecommerce-warehouse/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/small-ecommerce-warehouse/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/magazzino-ecommerce-piccole-dimensioni/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/magazzino-officina-impiantisti-furgoni/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/workshop-installers-warehouse-vans/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/workshop-installers-warehouse-vans/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/magazzino-officina-impiantisti-furgoni/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/magazzino-piccole-imprese-novara-provincia/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/small-business-warehouse-novara-province/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/small-business-warehouse-novara-province/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/magazzino-piccole-imprese-novara-provincia/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/magazzino-ristorante-scorte-scadenze/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/restaurant-warehouse-pantry-expiry-dates/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/restaurant-warehouse-pantry-expiry-dates/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/magazzino-ristorante-scorte-scadenze/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/manutenzione-sito-web/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-maintenance/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-maintenance/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/manutenzione-sito-web/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/migliorare-posizionamento-google/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/improve-google-ranking/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/improve-google-ranking/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/migliorare-posizionamento-google/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/picking-magazzino-metodi-kpi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-picking-methods-kpis/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-picking-methods-kpis/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/picking-magazzino-metodi-kpi/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/preventivo-sito-web-milano/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-quote-milan-8-questions/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-quote-milan-8-questions/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/preventivo-sito-web-milano/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/quando-rifare-il-sito-web-aziendale/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/when-to-rebuild-business-website/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/when-to-rebuild-business-website/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/quando-rifare-il-sito-web-aziendale/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/quanto-costa-ecommerce-2026/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/ecommerce-cost-2026/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/ecommerce-cost-2026/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/quanto-costa-ecommerce-2026/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/quanto-costa-manutenzione-sito-web/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-maintenance-cost/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-maintenance-cost/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/quanto-costa-manutenzione-sito-web/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/quanto-costa-sito-web-italia-2026/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-cost-italy-2026/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-cost-italy-2026/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/quanto-costa-sito-web-italia-2026/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/quanto-costa-un-wms-in-italia/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/how-much-does-a-wms-cost-in-italy/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/how-much-does-a-wms-cost-in-italy/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/quanto-costa-un-wms-in-italia/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/quanto-tempo-per-posizionarsi-su-google/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/how-long-to-rank-on-google/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/how-long-to-rank-on-google/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/quanto-tempo-per-posizionarsi-su-google/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/ridurre-costi-magazzino-piccola-impresa/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/reduce-warehouse-costs-small-business/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/reduce-warehouse-costs-small-business/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/ridurre-costi-magazzino-piccola-impresa/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/seo-locale-clienti-nella-tua-citta/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/local-seo-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/local-seo-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/seo-locale-clienti-nella-tua-citta/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/serve-un-wms-se-hai-un-erp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/do-you-need-a-wms-if-you-have-an-erp/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/do-you-need-a-wms-if-you-have-an-erp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/serve-un-wms-se-hai-un-erp/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/shopify-vs-sito-su-misura/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/shopify-vs-custom-website/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/shopify-vs-custom-website/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/shopify-vs-sito-su-misura/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sicurezza-stokka-wms-csa-star/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/stokka-wms-security-csa-star/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/stokka-wms-security-csa-star/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sicurezza-stokka-wms-csa-star/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-attivita-locale-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-local-business-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-local-business-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-attivita-locale-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-lento-come-velocizzarlo/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/slow-website-how-to-speed-up/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/slow-website-how-to-speed-up/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-lento-come-velocizzarlo/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-non-riceve-visite/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-not-getting-visits/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-not-getting-visits/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-non-riceve-visite/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-o-social-network/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-or-social-media/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-or-social-media/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-o-social-network/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-per-piccole-imprese/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-for-small-businesses/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-for-small-businesses/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-per-piccole-imprese/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-per-professionisti/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-for-professionals/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-for-professionals/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-per-professionisti/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-per-ristoranti/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/website-for-restaurants/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/website-for-restaurants/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-per-ristoranti/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/sito-web-professionale-che-converte/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/professional-website-that-converts/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/professional-website-that-converts/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/sito-web-professionale-che-converte/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/software-gestionale-su-misura-quando-conviene/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/custom-management-software-when/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/custom-management-software-when/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/software-gestionale-su-misura-quando-conviene/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/software-magazzino-novara-sviluppatore-o-rivenditore/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-software-novara-developer-or-reseller/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-software-novara-developer-or-reseller/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/software-magazzino-novara-sviluppatore-o-rivenditore/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/software-magazzino-piccole-imprese-come-scegliere/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-software-small-business-how-to-choose/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-software-small-business-how-to-choose/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/software-magazzino-piccole-imprese-come-scegliere/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/software-su-misura-o-standard/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/custom-or-off-the-shelf-software/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/custom-or-off-the-shelf-software/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/software-su-misura-o-standard/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/tracciabilita-lotti-magazzino/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-lot-traceability-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-lot-traceability-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/tracciabilita-lotti-magazzino/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/verifica-in-due-passaggi-app-autenticazione-guida/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/two-step-verification-authenticator-app-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/two-step-verification-authenticator-app-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/verifica-in-due-passaggi-app-autenticazione-guida/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/wms-edi-erp-novara-interporto/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/wms-edi-erp-novara-interport/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/wms-edi-erp-novara-interport/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/wms-edi-erp-novara-interporto/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/wms-magazzino-cose-come-scegliere/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/warehouse-management-system-selection-guide/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/warehouse-management-system-selection-guide/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/wms-magazzino-cose-come-scegliere/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/wms-operatori-logistici-conto-terzi-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/wms-logistics-operators-third-party-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/wms-logistics-operators-third-party-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/wms-operatori-logistici-conto-terzi-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/wms-per-ogni-settore/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/wms-for-every-sector/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/wms-for-every-sector/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/wms-per-ogni-settore/",
+      "statusCode": 307
+    },
+    {
+      "source": "/blog/wms-su-misura-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/blog/custom-wms-development-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/blog/custom-wms-development-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/blog/wms-su-misura-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/chi-siamo/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/about/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/about/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/chi-siamo/",
+      "statusCode": 307
+    },
+    {
+      "source": "/come-lavoriamo/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/how-we-work/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/how-we-work/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/come-lavoriamo/",
+      "statusCode": 307
+    },
+    {
+      "source": "/contatti/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/contact/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/contact/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/contatti/",
+      "statusCode": 307
+    },
+    {
+      "source": "/cookie/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/cookies/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/cookies/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/cookie/",
+      "statusCode": 307
+    },
+    {
+      "source": "/domini/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/domains/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/domains/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/domini/",
+      "statusCode": 307
+    },
+    {
+      "source": "/lavori/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/work/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/work/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/lavori/",
+      "statusCode": 307
+    },
+    {
+      "source": "/privacy/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/privacy/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/privacy/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/privacy/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/app-mobile/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/mobile-apps/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/mobile-apps/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/app-mobile/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/automazioni-ai/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/ai-automation/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/ai-automation/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/automazioni-ai/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/e-commerce/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/ecommerce/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/ecommerce/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/e-commerce/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/seo/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/seo/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/seo/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/seo/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/siti-web/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/website-design/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/website-design/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/siti-web/",
+      "statusCode": 307
+    },
+    {
+      "source": "/servizi/software-su-misura/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/custom-software/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/custom-software/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/software-su-misura/",
+      "statusCode": 307
+    },
+    {
+      "source": "/settori/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/industries/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/industries/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/settori/",
+      "statusCode": 307
+    },
+    {
+      "source": "/settori/artigianato/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/industries/craft-manufacturing/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/industries/craft-manufacturing/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/settori/artigianato/",
+      "statusCode": 307
+    },
+    {
+      "source": "/settori/professionisti/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/industries/professional-services/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/industries/professional-services/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/settori/professionisti/",
+      "statusCode": 307
+    },
+    {
+      "source": "/settori/ristorazione/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/industries/restaurants/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/industries/restaurants/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/settori/ristorazione/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/authenticator/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/authenticator/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/authenticator/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/authenticator/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/cosa-puo-fare-stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/what-stokka-can-do/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/what-stokka-can-do/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/cosa-puo-fare-stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/edi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/edi/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/edi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/edi/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/in-cosa-aiuta-stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/how-stokka-helps/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/how-stokka-helps/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/in-cosa-aiuta-stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/integrazioni-hardware/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/hardware-integrations/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/hardware-integrations/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/integrazioni-hardware/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/novita-stokka-wms/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/whats-new-in-stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/whats-new-in-stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/novita-stokka-wms/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/numeri-stokka-codice/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/stokka-in-numbers/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/stokka-in-numbers/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/numeri-stokka-codice/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/perche-scegliere-stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/why-choose-stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/why-choose-stokka/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/perche-scegliere-stokka/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/prova-stokka-live/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/try-stokka-live/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/try-stokka-live/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/prova-stokka-live/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/sicurezza/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/security/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/security/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/sicurezza/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/stokka-connection/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/stokka-connection/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/stokka-connection/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/stokka-connection/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/wms-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/wms-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/wms-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/wms-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/wms-nuova-logistica-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/wms-new-logistics-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/wms-new-logistics-novara/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/wms-nuova-logistica-novara/",
+      "statusCode": 307
+    },
+    {
+      "source": "/stokka/wms-per-pmi/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/wms-for-smes/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/wms-for-smes/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/wms-per-pmi/",
+      "statusCode": 307
+    },
+    {
+      "source": "/strumenti/calcolo-costo-sito-web/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/tools/website-cost-calculator/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/tools/website-cost-calculator/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/strumenti/calcolo-costo-sito-web/",
+      "statusCode": 307
+    },
+    {
+      "source": "/strumenti/calcolo-margine-ecommerce/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/tools/ecommerce-margin-calculator/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/tools/ecommerce-margin-calculator/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/strumenti/calcolo-margine-ecommerce/",
+      "statusCode": 307
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "statusCode": 301
