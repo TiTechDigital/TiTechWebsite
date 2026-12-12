@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>EDI per magazzino e logistica a Novara: EDIFACT, AS2 e SFTP | Stokka</title>
+<meta name="description" content="Stokka WMS scambia messaggi EDI EDIFACT con clienti, GDO e partner logistici: ORDERS, DESADV, RECADV, INVOIC via AS2, SFTP o API. Sviluppato a Novara.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.titechdigital.it/stokka/edi/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="EDI per magazzino e logistica a Novara: EDIFACT, AS2 e SFTP | Stokka">
+<meta property="og:description" content="Stokka WMS scambia messaggi EDI EDIFACT con clienti, GDO e partner logistici: ORDERS, DESADV, RECADV, INVOIC via AS2, SFTP o API. Sviluppato a Novara.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<link rel="canonical" href="https://www.titechdigital.it/stokka/edi/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/edi/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/edi/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/stokka/edi/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stokka WMS",
+          "item": "https://www.titechdigital.it/stokka/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "EDI",
+          "item": "https://www.titechdigital.it/stokka/edi/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/stokka/edi/#webpage",
+      "url": "https://www.titechdigital.it/stokka/edi/",
+      "name": "EDI per magazzino e logistica a Novara: EDIFACT, AS2 e SFTP | Stokka",
+      "description": "Stokka WMS scambia messaggi EDI EDIFACT con clienti, GDO e partner logistici: ORDERS, DESADV, RECADV, INVOIC via AS2, SFTP o API. Sviluppato a Novara.",
+      "inLanguage": "it-IT",
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.titechdigital.it/stokka/edi/#breadcrumb"
+      },
+      "dateModified": "2026-12-12"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/stokka/edi/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Stokka supporta l'EDI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Stokka legge e scrive messaggi EDIFACT secondo EANCOM: riceve ORDERS e RECADV, invia DESADV, ORDRSP, INVOIC e CONTRL. I canali sono AS2 firmato e cifrato, SFTP o API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quali catene o partner avete già certificato?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nessuno ancora: il modulo EDI è completo e provato contro controparti simulate. La certificazione si fa con il primo partner reale, come per ogni nuovo collegamento EDI, seguendo la sua guida di implementazione."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Lavorate con l'interporto di Novara?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Possiamo collegare il magazzino ai partner che operano in interporto con lo stesso modulo EDI. I messaggi tipici dei terminal e del trasporto intermodale (per esempio IFTMIN, IFTSTA, COPARN, CODECO) non sono ancora nel prodotto: li aggiungiamo su progetto, sopra la stessa base."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Il DESADV è collegato alla spedizione?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Quando spedisci un ordine arrivato via EDI, Stokka genera il DESADV con colli e codici e lo mette in coda per il partner sul canale configurato."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Serve un provider EDI esterno?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non per forza: Stokka parla direttamente AS2 e SFTP. Se usi già un provider o una VAN, ci colleghiamo a lui via SFTP o API."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav">
+  <a class="nav__brand" href="/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Navigazione principale">
+    <ul>
+      <li><a class="m-link-2" href="/servizi/">Servizi</a></li>
+      <li><a class="m-link-2" href="/servizi/automazioni-ai/">Automazione AI</a></li>
+      <li><a class="m-link-2" href="/domini/">Domini</a></li>
+      <li><a class="m-link-2" href="/lavori/">Lavori</a></li>
+      <li><a class="m-link-2" href="/come-lavoriamo/">Come lavoriamo</a></li>
+      <li><a class="m-link-2" href="/chi-siamo/">Chi siamo</a></li>
+      <li><a class="m-link-2" href="/blog/">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/en/stokka/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">EN</a>
+  <a class="m-btn nav__cta" href="/contatti/"><span class="m-btn__label">Parliamone</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/en/stokka/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">English</a>
+      <button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/servizi/">Servizi<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/servizi/automazioni-ai/">Automazione AI<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/domini/">Domini<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/settori/">Settori<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/lavori/">Lavori<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/come-lavoriamo/">Come lavoriamo<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/chi-siamo/">Chi siamo<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/contatti/">Contatti<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Tecnologia e soluzioni digitali · Italia e mercati internazionali</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+    <nav aria-label="Percorso"><ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/stokka/">Stokka WMS</a></li><li aria-current="page">EDI</li></ol></nav>
+
+    <div class="head stokka-hero">
+      <div class="stokka-hero__copy">
+        <p class="m-eyebrow">Stokka WMS · EDI</p>
+        <h1 class="m-text-3 head__title">EDI per magazzino e logistica<span class="m-dot" aria-hidden="true"></span></h1>
+        <p class="m-text-5 head__lead">Ordini che arrivano da soli dal cliente, avvisi di spedizione che partono da soli verso il partner. Stokka parla EDIFACT su AS2, SFTP o API, e lo sviluppiamo noi a Novara: se il tuo partner chiede un campo in più, lo aggiungiamo noi.</p>
+        <div class="head__actions"><a class="m-btn" href="/contatti/"><span>Parliamo del tuo EDI</span></a><a class="m-link" href="/stokka/"><span class="m-link__label">Che cos'è Stokka</span></a></div>
+      </div>
+      <div class="stokka-mark"><img src="/assets/img/stokka/icon.svg" width="136" height="136" alt=""></div>
+    </div>
+    <section class="sect" id="messaggi" aria-labelledby="messaggi-title">
+      <div class="sect__top"><h2 class="m-text-4" id="messaggi-title">I messaggi già nel prodotto</h2><p class="m-text">Formato EDIFACT, standard EANCOM, versioni D.96A e D.01B.</p></div>
+      <div class="tiles">
+        <article class="tile"><h3>ORDERS in entrata</h3><p>L'ordine del cliente o della catena diventa un ordine in Stokka, con le sue righe, i codici GTIN o i codici articolo del partner e le conversioni in cartoni.</p></article>
+        <article class="tile"><h3>DESADV in uscita</h3><p>Alla spedizione parte l'avviso di spedizione con colli, quantità e codici, pronto per la validazione del partner.</p></article>
+        <article class="tile"><h3>ORDRSP, INVOIC, RECADV</h3><p>Conferma d'ordine, fattura e conferma di ricevimento: le differenze segnalate dal cliente diventano un evento da gestire.</p></article>
+        <article class="tile"><h3>CONTRL</h3><p>La conferma sintattica, in entrata e in uscita, così sai che il messaggio è arrivato ed è stato letto.</p></article>
+      </div>
+    </section>
+    <section class="sect" id="canali" aria-labelledby="canali-title">
+      <div class="sect__top"><h2 class="m-text-4" id="canali-title">Tre canali, scelti per partner</h2></div>
+      <div class="tiles">
+        <article class="tile"><h3>AS2</h3><p>Messaggi firmati e cifrati (RFC 4130) con ricevuta. Il certificato lo crea Stokka; i messaggi arrivano a un indirizzo dedicato.</p></article>
+        <article class="tile"><h3>SFTP</h3><p>Cartelle di scambio con controllo dell'impronta del server, chiave o password cifrate e mai mostrate.</p></article>
+        <article class="tile"><h3>API</h3><p>Per chi preferisce un collegamento diretto o usa già un provider EDI.</p></article>
+      </div>
+    </section>
+    <section class="sect" id="interporto" aria-labelledby="interporto-title">
+      <div class="sect__top"><h2 class="m-text-4" id="interporto-title">Magazzino, interporto e trasporto intermodale</h2><p class="m-text">Detto chiaro: cosa c'è e cosa aggiungiamo.</p></div>
+      <div class="prose">
+        <p>Novara è un nodo logistico, con l'interporto e i collegamenti verso Milano, Torino, la Svizzera e il porto di Genova. Chi lavora qui scambia dati con clienti, vettori, terminal e operatori logistici. Stokka copre già lo scambio con i clienti e le catene (ordini, avvisi di spedizione, conferme, fatture).</p>
+        <p>I messaggi specifici dei terminal e del trasporto intermodale, come <strong>IFTMIN</strong> (istruzioni di trasporto), <strong>IFTSTA</strong> (stato della spedizione), <strong>COPARN</strong> e <strong>CODECO</strong> (container), oggi <strong>non sono nel prodotto</strong>. Li sviluppiamo su progetto sopra la stessa base EDI: il lavoro di lettura, scrittura, canali e sicurezza è già fatto.</p>
+      </div>
+    </section>
+    <section class="sect" id="stato" aria-labelledby="stato-title">
+      <div class="sect__top"><h2 class="m-text-4" id="stato-title">A che punto è</h2></div>
+      <div class="prose">
+        <p><strong>Pronto nel software, da certificare con il primo partner.</strong> Lettura e scrittura EDIFACT, AS2 e SFTP sono complete e provate con test automatici contro controparti simulate. Non abbiamo ancora un collegamento in produzione con una catena: la certificazione si fa con il primo partner, seguendo la sua guida di implementazione. Di solito si tratta di adattare il profilo del partner, non di riscrivere.</p>
+      </div>
+    </section>
+    <section class="sect" id="tutto" aria-labelledby="tutto-title">
+      <div class="sect__top"><h2 class="m-text-4" id="tutto-title">Un solo fornitore per tutto il flusso</h2></div>
+      <div class="cards">
+        <article class="card card--link"><h3 class="card__title"><a href="/stokka/wms-novara/">WMS a Novara</a></h3><p class="card__text">Ricevimento, ubicazioni, picking e spedizioni.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/stokka/integrazioni-hardware/">Integrazioni hardware</a></h3><p class="card__text">Palmari, stampanti, scanner e automazioni.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="https://erp.titechdigital.it/">TiTechERP</a></h3><p class="card__text">Il gestionale già pronto, collegato a Stokka.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/blog/wms-edi-erp-novara-interporto/">WMS, EDI ed ERP a Novara</a></h3><p class="card__text">Perché conviene un solo fornitore.</p></article>
+      </div>
+    </section>
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top"><h2 class="m-text-4" id="faq-title">Domande frequenti</h2></div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Stokka supporta l'EDI?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì. Stokka legge e scrive messaggi EDIFACT secondo EANCOM: riceve ORDERS e RECADV, invia DESADV, ORDRSP, INVOIC e CONTRL. I canali sono AS2 firmato e cifrato, SFTP o API.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Quali catene o partner avete già certificato?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Nessuno ancora: il modulo EDI è completo e provato contro controparti simulate. La certificazione si fa con il primo partner reale, come per ogni nuovo collegamento EDI, seguendo la sua guida di implementazione.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Lavorate con l'interporto di Novara?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Possiamo collegare il magazzino ai partner che operano in interporto con lo stesso modulo EDI. I messaggi tipici dei terminal e del trasporto intermodale (per esempio IFTMIN, IFTSTA, COPARN, CODECO) non sono ancora nel prodotto: li aggiungiamo su progetto, sopra la stessa base.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Il DESADV è collegato alla spedizione?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì. Quando spedisci un ordine arrivato via EDI, Stokka genera il DESADV con colli e codici e lo mette in coda per il partner sul canale configurato.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Serve un provider EDI esterno?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Non per forza: Stokka parla direttamente AS2 e SFTP. Se usi già un provider o una VAN, ci colleghiamo a lui via SFTP o API.</p></details>
+      </div>
+    </section>
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Mandaci la guida EDI del tuo cliente<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Ci basta la sua guida di implementazione: ti diciamo cosa è già pronto, cosa va adattato e in quanto tempo.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="/contatti/"><span>Scrivi a TiTech</span></a>
+          <a class="m-link" href="/stokka/wms-novara/" style="color:inherit"><span class="m-link__label">Stokka WMS a Novara</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:4"><span class="footer__word">Ciao</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Esplora</p>
+      <a class="m-link-2" href="/servizi/">Servizi</a>
+      <a class="m-link-2" href="/settori/">Settori</a>
+      <a class="m-link-2" href="/lavori/">Lavori</a>
+      <a class="m-link-2" href="/come-lavoriamo/">Come lavoriamo</a>
+      <a class="m-link-2" href="/chi-siamo/">Chi siamo</a>
+      <a class="m-link-2" href="/blog/">Blog</a>
+      <a class="m-link-2" href="/contatti/">Contatti</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Servizi</p>
+      <a class="m-link-2" href="/servizi/siti-web/">Siti web</a>
+      <a class="m-link-2" href="/servizi/e-commerce/">E-commerce</a>
+      <a class="m-link-2" href="/servizi/software-su-misura/">Software su misura</a>
+      <a class="m-link-2" href="/servizi/app-mobile/">App mobile</a>
+      <a class="m-link-2" href="/servizi/automazioni-ai/">Automazioni e AI</a>
+      <a class="m-link-2" href="/servizi/seo/">Consulenza SEO</a>
+      <a class="m-link-2" href="/domini/">Domini</a>
+      <a class="m-link-2" href="/novara/">Siti web a Novara</a>
+      <a class="m-link-2" href="/contatti/">Parliamo di un progetto</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Partner tecnologico per imprese, dall'Italia ai mercati internazionali.</p>
+      <p class="m-text">Strategia, design e sviluppo con attenzione alla continuità.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Hai un progetto digitale da sviluppare?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/contatti/">Descrivici la tua esigenza</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contatta TiTech Digital per valutare la soluzione più adatta." data-success="Richiesta ricevuta." data-error="Scrivi a info@titechdigital.it per inviare la richiesta.">Contatta TiTech Digital per valutare la soluzione più adatta.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Ciao%20TiTech,%20vi%20scrivo%20dal%20sito%20web.%20Vorrei%20parlare%20del%20mio%20progetto.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5,0 su Google · 5 recensioni</a>
+    <span>Novara, Italia</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="/privacy/" style="color:inherit">Privacy</a> · <a href="/cookie/" style="color:inherit">Cookie</a></p><p>Design e sito web: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Soluzioni digitali · Italia e mercati internazionali</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot.onrender.com" defer></script>
+</body>
+</html>

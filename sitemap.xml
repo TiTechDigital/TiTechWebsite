@@ -1237,7 +1237,7 @@
   </url>
   <url>
     <loc>https://www.titechdigital.it/stokka/wms-novara/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/wms-novara/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/wms-novara/"/>
   </url>
@@ -1456,5 +1456,23 @@
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/authenticator/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/authenticator/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/authenticator/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/stokka/edi/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/edi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/edi/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/stokka/integrazioni-hardware/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/integrazioni-hardware/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/integrazioni-hardware/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/wms-edi-erp-novara-interporto/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/wms-edi-erp-novara-interporto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/wms-edi-erp-novara-interporto/"/>
   </url>
 </urlset>
