@@ -164,3 +164,4 @@
 .xplay{position:absolute;right:12px;bottom:12px;min-height:32px;padding:0 12px;border-radius:999px;border:0;background:rgba(16,25,35,.78);color:#fff;font:600 .8125rem/1 var(--font-2);cursor:pointer;backdrop-filter:blur(4px)}
 @media (hover:hover){.xplay:hover{background:rgba(16,25,35,.92)}}
 .xt__tabs{display:flex;width:max-content}
+.nav__erp{color:#38BDF8;margin-left:.16em}
