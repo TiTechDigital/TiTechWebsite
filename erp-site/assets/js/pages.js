@@ -47,7 +47,7 @@
   /* the footer link already carries the prefilled first message, in the right
      language, so the bar copies its href instead of inventing a second one */
   const waLink = document.querySelector('.footer__nap a[href^="https://wa.me/"]');
-  if (number && !/\/contatti\/|\/contact\//.test(location.pathname)) {
+  if (false) {
     const english = (document.documentElement.lang || 'it').slice(0, 2) === 'en';
     const bar = document.createElement('nav');
     bar.className = 'mbar';
