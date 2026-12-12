@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fattura elettronica in TiTechERP: cosa fa, cosa va verificato</title>
+<meta name="description" content="TiTechERP genera il file FatturaPA 1.2.2 e può inviarlo all&#x27;SdI tramite un intermediario. Cosa è provato, cosa è in prova e cosa verificare.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erp.titechdigital.it/fattura-elettronica/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="TiTechERP">
+<meta property="og:title" content="Fattura elettronica in TiTechERP: cosa fa, cosa va verificato">
+<meta property="og:description" content="TiTechERP genera il file FatturaPA 1.2.2 e può inviarlo all&#x27;SdI tramite un intermediario. Cosa è provato, cosa è in prova e cosa verificare.">
+<meta property="og:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<link rel="canonical" href="https://erp.titechdigital.it/fattura-elettronica/">
+<link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/fattura-elettronica/">
+<link rel="alternate" hreflang="x-default" href="https://erp.titechdigital.it/fattura-elettronica/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://erp.titechdigital.it/#website",
+      "url": "https://erp.titechdigital.it/",
+      "name": "TiTechERP",
+      "inLanguage": "it-IT",
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erp.titechdigital.it/fattura-elettronica/#webpage",
+      "url": "https://erp.titechdigital.it/fattura-elettronica/",
+      "name": "Fattura elettronica in TiTechERP: cosa fa, cosa va verificato",
+      "inLanguage": "it-IT",
+      "description": "TiTechERP genera il file FatturaPA 1.2.2 e può inviarlo all'SdI tramite un intermediario. Cosa è provato, cosa è in prova e cosa verificare.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://erp.titechdigital.it/fattura-elettronica/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TiTechERP",
+          "item": "https://erp.titechdigital.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fattura elettronica",
+          "item": "https://erp.titechdigital.it/fattura-elettronica/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erp.titechdigital.it/fattura-elettronica/#faq",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/fattura-elettronica/#webpage"
+      },
+      "inLanguage": "it-IT",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "TiTechERP genera la fattura elettronica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì: crea il file XML nel formato FatturaPA 1.2.2 quando confermi una fattura di vendita italiana. Il file è controllato contro lo schema ufficiale su 12 tipi di documento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Può inviarla all'SdI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Può inviarla tramite un intermediario (oggi OpenAPI Invoice). L'invio è provato solo in ambiente di prova, con 12 fatture accettate. Gli esiti reali (consegna, scarto) non sono ancora stati visti."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso usarla per le fatture vere?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non ancora, finché non sono completate le verifiche con il tuo commercialista: accordo con l'intermediario, prova di ogni caso (ordinaria, nota di credito, esente, bollo, split payment, estero) e conservazione."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gestisce la conservazione a norma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La conservazione per dieci anni non è coperta dal software: va decisa con l'intermediario o con il servizio dell'Agenzia delle Entrate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Gestisce le fatture dei fornitori?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, le fatture passive non sono ancora gestite."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav">
+  <a class="nav__brand" href="/" aria-label="TiTechERP, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Navigazione principale"><ul><li><a class="m-link-2" href="/funzioni/">Funzioni</a></li><li><a class="m-link-2" href="/stokka-connection/">Stokka Connection</a></li><li><a class="m-link-2" href="/fattura-elettronica/">Fattura elettronica</a></li><li><a class="m-link-2" href="/blog/">Blog</a></li><li><a class="m-link-2" href="https://www.titechdigital.it/stokka/">Stokka WMS</a></li></ul></nav>
+  <a class="m-btn nav__cta" href="https://www.titechdigital.it/contatti/"><span class="m-btn__label">Parliamone</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/" aria-label="TiTechERP, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list"><li><a href="/">TiTechERP<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/funzioni/">Funzioni<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/stokka-connection/">Stokka Connection<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/fattura-elettronica/">Fattura elettronica<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="https://www.titechdigital.it/contatti/">Contatti<span class="m-dot" aria-hidden="true"></span></a></li></ul>
+    <p class="m-text menu__foot">TiTechERP · un prodotto di TiTech Digital, Novara</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+<nav aria-label="Percorso"><ol class="crumbs"><li><a href="/">TiTechERP</a></li><li aria-current="page">Fattura elettronica</li></ol></nav>
+    <div class="head">
+      <p class="m-eyebrow">TiTechERP · Italia</p>
+      <h1 class="m-text-3 head__title">Fattura elettronica<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">TiTechERP crea il file della fattura elettronica e può mandarlo al Sistema di Interscambio tramite un intermediario. Qui trovi cosa è provato e cosa va ancora verificato, senza promesse che non possiamo mantenere.</p>
+      <div class="head__actions"><a class="m-btn" href="https://www.titechdigital.it/contatti/"><span>Parliamone</span></a></div>
+    </div>
+    <section class="sect" id="cosa" aria-labelledby="cosa-title">
+      <div class="sect__top"><h2 class="m-text-4" id="cosa-title">Cosa fa</h2></div>
+      <div class="tiles">
+        <article class="tile"><h3>Il file FatturaPA</h3><p>Quando confermi una fattura di vendita italiana nasce il file XML secondo lo schema ufficiale FatturaPA 1.2.2, controllato su 12 tipi di documento. Supporta codice destinatario, PEC, causale, rate di pagamento ed esigibilità IVA.</p></article>
+        <article class="tile"><h3>Ritenuta e cassa previdenziale</h3><p>Ritenuta d'acconto, rivalsa INPS, cassa previdenziale e altri casi sono riportati nel file. Aliquote e basi sono indicative: vanno confermate dal commercialista.</p></article>
+        <article class="tile"><h3>L'invio tramite intermediario</h3><p>Il file può partire da TiTechERP verso l'SdI passando dall'intermediario. Sulla fattura vedi lo stato e il messaggio dell'esito; una fattura scartata si può reinviare corretta.</p></article>
+        <article class="tile"><h3>Token protetto</h3><p>Il token dell'intermediario è cifrato, non si rivede più e non compare né nei registri né negli errori.</p></article>
+      </div>
+    </section>
+    <section class="sect" id="stato" aria-labelledby="stato-title">
+      <div class="sect__top"><h2 class="m-text-4" id="stato-title">A che punto siamo</h2></div>
+      <div class="prose">
+        <p><strong>In prova.</strong> L'invio è stato provato solo nell'ambiente di prova dell'intermediario, con 12 fatture accettate. Non abbiamo ancora visto esiti reali di consegna o di scarto dell'SdI, quindi non scriviamo «a norma» finché non sono completate le verifiche qui sotto.</p>
+      </div>
+    </section>
+    <section class="sect" id="verifiche" aria-labelledby="verifiche-title">
+      <div class="sect__top"><h2 class="m-text-4" id="verifiche-title">Cosa va verificato prima di usarlo per le fatture vere</h2><p class="m-text">Cinque punti.</p></div>
+      <div class="prose">
+        <ul class="checks">
+          <li><strong>Accordo con l'intermediario</strong><span>Accordo sul trattamento dei dati (art. 28 GDPR) e sede dei server.</span></li>
+          <li><strong>Una fattura per ogni caso</strong><span>Ordinaria, nota di credito, esente, bollo, split payment, estero, con esito reale controllato dal commercialista.</span></li>
+          <li><strong>Conservazione</strong><span>Dieci anni di conservazione non gestiti dal software: servizio dell'intermediario o dell'Agenzia.</span></li>
+          <li><strong>Scarti e reinvii</strong><span>Il software mostra lo scarto e permette il reinvio, ma non calcola né avvisa le scadenze.</span></li>
+          <li><strong>Registrazione dell'azienda</strong><span>Presso l'intermediario, con eventuale delega del cliente.</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="sect" id="non" aria-labelledby="non-title">
+      <div class="sect__top"><h2 class="m-text-4" id="non-title">Cosa non fa ancora</h2></div>
+      <div class="prose">
+        <p>Non gestisce le fatture passive dei fornitori, né la copia al cliente privato. Autofatture, bollo, split payment ed esenzioni producono un file valido, ma la correttezza fiscale di ogni caso va verificata con il commercialista.</p>
+      </div>
+    </section>
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top"><h2 class="m-text-4" id="faq-title">Domande frequenti</h2></div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">TiTechERP genera la fattura elettronica?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì: crea il file XML nel formato FatturaPA 1.2.2 quando confermi una fattura di vendita italiana. Il file è controllato contro lo schema ufficiale su 12 tipi di documento.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Può inviarla all'SdI?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Può inviarla tramite un intermediario (oggi OpenAPI Invoice). L'invio è provato solo in ambiente di prova, con 12 fatture accettate. Gli esiti reali (consegna, scarto) non sono ancora stati visti.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Posso usarla per le fatture vere?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Non ancora, finché non sono completate le verifiche con il tuo commercialista: accordo con l'intermediario, prova di ogni caso (ordinaria, nota di credito, esente, bollo, split payment, estero) e conservazione.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Gestisce la conservazione a norma?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No. La conservazione per dieci anni non è coperta dal software: va decisa con l'intermediario o con il servizio dell'Agenzia delle Entrate.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Gestisce le fatture dei fornitori?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No, le fatture passive non sono ancora gestite.</p></details>
+      </div>
+    </section>
+    <section class="sect" id="guide" aria-labelledby="guide-title">
+      <div class="sect__top"><h2 class="m-text-4" id="guide-title">Continua a leggere</h2></div>
+      <div class="cards">
+        <article class="card card--link"><h3 class="card__title"><a href="/blog/fattura-elettronica-erp-invio-sdi/">Fattura elettronica da un ERP</a></h3><p class="card__text">Come funziona l'invio all'SdI.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/blog/ritenuta-acconto-cassa-previdenziale-gestionale/">Ritenuta d'acconto e cassa</a></h3><p class="card__text">Cosa deve calcolare il gestionale.</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/funzioni/">Funzioni</a></h3><p class="card__text">Tutto quello che include TiTechERP.</p></article>
+      </div>
+    </section>
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Parliamo di fatturazione elettronica<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Dicci come fatturi oggi e quali casi ti servono. Ti diciamo cosa è pronto e cosa va ancora verificato.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="https://www.titechdigital.it/contatti/"><span>Scrivi a TiTech</span></a>
+          <a class="m-link" href="mailto:info@titechdigital.it" style="color:inherit"><span class="m-link__label">info@titechdigital.it</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:4"><span class="footer__word">Ciao</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Esplora</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/">Servizi</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/settori/">Settori</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/lavori/">Lavori</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/come-lavoriamo/">Come lavoriamo</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/chi-siamo/">Chi siamo</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/blog/">Blog</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/contatti/">Contatti</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Servizi</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/siti-web/">Siti web</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/e-commerce/">E-commerce</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/software-su-misura/">Software su misura</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/app-mobile/">App mobile</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/automazioni-ai/">Automazioni e AI</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/seo/">Consulenza SEO</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/domini/">Domini</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/novara/">Siti web a Novara</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/contatti/">Parliamo di un progetto</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Partner tecnologico per imprese, dall'Italia ai mercati internazionali.</p>
+      <p class="m-text">Strategia, design e sviluppo con attenzione alla continuità.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Hai un progetto digitale da sviluppare?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="https://www.titechdigital.it/contatti/">Descrivici la tua esigenza</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contatta TiTech Digital per valutare la soluzione più adatta." data-success="Richiesta ricevuta." data-error="Scrivi a info@titechdigital.it per inviare la richiesta.">Contatta TiTech Digital per valutare la soluzione più adatta.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Ciao%20TiTech,%20vi%20scrivo%20dal%20sito%20web.%20Vorrei%20parlare%20del%20mio%20progetto.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5,0 su Google · 5 recensioni</a>
+    <span>Novara, Italia</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="https://www.titechdigital.it/privacy/" style="color:inherit">Privacy</a> · <a href="https://www.titechdigital.it/cookie/" style="color:inherit">Cookie</a></p><p>Design e sito web: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Soluzioni digitali · Italia e mercati internazionali</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+</body>
+</html>

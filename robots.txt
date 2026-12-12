@@ -6,5 +6,7 @@ Allow: /
 
 # Template reference copy: kept for maintenance, never a public page.
 Disallow: /index.original.html
+# Marketing site of TiTechERP: served on erp.titechdigital.it, never as a path here.
+Disallow: /erp-site/
 
 Sitemap: https://www.titechdigital.it/sitemap.xml

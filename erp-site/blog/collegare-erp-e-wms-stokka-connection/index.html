@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collegare ERP e WMS: come funziona Stokka Connection</title>
+<meta name="description" content="Come collegare un gestionale al magazzino: chi tiene gli articoli, chi la giacenza, come passano ordini e spedizioni. Il caso di TiTechERP e Stokka WMS.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="TiTechERP">
+<meta property="og:title" content="Collegare ERP e WMS: come funziona Stokka Connection">
+<meta property="og:description" content="Come collegare un gestionale al magazzino: chi tiene gli articoli, chi la giacenza, come passano ordini e spedizioni. Il caso di TiTechERP e Stokka WMS.">
+<meta property="og:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:modified_time" content="2026-12-12">
+<meta property="article:section" content="Integrazioni">
+<link rel="canonical" href="https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/">
+<link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/">
+<link rel="alternate" hreflang="x-default" href="https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://erp.titechdigital.it/#website",
+      "url": "https://erp.titechdigital.it/",
+      "name": "TiTechERP",
+      "inLanguage": "it-IT",
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "TiTechERP",
+          "item": "https://erp.titechdigital.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://erp.titechdigital.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Collegare ERP e WMS: come funziona Stokka Connection",
+          "item": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/#article",
+      "headline": "Collegare ERP e WMS: come funziona Stokka Connection",
+      "description": "Come collegare un gestionale al magazzino: chi tiene gli articoli, chi la giacenza, come passano ordini e spedizioni. Il caso di TiTechERP e Stokka WMS.",
+      "url": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/",
+      "mainEntityOfPage": {
+        "@id": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/#webpage"
+      },
+      "inLanguage": "it-IT",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "articleSection": "Integrazioni",
+      "keywords": "collegare ERP e WMS, integrazione gestionale magazzino, Stokka Connection, TiTechERP Stokka, ordini al magazzino",
+      "image": "https://erp.titechdigital.it/assets/img/og-card-it-1200x630.png",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://erp.titechdigital.it/blog/#blog",
+        "name": "Blog TiTechERP",
+        "url": "https://erp.titechdigital.it/blog/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/#webpage",
+      "url": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/",
+      "name": "Collegare ERP e WMS: come funziona Stokka Connection",
+      "inLanguage": "it-IT",
+      "description": "Come collegare un gestionale al magazzino: chi tiene gli articoli, chi la giacenza, come passano ordini e spedizioni. Il caso di TiTechERP e Stokka WMS.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/#faq",
+      "isPartOf": {
+        "@id": "https://erp.titechdigital.it/blog/collegare-erp-e-wms-stokka-connection/#webpage"
+      },
+      "inLanguage": "it-IT",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Serve Stokka per usare il gestionale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, il gestionale funziona anche da solo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E se il gestionale non è su internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lasci vuoto l'indirizzo di ritorno: un controllo programmato guarda da solo le spedizioni confermate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso collegare più magazzini?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì, ogni magazzino del gestionale si abbina a uno di Stokka."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav">
+  <a class="nav__brand" href="/" aria-label="TiTechERP, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Navigazione principale"><ul><li><a class="m-link-2" href="/funzioni/">Funzioni</a></li><li><a class="m-link-2" href="/stokka-connection/">Stokka Connection</a></li><li><a class="m-link-2" href="/fattura-elettronica/">Fattura elettronica</a></li><li><a class="m-link-2" href="/blog/">Blog</a></li><li><a class="m-link-2" href="https://www.titechdigital.it/stokka/">Stokka WMS</a></li></ul></nav>
+  <a class="m-btn nav__cta" href="https://www.titechdigital.it/contatti/"><span class="m-btn__label">Parliamone</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/" aria-label="TiTechERP, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list"><li><a href="/">TiTechERP<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/funzioni/">Funzioni<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/stokka-connection/">Stokka Connection<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/fattura-elettronica/">Fattura elettronica<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li><li><a href="https://www.titechdigital.it/contatti/">Contatti<span class="m-dot" aria-hidden="true"></span></a></li></ul>
+    <p class="m-text menu__foot">TiTechERP · un prodotto di TiTech Digital, Novara</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+    <nav aria-label="Percorso"><ol class="crumbs"><li><a href="/">TiTechERP</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Collegare ERP e WMS: come funziona Stokka Connection</li></ol></nav>
+    <div class="head">
+      <p class="m-eyebrow">Blog · Integrazioni</p>
+      <h1 class="m-text-3 head__title">Collegare ERP e WMS: come funziona Stokka Connection<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">Un gestionale e un software di magazzino fanno mestieri diversi. Collegarli bene vuol dire decidere chi possiede cosa e far passare gli ordini e le spedizioni senza ricopiarli. Ecco come lo fa Stokka Connection.</p>
+      <div class="head__actions"><a class="m-btn" href="https://www.titechdigital.it/contatti/"><span>Parliamone</span></a><a class="m-link" href="/funzioni/"><span class="m-link__label">Funzioni di TiTechERP</span></a></div>
+      <p class="byline"><span class="byline__name">TiTech Digital</span><span class="byline__role">Novara · 8 min di lettura</span><time class="byline__date" datetime="2026-12-12">Aggiornato il 12 dicembre 2026</time></p>
+    </div>
+    <aside class="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="m-text-7" id="takeaways-title">In breve</h2>
+      <ul>
+        <li><strong>Ognuno al suo posto.</strong> Il gestionale tiene articoli, prezzi e fatture; il magazzino tiene giacenze e spedizioni.</li>
+        <li><strong>La giacenza contabile scende col documento di trasporto.</strong> Non con un messaggio.</li>
+        <li><strong>Bozze da controllare.</strong> La spedizione prepara il documento, tu lo confermi.</li>
+        <li><strong>Si prova prima.</strong> Con pochi articoli di prova.</li>
+      </ul>
+    </aside>
+    <nav class="toc" aria-label="In questa pagina">
+      <ol>
+        <li><a href="#ruoli"><span class="toc__num">01</span><span>Chi possiede cosa</span></a></li>
+        <li><a href="#flusso"><span class="toc__num">02</span><span>Il flusso di un ordine</span></a></li>
+        <li><a href="#altro"><span class="toc__num">03</span><span>Giacenze, ingressi e resi</span></a></li>
+        <li><a href="#limiti"><span class="toc__num">04</span><span>Limiti da conoscere</span></a></li>
+      </ol>
+    </nav>
+    <section class="sect" id="ruoli" aria-labelledby="ruoli-title">
+      <div class="sect__top"><h2 class="m-text-4" id="ruoli-title">Chi possiede cosa</h2><p class="m-text">Una regola chiara.</p></div>
+      <div class="prose">
+        <p>La regola che evita i problemi è semplice: gli articoli (codici, nomi, unità) li possiede il gestionale; le quantità in magazzino le riporta il WMS. Le giacenze del WMS nel gestionale sono un dato di riferimento: la contabilità di magazzino cambia solo quando confermi un normale documento di trasporto.</p>
+      </div>
+    </section>
+    <section class="sect" id="flusso" aria-labelledby="flusso-title">
+      <div class="sect__top"><h2 class="m-text-4" id="flusso-title">Il flusso di un ordine</h2><p class="m-text">Dal preventivo alla spedizione.</p></div>
+      <div class="prose">
+        <ul><li>Confermi un ordine di vendita nel gestionale.</li><li>L'ordine va a Stokka, anche in automatico, con nuovi tentativi se qualcosa fallisce.</li><li>In magazzino si assegna, si preleva e si spedisce.</li><li>Il gestionale controlla le quantità spedite e prepara la bozza del documento di trasporto.</li><li>Tu la controlli e la confermi: la giacenza contabile scende.</li></ul>
+      </div>
+    </section>
+    <section class="sect" id="altro" aria-labelledby="altro-title">
+      <div class="sect__top"><h2 class="m-text-4" id="altro-title">Giacenze, ingressi e resi</h2><p class="m-text">Il resto.</p></div>
+      <div class="prose">
+        <p>Gli articoli scelti si sincronizzano ogni 15 minuti e ogni notte si confrontano le giacenze dei due sistemi. La merce in ingresso dagli acquisti va al magazzino; i resi dei clienti diventano una bozza di nota di reso e di nota di credito.</p><p>Per i dettagli vedi la pagina di <a href="/stokka-connection/">Stokka Connection</a>. Se ti chiedi se serva un WMS accanto all'ERP, leggi <a href="https://www.titechdigital.it/blog/serve-un-wms-se-hai-un-erp/">serve un WMS se hai già un ERP</a>.</p>
+      </div>
+    </section>
+    <section class="sect" id="limiti" aria-labelledby="limiti-title">
+      <div class="sect__top"><h2 class="m-text-4" id="limiti-title">Limiti da conoscere</h2><p class="m-text">Senza sorprese.</p></div>
+      <div class="prose">
+        <p>Questa versione copre le spedizioni complete da un magazzino per ordine e gli articoli non tracciati. Spedizioni parziali, lotti e seriali, annullamenti automatici richiedono flussi a parte.</p>
+      </div>
+    </section>
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top"><h2 class="m-text-4" id="faq-title">Domande frequenti</h2></div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Serve Stokka per usare il gestionale?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No, il gestionale funziona anche da solo.</p></details>
+        <details class="faq__item"><summary class="m-text-7">E se il gestionale non è su internet?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Lasci vuoto l'indirizzo di ritorno: un controllo programmato guarda da solo le spedizioni confermate.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Posso collegare più magazzini?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì, ogni magazzino del gestionale si abbina a uno di Stokka.</p></details>
+      </div>
+    </section>
+    <section class="sect" id="related" aria-labelledby="related-title">
+      <div class="sect__top"><h2 class="m-text-4" id="related-title">Continua a leggere</h2></div>
+      <div class="cards">
+        <article class="card card--link"><h3 class="card__title"><a href="/blog/cose-un-erp-guida-pmi/">Cos'è un ERP e a chi serve: guida per piccole e medie imprese</a></h3><p class="card__text">Cos'è un ERP, cosa gestisce (contabilità, vendite, acquisti, magazzino, produzione), quando serve a una PMI e…</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/blog/ciclo-attivo-ordine-ddt-fattura-erp/">Il ciclo attivo in un ERP: preventivo, ordine, documento di trasporto e fattura</a></h3><p class="card__text">Come un ERP segue una vendita dal preventivo alla fattura: ordine di vendita, documento di trasporto,…</p></article>
+        <article class="card card--link"><h3 class="card__title"><a href="/blog/lotti-numeri-di-serie-erp/">Lotti e numeri di serie in un ERP: tracciabilità del magazzino</a></h3><p class="card__text">Cosa sono lotti e numeri di serie, quando servono, come un ERP li gestisce e perché conviene definire presto…</p></article>
+      </div>
+    </section>
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Parliamo del tuo gestionale<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Raccontaci come lavori oggi e cosa vuoi tenere sotto controllo. Ti rispondiamo con una prima valutazione, senza impegno.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="https://www.titechdigital.it/contatti/"><span>Scrivi a TiTech</span></a>
+          <a class="m-link" href="mailto:info@titechdigital.it" style="color:inherit"><span class="m-link__label">info@titechdigital.it</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:4"><span class="footer__word">Ciao</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Esplora</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/">Servizi</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/settori/">Settori</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/lavori/">Lavori</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/come-lavoriamo/">Come lavoriamo</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/chi-siamo/">Chi siamo</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/blog/">Blog</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/contatti/">Contatti</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Servizi</p>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/siti-web/">Siti web</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/e-commerce/">E-commerce</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/software-su-misura/">Software su misura</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/app-mobile/">App mobile</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/automazioni-ai/">Automazioni e AI</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/servizi/seo/">Consulenza SEO</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/domini/">Domini</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/novara/">Siti web a Novara</a>
+      <a class="m-link-2" href="https://www.titechdigital.it/contatti/">Parliamo di un progetto</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Partner tecnologico per imprese, dall'Italia ai mercati internazionali.</p>
+      <p class="m-text">Strategia, design e sviluppo con attenzione alla continuità.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Hai un progetto digitale da sviluppare?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="https://www.titechdigital.it/contatti/">Descrivici la tua esigenza</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contatta TiTech Digital per valutare la soluzione più adatta." data-success="Richiesta ricevuta." data-error="Scrivi a info@titechdigital.it per inviare la richiesta.">Contatta TiTech Digital per valutare la soluzione più adatta.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Ciao%20TiTech,%20vi%20scrivo%20dal%20sito%20web.%20Vorrei%20parlare%20del%20mio%20progetto.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5,0 su Google · 5 recensioni</a>
+    <span>Novara, Italia</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="https://www.titechdigital.it/privacy/" style="color:inherit">Privacy</a> · <a href="https://www.titechdigital.it/cookie/" style="color:inherit">Cookie</a></p><p>Design e sito web: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Soluzioni digitali · Italia e mercati internazionali</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+</body>
+</html>

@@ -6,6 +6,11 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/erp-site/:path*",
+      "destination": "https://erp.titechdigital.it/:path*",
+      "statusCode": 308
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
