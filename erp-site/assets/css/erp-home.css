@@ -159,3 +159,8 @@
 .xcta h2{font-family:var(--font-1);font-weight:800;font-size:clamp(2.2rem,1.4rem + 3vw,3.75rem);line-height:1.04;letter-spacing:-.035em;margin:0;max-width:18ch}
 .xcta p{margin:18px 0 0;font-size:1.1875rem;color:#eef2ff;max-width:52ch}
 .xcta .xbtn--ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.xf--hero{position:relative}
+.xf--hero video{aspect-ratio:1440/900;background:#fff}
+.xplay{position:absolute;right:12px;bottom:12px;min-height:32px;padding:0 12px;border-radius:999px;border:0;background:rgba(16,25,35,.78);color:#fff;font:600 .8125rem/1 var(--font-2);cursor:pointer;backdrop-filter:blur(4px)}
+@media (hover:hover){.xplay:hover{background:rgba(16,25,35,.92)}}
+.xt__tabs{display:flex;width:max-content}
