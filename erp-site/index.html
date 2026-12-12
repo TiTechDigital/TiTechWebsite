@@ -169,91 +169,112 @@
   </div>
 </header>
 <main id="main">
-  <div class="shell page stokka-page">
-    <div class="head stokka-hero">
-      <div class="stokka-hero__copy">
-        <p class="m-eyebrow">TiTechERP · un prodotto di TiTech Digital, Novara</p>
-        <h1 class="m-text-3 head__title">Il gestionale per le aziende italiane, collegato al magazzino<span class="m-dot" aria-hidden="true"></span></h1>
-        <p class="m-text-5 head__lead">TiTechERP unisce contabilità, vendite, acquisti, magazzino e produzione in un unico sistema open source, con le parti italiane già dentro e Stokka Connection per il magazzino. Ti diciamo chiaro cosa è pronto e cosa è ancora in prova.</p>
-        <div class="head__actions">
-          <a class="m-btn" href="https://www.titechdigital.it/contatti/"><span>Parla con noi</span></a>
-          <a class="m-link" href="/funzioni/"><span class="m-link__label">Tutte le funzioni</span></a>
+  <div class="xpage">
+
+<div class="xh">
+  <section class="xb xb--dark xhero" aria-labelledby="hero-title">
+    <div class="xw xhero__grid">
+      <div class="xhero__copy">
+        <p class="xk">TiTechERP · Novara</p>
+        <h1 id="hero-title" class="xhero__t">Il gestionale italiano che parla con il magazzino.</h1>
+        <p class="xhero__s">Contabilità, vendite, acquisti, magazzino e produzione in un unico sistema open source. Con lo stato reale di ogni parte, scritto chiaro.</p>
+        <div class="xhero__a">
+          <a class="xbtn" href="https://www.titechdigital.it/contatti/">Prenota una demo <svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="xbtn xbtn--ghost" href="#tour">Guarda le schermate</a>
         </div>
       </div>
+      <div class="xhero__m"><figure class="xf"><div class="xf__bar" aria-hidden="true"><span></span><span></span><span></span><em>TiTechERP · Vendite</em></div><picture><source media="(max-width:640px)" srcset="/assets/erp/vendite.webp"><img src="/assets/erp/vendite.webp" alt="Il cruscotto vendite di TiTechERP con l'analisi degli ordini" width="1440" height="900" fetchpriority="high"></picture></figure></div>
     </div>
-    <div class="hv"><video autoplay muted loop playsinline controls preload="metadata" poster="/assets/site/stokka-in-azione-poster.webp" aria-label="Il magazzino collegato al gestionale: Stokka in azione, con cruscotto, giacenze, ricevimento, prelievo guidato, ubicazioni e ordini"><source src="/assets/site/stokka-in-azione.mp4" type="video/mp4"></video></div>
-    <p class="hv__cap">Il magazzino collegato al gestionale: Stokka WMS in azione.</p>
-    <section class="sect" id="dentro" aria-labelledby="dentro-title">
-      <div class="sect__top"><h2 class="m-text-4" id="dentro-title">Cosa c'è dentro</h2><p class="m-text">Un gestionale completo, basato su ERPNext.</p></div>
-      <div class="tiles">
-        <article class="tile"><h3>Contabilità e piano dei conti italiano</h3><p>Piano dei conti standard con la struttura degli articoli 2424 e 2425 del codice civile, anno fiscale, scritture contabili, banche e pagamenti. Va adeguato al piano del tuo commercialista.</p></article>
-        <article class="tile"><h3>Vendite, acquisti e magazzino</h3><p>Preventivi, ordini di vendita, documenti di trasporto, fatture, ordini d'acquisto, ricevimenti, giacenze e inventari, con prezzi, sconti e valorizzazione di magazzino.</p></article>
-        <article class="tile"><h3>Produzione</h3><p>Distinte base, ordini di lavoro e lavorazioni in conto terzi per chi produce e deve sapere cosa serve e quanto costa.</p></article>
-        <article class="tile"><h3>Punto vendita</h3><p>Cassa per le vendite al banco: la vendita nasce come fattura già pagata e scarica la giacenza.</p></article>
-        <article class="tile"><h3>Lotti, numeri di serie e qualità</h3><p>Tracciabilità dei lotti e dei numeri di serie e controlli di qualità sulla merce in ingresso.</p></article>
-        <article class="tile"><h3>Utenti e permessi</h3><p>Ruoli e permessi per utente e per azienda: ognuno vede e fa solo quello che gli spetta.</p></article>
+    <ul class="xw xfacts" aria-label="In breve">
+      <li><strong>Open source</strong><span>Licenza GPL v3, nessun vincolo</span></li>
+      <li><strong>Basato su ERPNext</strong><span>Progetto open source maturo e diffuso</span></li>
+      <li><strong>Sviluppato a Novara</strong><span>Chi lo adatta è chi ti risponde</span></li>
+      <li><strong>Magazzino Stokka</strong><span>WMS nostro, registro CSA STAR</span></li>
+    </ul>
+  </section>
+
+  <section class="xb xb--paper" id="tour" aria-labelledby="tour-title">
+    <div class="xw">
+      <div class="xhd"><h2 id="tour-title">Il gestionale, com'è davvero.</h2><p>Schermate vere di TiTechERP da un sito di prova, senza ritocchi. L'interfaccia di prova è in inglese.</p></div>
+      <div class="xt" data-tabs>
+        <div class="xt__tabs" role="tablist" aria-label="Aree del gestionale"><button type="button" role="tab" id="t-contabilita" aria-controls="p-contabilita" aria-selected="true" tabindex="0">Contabilità</button><button type="button" role="tab" id="t-vendite" aria-controls="p-vendite" aria-selected="false" tabindex="-1">Vendite</button><button type="button" role="tab" id="t-magazzino" aria-controls="p-magazzino" aria-selected="false" tabindex="-1">Magazzino</button></div>
+        <div class="xt__pan" role="tabpanel" id="p-contabilita" aria-labelledby="t-contabilita" tabindex="0">
+        <div class="xt__copy"><h3>Conti, banca e utile in un colpo d'occhio</h3><p>Il cruscotto guida i primi passi: piano dei conti, imposte, conto bancario. Sotto, ricavi e costi dell'anno.</p><ul class="xl"><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Passi guidati per partire</li><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Prima nota, incassi e pagamenti</li><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Utile e perdita sempre in vista</li></ul></div>
+        <figure class="xf"><div class="xf__bar" aria-hidden="true"><span></span><span></span><span></span><em>TiTechERP</em></div><picture><source media="(max-width:640px)" srcset="/assets/erp/m-contabilita.webp"><img src="/assets/erp/contabilita.webp" alt="Cruscotto contabilità di TiTechERP con i passi guidati e il grafico di ricavi e costi" width="1440" height="900" loading="lazy"></picture></figure>
+      </div><div class="xt__pan" role="tabpanel" id="p-vendite" aria-labelledby="t-vendite" tabindex="0" hidden>
+        <div class="xt__copy"><h3>Dal preventivo all'incasso, nello stesso posto</h3><p>Clienti, preventivi, ordini, documenti di trasporto e fatture sono collegati tra loro. Ogni passo nasce dal precedente.</p><ul class="xl"><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Preventivo, ordine, DDT, fattura</li><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Solleciti sulle fatture non pagate</li><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Analisi degli ordini di vendita</li></ul></div>
+        <figure class="xf"><div class="xf__bar" aria-hidden="true"><span></span><span></span><span></span><em>TiTechERP</em></div><picture><source media="(max-width:640px)" srcset="/assets/erp/m-vendite.webp"><img src="/assets/erp/vendite.webp" alt="Cruscotto vendite di TiTechERP con i passi guidati e l'analisi degli ordini" width="1440" height="900" loading="lazy"></picture></figure>
+      </div><div class="xt__pan" role="tabpanel" id="p-magazzino" aria-labelledby="t-magazzino" tabindex="0" hidden>
+        <div class="xt__copy"><h3>Giacenze e valore sempre allineati</h3><p>Ricevimenti, spedizioni e rettifiche aggiornano la giacenza. Il valore delle scorte si legge per gruppo di articoli.</p><ul class="xl"><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Ricevimento merce e spedizione</li><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Valore delle scorte per gruppo</li><li><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Collegamento con Stokka WMS</li></ul></div>
+        <figure class="xf"><div class="xf__bar" aria-hidden="true"><span></span><span></span><span></span><em>TiTechERP</em></div><picture><source media="(max-width:640px)" srcset="/assets/erp/m-magazzino.webp"><img src="/assets/erp/magazzino.webp" alt="Cruscotto magazzino di TiTechERP con il valore delle scorte per gruppo" width="1440" height="900" loading="lazy"></picture></figure>
       </div>
-    </section>
-    <section class="sect" id="aggiunte" aria-labelledby="aggiunte-title">
-      <div class="sect__top"><h2 class="m-text-4" id="aggiunte-title">Quello che abbiamo aggiunto noi</h2><p class="m-text">Parti pensate per le aziende italiane e per il magazzino.</p></div>
-      <div class="tiles">
-        <article class="tile"><h3>Stokka Connection</h3><p><strong>Pronto.</strong> Collega il gestionale al magazzino Stokka: articoli e giacenze, ordini inviati al magazzino, bozze di documento di trasporto alla spedizione, resi e merce in ingresso dagli acquisti. Provato con uno script che simula una giornata intera tra ERP e magazzino.</p></article>
-        <article class="tile"><h3>Fattura elettronica e invio all'SdI</h3><p><strong>In prova.</strong> File FatturaPA 1.2.2 controllato contro lo schema ufficiale su 12 tipi di documento e invio tramite un intermediario (oggi OpenAPI Invoice). L'invio è provato solo in ambiente di prova: prima di usarlo per le fatture vere va verificato con il commercialista.</p></article>
-        <article class="tile"><h3>Collegamento bancario</h3><p><strong>In prova.</strong> Importa i movimenti del conto per la riconciliazione bancaria, in sola lettura, con abbinamento automatico dei casi sicuri. Oggi in prova con banca simulata.</p></article>
-        <article class="tile"><h3>Risposte in parole semplici</h3><p><strong>Pronto.</strong> Un pannello che risponde a «cosa devo pagare», «cosa mi devono», «cosa è in ritardo», «cosa si vende», anche scrivendo la domanda a parole tue. Calcola dai documenti, senza servizi esterni.</p></article>
-        <article class="tile"><h3>Modalità semplice</h3><p><strong>Pronto.</strong> Una schermata con le azioni di ogni giorno (fattura, preventivo, pagamento, clienti) sopra il sistema completo, che non cambia.</p></article>
-        <article class="tile"><h3>Adempimenti italiani</h3><p><strong>Da verificare.</strong> Ritenuta d'acconto e cassa previdenziale nel file della fattura, prospetto F24, controllo Intrastat e adattatore per il registratore telematico. Aliquote e basi sono indicative e vanno confermate dal commercialista.</p></article>
-        <article class="tile"><h3>Avvio di un'azienda</h3><p><strong>Pronto.</strong> Un comando crea sito, azienda (codice fiscale, regime, indirizzo), magazzino e collegamento a Stokka, con una lista di controllo; importazione di articoli, clienti, fornitori e giacenze iniziali da CSV o Excel con prova a vuoto.</p></article>
-        <article class="tile"><h3>Documentazione in italiano</h3><p><strong>Pronto.</strong> Guide passo per passo in italiano dentro il prodotto, con i limiti scritti chiari.</p></article>
       </div>
-      <p class="m-text">Per ogni voce scriviamo lo stato reale: <strong>Pronto</strong>, <strong>In prova</strong> o <strong>Da verificare</strong>. Non diciamo «a norma» dove non lo abbiamo ancora verificato.</p>
-    </section>
-    <section class="sect" id="gestionale" aria-labelledby="gestionale-title">
-      <div class="sect__top"><h2 class="m-text-4" id="gestionale-title">Il gestionale, com'è davvero</h2><p class="m-text">Schermate vere di TiTechERP, da un sito di prova. Nel sito di prova l'interfaccia è in inglese.</p></div>
-<div class="flow" data-flow><div class="flow__tabs" role="tablist" aria-label="Il flusso di magazzino"><button type="button" role="tab" id="e-tab-contabilita" aria-controls="e-pan-contabilita" aria-selected="true" class="m-link"><span class="m-link__label">01 Contabilità</span></button><button type="button" role="tab" id="e-tab-vendite" aria-controls="e-pan-vendite" aria-selected="false" class="m-link"><span class="m-link__label">02 Vendite</span></button><button type="button" role="tab" id="e-tab-magazzino" aria-controls="e-pan-magazzino" aria-selected="false" class="m-link"><span class="m-link__label">03 Magazzino</span></button></div><div class="flow__pan" role="tabpanel" id="e-pan-contabilita" aria-labelledby="e-tab-contabilita"><div><h3>Conti, banca e utile in un colpo d'occhio</h3><p class="m-text">Il cruscotto della contabilità guida i primi passi (piano dei conti, tasse, conto bancario) e mostra l'andamento di ricavi e costi dell'anno.</p><ul><li>Passi guidati per partire con i conti</li><li>Conto bancario e prima nota</li><li>Utile e perdita sempre in vista</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/erp/m-contabilita.webp"><img src="/assets/erp/contabilita.webp" alt="Cruscotto contabilità di TiTechERP con i passi guidati e il grafico dei ricavi e costi" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="e-pan-vendite" aria-labelledby="e-tab-vendite"><div><h3>Dal cliente all'ordine all'incasso</h3><p class="m-text">Clienti, preventivi, ordini, documenti di trasporto e fatture sono nello stesso posto, con il grafico degli ordini.</p><ul><li>Cliente, articolo, ordine, fattura</li><li>Preventivi e documenti di trasporto</li><li>Analisi degli ordini di vendita</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/erp/m-vendite.webp"><img src="/assets/erp/vendite.webp" alt="Cruscotto vendite di TiTechERP con i passi guidati e l'analisi degli ordini" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="e-pan-magazzino" aria-labelledby="e-tab-magazzino"><div><h3>Giacenze e movimenti sempre allineati</h3><p class="m-text">Ricevimenti, spedizioni e rettifiche aggiornano la giacenza. Il valore del magazzino si legge per gruppo di articoli.</p><ul><li>Ricevimento merce e spedizione al cliente</li><li>Valore delle scorte per gruppo</li><li>Collegamento con Stokka WMS</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/erp/m-magazzino.webp"><img src="/assets/erp/magazzino.webp" alt="Cruscotto magazzino di TiTechERP con il valore delle scorte per gruppo" width="1800" height="1125" loading="lazy"></picture></div></div>
-    </section>
-    <section class="sect" id="flusso" aria-labelledby="flusso-title">
-      <div class="sect__top"><h2 class="m-text-4" id="flusso-title">Dal camion al cliente, un passaggio alla volta</h2><p class="m-text">Quattro momenti del magazzino, schermate vere di Stokka, il WMS che si collega al gestionale.</p></div>
-<div class="flow" data-flow><div class="flow__tabs" role="tablist" aria-label="Il flusso di magazzino"><button type="button" role="tab" id="tab-ricevi" aria-controls="pan-ricevi" aria-selected="true" class="m-link"><span class="m-link__label">01 Ricevi</span></button><button type="button" role="tab" id="tab-stocca" aria-controls="pan-stocca" aria-selected="false" class="m-link"><span class="m-link__label">02 Stocca</span></button><button type="button" role="tab" id="tab-preleva" aria-controls="pan-preleva" aria-selected="false" class="m-link"><span class="m-link__label">03 Preleva</span></button><button type="button" role="tab" id="tab-spedisci" aria-controls="pan-spedisci" aria-selected="false" class="m-link"><span class="m-link__label">04 Spedisci</span></button></div><div class="flow__pan" role="tabpanel" id="pan-ricevi" aria-labelledby="tab-ricevi"><div><h3>La merce arriva, il sistema sa già cosa aspettarsi</h3><p class="m-text">L'arrivo è registrato prima che il camion attracchi. In banchina si contano i colli e le differenze restano scritte, con chi le ha viste e quando.</p><ul><li>Arrivi attesi con quantità per riga</li><li>Differenze e danni registrati alla banchina</li><li>Ubicazione suggerita per lo stoccaggio</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-entrate.webp"><img src="/assets/site/entrate.webp" alt="Ricevimenti attesi in Stokka, con fornitore, arrivo e stato" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="pan-stocca" aria-labelledby="tab-stocca"><div><h3>Ogni articolo ha un indirizzo</h3><p class="m-text">La giacenza è per sede, zona e scaffale. Le quantità tornano nel gestionale come dato di riferimento.</p><ul><li>Giacenza per ubicazione, aggiornata a ogni movimento</li><li>Mappa del magazzino con l'utilizzo per zona</li><li>Rettifiche solo con approvazione</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-ubicazioni.webp"><img src="/assets/site/ubicazioni.webp" alt="La mappa delle ubicazioni di Stokka con l'utilizzo per zona" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="pan-preleva" aria-labelledby="tab-preleva"><div><h3>Il palmare ferma l'errore prima che parta</h3><p class="m-text">L'operatore scansiona prima lo scaffale, poi l'articolo. Se uno dei due è sbagliato il palmare lo dice subito.</p><ul><li>Prelievo guidato per priorità</li><li>Scansione di ubicazione e articolo</li><li>Mancanti e salti con il motivo</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-prelievo.webp"><img src="/assets/site/prelievo.webp" alt="Prelievo guidato in Stokka: ubicazione da raggiungere, articolo e quantità" width="1800" height="1125" loading="lazy"></picture></div><div class="flow__pan" role="tabpanel" id="pan-spedisci" aria-labelledby="tab-spedisci"><div><h3>Ogni ordine ha uno stato che tutti vedono</h3><p class="m-text">Un ordine di vendita confermato nel gestionale arriva al magazzino; alla spedizione il gestionale prepara la bozza del documento di trasporto da confermare.</p><ul><li>Stato di ogni ordine in un colpo d'occhio</li><li>Bozza di DDT nel gestionale alla spedizione</li><li>Etichette e link di tracking</li></ul></div><picture><source media="(max-width:640px)" srcset="/assets/site/m-ordini.webp"><img src="/assets/site/ordini.webp" alt="Elenco ordini di Stokka per canale e stato" width="1800" height="1125" loading="lazy"></picture></div></div>
-<div class="hand"><div><p class="m-text">Dal capannone il segnale non sempre arriva. Il palmare di Stokka continua a lavorare offline: ricevimento, prelievo, spostamenti e conteggi restano sul dispositivo finché la rete non torna, senza doppioni, e si blocca da solo dopo un po' di inattività.</p></div><img src="/assets/site/palmare.webp" alt="Il menu del palmare di Stokka: ricevi, stoccaggio, preleva, conteggio, sposta, cerca" width="780" height="1316" loading="lazy"></div>
-    </section>
-    <section class="sect" id="fiducia" aria-labelledby="fiducia-title">
-      <div class="sect__top"><h2 class="m-text-4" id="fiducia-title">Perché puoi fidarti di un gestionale che non conosci ancora</h2></div>
-      <div class="tiles">
-        <article class="tile"><h3>Lo scriviamo noi, a Novara</h3><p>TiTechERP è basato su ERPNext (GPL v3) e lo adattiamo noi. Chi risponde alle tue domande è la squadra che lo configura.</p></article>
-        <article class="tile"><h3>Stato scritto chiaro</h3><p>Per ogni parte diciamo se è pronta, in prova o da verificare. Non scriviamo «a norma» dove non è stato verificato.</p></article>
-        <article class="tile"><h3>Un magazzino fatto da noi</h3><p>Il magazzino si collega a Stokka WMS, sviluppato da TiTech Digital, con test automatici e sicurezza documentata nel registro CSA STAR.</p></article>
-        <article class="tile"><h3>I dati restano tuoi</h3><p>Software open source: nessun vincolo di licenza e dati sempre esportabili. Backup notturno fuori dal server.</p></article>
+    </div>
+  </section>
+
+  <section class="xb xb--dark" aria-labelledby="it-title">
+    <div class="xw">
+      <div class="xhd"><h2 id="it-title">Fatto per chi fattura in Italia.</h2><p>Le parti italiane sono già dentro. Per ognuna ti diciamo a che punto è.</p></div>
+      <div class="xg">
+        <article class="xc xc--wide">
+          <div class="xc__h"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg><h3>Fattura elettronica</h3><span class="xs xs--try"><span class="xs__dot" aria-hidden="true"></span>In prova</span></div>
+          <p>Il file FatturaPA 1.2.2 nasce quando confermi la fattura ed è controllato contro lo schema ufficiale su 12 tipi di documento. L'invio all'SdI passa da un intermediario ed è provato solo in sandbox.</p>
+          <pre class="xcode" aria-label="Estratto del file XML generato"><code><span class="k">&lt;p:FatturaElettronica</span> <span class="a">versione</span>=<span class="v">"FPR12"</span><span class="k">&gt;</span>
+  <span class="k">&lt;FatturaElettronicaHeader&gt;</span>
+    <span class="k">&lt;CodiceDestinatario&gt;</span>0000000<span class="k">&lt;/CodiceDestinatario&gt;</span>
+  <span class="k">&lt;DatiGeneraliDocumento&gt;</span>
+    <span class="k">&lt;TipoDocumento&gt;</span>TD01<span class="k">&lt;/TipoDocumento&gt;</span></code></pre>
+          <a class="xa" href="/fattura-elettronica/">Cosa è provato e cosa no <svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </article>
+        <article class="xc"><div class="xc__h"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg><h3>Piano dei conti italiano</h3><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></div><p>Struttura degli articoli 2424 e 2425 del codice civile, da adeguare al piano del tuo commercialista.</p></article>
+        <article class="xc"><div class="xc__h"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg><h3>Ritenuta e cassa</h3><span class="xs xs--chk"><span class="xs__dot" aria-hidden="true"></span>Da verificare</span></div><p>Ritenuta d'acconto, rivalsa INPS e cassa previdenziale nel file della fattura. Aliquote da confermare.</p></article>
+        <article class="xc"><div class="xc__h"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></svg><h3>F24 e Intrastat</h3><span class="xs xs--chk"><span class="xs__dot" aria-hidden="true"></span>Da verificare</span></div><p>Prospetto F24 e controllo Intrastat. Non generano ancora il file telematico ufficiale.</p></article>
+        <article class="xc"><div class="xc__h"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="m12 2 8 5H4Z"/></svg><h3>Banca collegata</h3><span class="xs xs--try"><span class="xs__dot" aria-hidden="true"></span>In prova</span></div><p>Movimenti del conto in sola lettura e abbinamento automatico dei casi sicuri. Oggi con banca simulata.</p></article>
+        <article class="xc"><div class="xc__h"><svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><h3>Risposte in parole semplici</h3><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></div><p>«Cosa devo pagare questa settimana?» Il pannello risponde calcolando dai tuoi documenti, senza servizi esterni.</p></article>
       </div>
-    </section>
-    <section class="sect" id="connection" aria-labelledby="connection-title">
-      <div class="sect__top"><h2 class="m-text-4" id="connection-title">Gestionale e magazzino, ognuno al suo posto</h2></div>
-      <div class="prose">
-        <p>Con <a href="/stokka-connection/">Stokka Connection</a> il gestionale tiene articoli, prezzi, clienti e fatture; Stokka tiene giacenze, ubicazioni, picking e spedizioni. Da un ordine di vendita confermato parte l'invio al magazzino; quando Stokka spedisce, il gestionale prepara la bozza del documento di trasporto da controllare e confermare. Le giacenze di Stokka compaiono nel gestionale come dato di riferimento: la giacenza contabile scende solo quando confermi il documento.</p>
-        <p>Se non hai ancora un magazzino gestito, leggi <a href="https://www.titechdigital.it/stokka/">cos'è Stokka WMS</a>.</p>
+    </div>
+  </section>
+
+  <section class="xb xb--paper" aria-labelledby="sc-title">
+    <div class="xw xsc">
+      <div>
+        <div class="xhd xhd--l"><h2 id="sc-title">Gestionale e magazzino, ognuno al suo posto.</h2><p>Con Stokka Connection il gestionale tiene articoli, prezzi e fatture; Stokka tiene giacenze, ubicazioni e spedizioni. Le informazioni passano da sole.</p></div>
+        <div class="xd" role="group" aria-label="Cosa passa tra TiTechERP e Stokka">
+          <div class="xd__node">TiTechERP</div>
+          <ul class="xd__rows"><li class="xd__row xd__row--r"><span class="xd__lbl">Articoli scelti</span><span class="xd__line" aria-hidden="true"><i></i></span><span class="sr-only">dal gestionale a Stokka</span></li><li class="xd__row xd__row--l"><span class="xd__lbl">Giacenze, ogni 15 minuti</span><span class="xd__line" aria-hidden="true"><i></i></span><span class="sr-only">da Stokka al gestionale</span></li><li class="xd__row xd__row--r"><span class="xd__lbl">Ordini di vendita confermati</span><span class="xd__line" aria-hidden="true"><i></i></span><span class="sr-only">dal gestionale a Stokka</span></li><li class="xd__row xd__row--l"><span class="xd__lbl">Spedizione: bozza di DDT</span><span class="xd__line" aria-hidden="true"><i></i></span><span class="sr-only">da Stokka al gestionale</span></li><li class="xd__row xd__row--r"><span class="xd__lbl">Ricevimenti d'acquisto</span><span class="xd__line" aria-hidden="true"><i></i></span><span class="sr-only">dal gestionale a Stokka</span></li><li class="xd__row xd__row--l"><span class="xd__lbl">Resi: nota di credito in bozza</span><span class="xd__line" aria-hidden="true"><i></i></span><span class="sr-only">da Stokka al gestionale</span></li></ul>
+          <div class="xd__node xd__node--s">Stokka WMS</div>
+        </div>
+        <a class="xa xa--dark" href="/stokka-connection/">Come funziona Stokka Connection <svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
-    </section>
-    <section class="sect" id="avvio" aria-labelledby="avvio-title">
-      <div class="sect__top"><h2 class="m-text-4" id="avvio-title">Si parte con i tuoi dati, non da zero</h2></div>
-      <div class="tiles">
-        <article class="tile"><h3>Importazione da Excel</h3><p>Articoli, clienti, fornitori e giacenze iniziali da CSV o Excel. Prima una prova a vuoto che si ferma al primo errore, poi la scrittura.</p></article>
-        <article class="tile"><h3>Lista di controllo</h3><p>Un controllo in sola lettura dice cosa manca prima di cominciare: codice fiscale, anno fiscale, magazzino, collegamenti.</p></article>
-        <article class="tile"><h3>Backup</h3><p>Copia notturna fuori dal server con verifica e avviso se manca. Un backup mai provato non è un backup: chiedi la prova di ripristino.</p></article>
-        <article class="tile"><h3>Assistenza diretta</h3><p>Chi lo adatta a Novara è chi ti risponde. Un unico referente.</p></article>
-      </div>
-    </section>
-    <section class="sect" id="guide" aria-labelledby="guide-title">
-      <div class="sect__top"><h2 class="m-text-4" id="guide-title">Guide per chi sceglie un gestionale</h2></div>
-      <div class="cards">
-        <article class="card card--link"><h3 class="card__title"><a href="/blog/cose-un-erp-guida-pmi/">Cos'è un ERP e a chi serve</a></h3><p class="card__text">Guida per piccole e medie imprese.</p></article>
-        <article class="card card--link"><h3 class="card__title"><a href="/blog/erp-open-source-italia-titecherp/">ERP open source in Italia</a></h3><p class="card__text">Cos'è TiTechERP e su cosa si basa.</p></article>
-        <article class="card card--link"><h3 class="card__title"><a href="/blog/collegare-erp-e-wms-stokka-connection/">Collegare ERP e WMS</a></h3><p class="card__text">Cosa fa Stokka Connection.</p></article>
-        <article class="card card--link"><h3 class="card__title"><a href="/blog/fattura-elettronica-erp-invio-sdi/">Fattura elettronica da un ERP</a></h3><p class="card__text">Come funziona e cosa va verificato.</p></article>
-      </div>
-      <p class="m-text"><a href="/blog/">Tutte le guide sul gestionale</a></p>
-    </section>
-    <section class="sect" id="faq" aria-labelledby="faq-title">
-      <div class="sect__top"><h2 class="m-text-4" id="faq-title">Domande frequenti</h2></div>
+      <figure class="xf xf--video"><div class="xf__bar" aria-hidden="true"><span></span><span></span><span></span><em>Stokka WMS</em></div>
+        <video autoplay muted loop playsinline controls preload="metadata" poster="/assets/site/stokka-in-azione-poster.webp" aria-label="Stokka in azione: cruscotto, giacenze, ricevimento, prelievo guidato, ubicazioni e ordini"><source src="/assets/site/stokka-in-azione.mp4" type="video/mp4"></video>
+        <figcaption>Il magazzino collegato: Stokka WMS in azione.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="xb xb--dark" aria-labelledby="st-title">
+    <div class="xw">
+      <div class="xhd"><h2 id="st-title">Lo stato reale, parte per parte.</h2><p>Nessun «a norma» dove non lo abbiamo verificato. Questa tabella la aggiorniamo quando cambia qualcosa.</p></div>
+      <div class="xtbl"><table>
+        <caption class="sr-only">Stato di ogni parte di TiTechERP</caption>
+        <thead><tr><th scope="col">Parte</th><th scope="col">Cosa fa</th><th scope="col">Stato</th></tr></thead>
+        <tbody><tr><th scope="row">Contabilità, vendite, acquisti, magazzino</th><td>Il cuore del gestionale, da ERPNext.</td><td><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></td></tr><tr><th scope="row">Produzione, lotti, seriali, qualità</th><td>Distinte base, ordini di lavoro, tracciabilità.</td><td><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></td></tr><tr><th scope="row">Stokka Connection</th><td>Articoli, giacenze, ordini, bozze di DDT, resi.</td><td><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></td></tr><tr><th scope="row">Risposte in parole semplici</th><td>Cosa devo pagare, cosa mi devono, cosa è in ritardo.</td><td><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></td></tr><tr><th scope="row">Modalità semplice</th><td>Le azioni di ogni giorno in una schermata.</td><td><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></td></tr><tr><th scope="row">Avvio e importazione da Excel</th><td>Lista di controllo e prova a vuoto prima di scrivere.</td><td><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span></td></tr><tr><th scope="row">Fattura elettronica e invio SdI</th><td>File FatturaPA 1.2.2 validato; invio provato solo in sandbox.</td><td><span class="xs xs--try"><span class="xs__dot" aria-hidden="true"></span>In prova</span></td></tr><tr><th scope="row">Collegamento bancario</th><td>Movimenti in sola lettura, oggi con banca simulata.</td><td><span class="xs xs--try"><span class="xs__dot" aria-hidden="true"></span>In prova</span></td></tr><tr><th scope="row">Ritenute, cassa, F24, Intrastat</th><td>Calcoli indicativi da confermare col commercialista.</td><td><span class="xs xs--chk"><span class="xs__dot" aria-hidden="true"></span>Da verificare</span></td></tr><tr><th scope="row">Negozio online e gateway di pagamento</th><td>Scritti e testati, non ancora collaudati dal vivo.</td><td><span class="xs xs--dev"><span class="xs__dot" aria-hidden="true"></span>In sviluppo</span></td></tr></tbody>
+      </table></div>
+      <p class="xlegend"><span class="xs xs--ok"><span class="xs__dot" aria-hidden="true"></span>Pronto</span> in uso, provato <span class="xs xs--try"><span class="xs__dot" aria-hidden="true"></span>In prova</span> funziona in ambiente di prova <span class="xs xs--chk"><span class="xs__dot" aria-hidden="true"></span>Da verificare</span> da confermare col commercialista <span class="xs xs--dev"><span class="xs__dot" aria-hidden="true"></span>In sviluppo</span> non ancora proposto</p>
+    </div>
+  </section>
+
+  <section class="xb xb--paper" aria-labelledby="go-title">
+    <div class="xw">
+      <div class="xhd"><h2 id="go-title">Si parte senza fermare l'azienda.</h2><p>Un flusso alla volta, con i tuoi dati veri provati prima.</p></div>
+      <ol class="xp"><li><span class="xp__n" aria-hidden="true">1</span><h3>Una chiamata</h3><p>Ci racconti come lavori: documenti, magazzino, commercialista. Niente demo generiche.</p></li><li><span class="xp__n" aria-hidden="true">2</span><h3>I tuoi dati, in prova</h3><p>Importiamo articoli, clienti e fornitori in un ambiente di prova, con una prova a vuoto prima di scrivere.</p></li><li><span class="xp__n" aria-hidden="true">3</span><h3>Verifica col commercialista</h3><p>Piano dei conti, imposte e fatture si controllano su casi veri prima di partire.</p></li><li><span class="xp__n" aria-hidden="true">4</span><h3>Si parte, un flusso alla volta</h3><p>Prima vendite e fatture, poi magazzino e produzione. Nessun cambio in un fine settimana.</p></li></ol>
+    </div>
+  </section>
+
+  <section class="xb xb--dark" aria-labelledby="faq-title">
+    <div class="xw xfaq">
+      <div class="xhd xhd--l"><h2 id="faq-title">Domande frequenti</h2><p>Altre risposte nelle <a href="/blog/">guide sul gestionale</a>.</p></div>
       <div class="faq">
         <details class="faq__item"><summary class="m-text-7">TiTechERP è un prodotto vostro?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Si basa su ERPNext, un gestionale open source (licenza GPL v3) di Frappe Technologies e dei suoi contributori. Lo adattiamo e lo estendiamo noi con le parti italiane e con Stokka Connection, e lo seguiamo a Novara.</p></details>
         <details class="faq__item"><summary class="m-text-7">Funziona per un'azienda italiana?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì: ha il piano dei conti italiano, la fattura elettronica nel formato FatturaPA e gli strumenti per ritenute, F24 e Intrastat. Alcune parti vanno verificate con il tuo commercialista e sono scritte chiare nel prodotto e in questo sito.</p></details>
@@ -262,17 +283,17 @@
         <details class="faq__item"><summary class="m-text-7">Posso importare i dati da Excel?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì: articoli, clienti, fornitori e giacenze iniziali da CSV o Excel, con una prova a vuoto che si ferma al primo errore prima di scrivere.</p></details>
         <details class="faq__item"><summary class="m-text-7">Quanto costa?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Dipende da utenti, aziende, integrazioni e dati da portare. Dopo una prima conversazione ti inviamo una proposta scritta.</p></details>
       </div>
-    </section>
-    <section class="sect" aria-labelledby="cta-title">
-      <div class="cta">
-        <h2 class="m-text-4 cta__title" id="cta-title">Parliamo del tuo gestionale<span class="m-dot" aria-hidden="true"></span></h2>
-        <p class="m-text">Raccontaci come lavori oggi e cosa vuoi tenere sotto controllo. Ti rispondiamo con una prima valutazione, senza impegno.</p>
-        <div class="cta__actions">
-          <a class="m-btn-2" href="https://www.titechdigital.it/contatti/"><span>Scrivi a TiTech</span></a>
-          <a class="m-link" href="mailto:info@titechdigital.it" style="color:inherit"><span class="m-link__label">info@titechdigital.it</span></a>
-        </div>
-      </div>
-    </section>
+    </div>
+  </section>
+
+  <section class="xb xb--accent" aria-labelledby="cta-title">
+    <div class="xw xcta">
+      <h2 id="cta-title">Vediamo insieme il tuo gestionale.</h2>
+      <p>Trenta minuti, con i tuoi documenti davanti. Ti diciamo cosa è pronto per te e cosa no.</p>
+      <div class="xhero__a"><a class="xbtn xbtn--light" href="https://www.titechdigital.it/contatti/">Prenota una demo <svg class="xi" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a class="xbtn xbtn--ghost" href="mailto:info@titechdigital.it">info@titechdigital.it</a></div>
+    </div>
+  </section>
+</div>
   </div>
 </main>
 <footer id="footer" data-8b-section="footer">
