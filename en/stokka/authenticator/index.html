@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>TiTech Authenticator: a two-step code app that keeps codes on your device</title>
+<meta name="description" content="TiTech Authenticator generates time-based codes (TOTP) for two-step verification on Stokka and other services. Encrypted with AES-GCM and kept only on your device.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.titechdigital.it/en/stokka/authenticator/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="TiTech Authenticator: a two-step code app that keeps codes on your device">
+<meta property="og:description" content="TiTech Authenticator generates time-based codes (TOTP) for two-step verification on Stokka and other services. Encrypted with AES-GCM and kept only on your device.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<link rel="canonical" href="https://www.titechdigital.it/en/stokka/authenticator/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/authenticator/">
+<link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/authenticator/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/authenticator/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/en/stokka/authenticator/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stokka WMS",
+          "item": "https://www.titechdigital.it/en/stokka/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TiTech Authenticator",
+          "item": "https://www.titechdigital.it/en/stokka/authenticator/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/en/stokka/authenticator/#webpage",
+      "url": "https://www.titechdigital.it/en/stokka/authenticator/",
+      "name": "TiTech Authenticator: a two-step code app that keeps codes on your device",
+      "inLanguage": "en",
+      "description": "TiTech Authenticator generates time-based codes (TOTP) for two-step verification on Stokka and other services. Encrypted with AES-GCM and kept only on your device.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "breadcrumb": {
+        "@id": "https://www.titechdigital.it/en/stokka/authenticator/#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/en/stokka/authenticator/#faq",
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/en/stokka/authenticator/#webpage"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use it with services other than Stokka?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with any service that uses time-based TOTP codes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my codes stored on your servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. They stay encrypted on your device."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I change phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You need to set the accounts up again on the new device, using the setup keys or the services themselves."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Main navigation">
+    <ul>
+      <li><a class="m-link-2" href="/en/services/">Services</a></li>
+      <li><a class="m-link-2" href="/en/services/ai-automation/">AI Automation</a></li>
+      <li><a class="m-link-2" href="/en/domains/">Domains</a></li>
+      <li><a class="m-link-2" href="/en/work/">Work</a></li>
+      <li><a class="m-link-2" href="/en/how-we-work/">How we work</a></li>
+      <li><a class="m-link-2" href="/en/about/">About</a></li>
+      <li><a class="m-link-2" href="/en/blog/">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/stokka/authenticator/" hreflang="it" lang="it" aria-label="Switch to Italian">IT</a>
+  <a class="m-btn nav__cta" href="/en/contact/"><span class="m-btn__label">Tell us about the project</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/stokka/authenticator/" hreflang="it" lang="it" aria-label="Switch to Italian">Italiano</a>
+      <button class="m-icon menu__close" type="button" aria-label="Close the menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/en/services/">Services<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/services/ai-automation/">AI Automation<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/domains/">Domains<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/industries/">Industries<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/work/">Work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/how-we-work/">How we work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/about/">About<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/contact/">Contact<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Technology and digital solutions · Italy and international markets</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page">
+    <nav aria-label="Path"><ol class="crumbs"><li><a href="/en/">Home</a></li><li><a href="/en/stokka/">Stokka WMS</a></li><li aria-current="page">TiTech Authenticator</li></ol></nav>
+
+    <div class="head">
+      <p class="m-eyebrow">Stokka WMS · Security</p>
+      <h1 class="m-text-3 head__title">TiTech Authenticator<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">The second sign-in factor for Stokka and other services, in an app you can install from the browser. Codes are generated on your device and never leave it.</p>
+      <div class="head__actions">
+        <a class="m-btn" href="/en/contact/"><span>Let's talk about your warehouse</span></a>
+        <a class="m-link" href="/en/stokka/"><span class="m-link__label">What is Stokka</span></a>
+      </div>
+    </div>
+
+<section class="sect" id="what" aria-labelledby="what-title">
+<div class="sect__top"><h2 class="m-text-4" id="what-title">What it is</h2></div>
+<div class="prose">
+  <p>TiTech Authenticator is an installable web application that generates one-time, time-based codes following the TOTP standard (RFC 6238). It works with any service that offers two-step verification with an authenticator app, not only Stokka.</p>
+  <p>It opens at <a href="https://wms.titechdigital.it/authenticatorapp">wms.titechdigital.it/authenticatorapp</a> and installs from the browser like an app.</p>
+</div>
+</section>
+
+<section class="sect" id="how" aria-labelledby="how-title">
+<div class="sect__top"><h2 class="m-text-4" id="how-title">How it works</h2></div>
+<ul class="checks">
+  <li><strong>Add an account</strong><span>Paste the service's setup key or its otpauth link.</span></li>
+  <li><strong>Codes that change</strong><span>Each code lasts a few seconds, with SHA-1, SHA-256 or SHA-512 algorithms and 6 or more digits.</span></li>
+  <li><strong>Encrypted on the device</strong><span>The list of accounts is encrypted with AES-GCM; the key is generated on the device and cannot be exported.</span></li>
+  <li><strong>Nothing sent to servers</strong><span>Codes are calculated in the browser with the device's cryptographic functions: secrets are not sent to Stokka.</span></li>
+</ul>
+</section>
+
+<section class="sect" id="stokka" aria-labelledby="stokka-title">
+<div class="sect__top"><h2 class="m-text-4" id="stokka-title">With Stokka</h2></div>
+<div class="prose">
+  <p>Stokka administrators can turn on two-step verification. At sign-in, in addition to the password, the code from the app is entered. Handheld devices also have operator PIN lock.</p>
+  <p>For the general security rules read the <a href="/en/stokka/security/">dedicated page</a>. New to the idea? Read <a href="/en/blog/two-step-verification-authenticator-app-guide/">what two-step verification is and how to use an authenticator app</a>.</p>
+</div>
+</section>
+
+<section class="sect" id="limits" aria-labelledby="limits-title">
+<div class="sect__top"><h2 class="m-text-4" id="limits-title">What you should know</h2></div>
+<div class="prose">
+  <p>Codes live only on the device: if you lose it without having saved the setup keys, you will have to reset the second factor with the service's support. Keep the keys in a safe place.</p>
+</div>
+</section>
+
+<section class="sect" id="faq" aria-labelledby="faq-title">
+<div class="sect__top"><h2 class="m-text-4" id="faq-title">Frequently asked questions</h2></div>
+<div class="faq">
+  <details class="faq__item"><summary class="m-text-7">Can I use it with services other than Stokka?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Yes, with any service that uses time-based TOTP codes.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Are my codes stored on your servers?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No. They stay encrypted on your device.</p></details>
+  <details class="faq__item"><summary class="m-text-7">What happens if I change phone?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">You need to set the accounts up again on the new device, using the setup keys or the services themselves.</p></details>
+</div>
+</section>
+
+<section class="sect" id="related" aria-labelledby="related-title">
+<div class="sect__top"><h2 class="m-text-4" id="related-title">Keep reading</h2></div>
+<div class="cards">
+  <article class="card card--link"><h3 class="card__title"><a href="/en/stokka/security/">Stokka security</a></h3><p class="card__text">Scope and details.</p></article>
+  <article class="card card--link"><h3 class="card__title"><a href="/en/blog/two-step-verification-authenticator-app-guide/">Two-step verification, explained</a></h3><p class="card__text">What it is and how to use an authenticator app.</p></article>
+  <article class="card card--link"><h3 class="card__title"><a href="/en/stokka/">Stokka WMS</a></h3><p class="card__text">Features and access to the product.</p></article>
+</div>
+</section>
+
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Show us your warehouse<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Tell us how many items and locations you have and which ERP you use. We answer with a first assessment, no strings attached.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="/en/contact/"><span>Write to TiTech</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:3"><span class="footer__word">Bye</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Explore</p>
+      <a class="m-link-2" href="/en/services/">Services</a>
+      <a class="m-link-2" href="/en/industries/">Industries</a>
+      <a class="m-link-2" href="/en/work/">Work</a>
+      <a class="m-link-2" href="/en/how-we-work/">How we work</a>
+      <a class="m-link-2" href="/en/about/">About</a>
+      <a class="m-link-2" href="/en/blog/">Blog</a>
+      <a class="m-link-2" href="/en/contact/">Contact</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Services</p>
+      <a class="m-link-2" href="/en/services/website-design/">Websites</a>
+      <a class="m-link-2" href="/en/services/ecommerce/">E-commerce</a>
+      <a class="m-link-2" href="/en/services/custom-software/">Custom software</a>
+      <a class="m-link-2" href="/en/services/mobile-apps/">Mobile apps</a>
+      <a class="m-link-2" href="/en/services/ai-automation/">AI automation</a>
+      <a class="m-link-2" href="/en/services/seo/">SEO consulting</a>
+      <a class="m-link-2" href="/en/domains/">Domains</a>
+      <a class="m-link-2" href="/en/contact/">Let's talk about a project</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Technology partner for companies, from Italy to international markets.</p>
+      <p class="m-text">Strategy, design and development with a focus on continuity.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Have a digital project to build?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/en/contact/">Tell us what you need</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contact TiTech Digital to assess the most suitable solution." data-success="Request received." data-error="Email info@titechdigital.it to send your request.">Contact TiTech Digital to assess the most suitable solution.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Hello%20TiTech%2C%20I%20wrote%20from%20your%20website.%20I%20would%20like%20to%20talk%20about%20my%20project.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5.0 on Google · 5 reviews</a>
+    <span>Novara, Italy</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · VAT 02829190038 · <a href="/en/privacy/" style="color:inherit">Privacy</a> · <a href="/en/cookies/" style="color:inherit">Cookie</a></p><p>Website design: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Digital solutions · Italy and international markets</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot.onrender.com" defer></script>
+</body>
+</html>

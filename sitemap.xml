@@ -1311,6 +1311,7 @@
     <loc>https://www.titechdigital.it/stokka/authenticator/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/authenticator/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/authenticator/"/>
   </url>
   <url>
@@ -1434,5 +1435,26 @@
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/wms-su-misura-novara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/custom-wms-development-novara/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/wms-su-misura-novara/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/blog/verifica-in-due-passaggi-app-autenticazione-guida/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/verifica-in-due-passaggi-app-autenticazione-guida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/two-step-verification-authenticator-app-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/verifica-in-due-passaggi-app-autenticazione-guida/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/blog/two-step-verification-authenticator-app-guide/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/verifica-in-due-passaggi-app-autenticazione-guida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/two-step-verification-authenticator-app-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/verifica-in-due-passaggi-app-autenticazione-guida/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/stokka/authenticator/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/authenticator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/authenticator/"/>
   </url>
 </urlset>
