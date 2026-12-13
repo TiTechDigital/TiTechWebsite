@@ -1839,4 +1839,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/titecherp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/titecherp/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/privacy-titecherp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/privacy-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/privacy-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/privacy-titecherp/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/privacy-titecherp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/privacy-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/privacy-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/privacy-titecherp/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/termini-titecherp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/termini-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/terms-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/termini-titecherp/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/terms-titecherp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/termini-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/terms-titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/termini-titecherp/"/>
+  </url>
 </urlset>
