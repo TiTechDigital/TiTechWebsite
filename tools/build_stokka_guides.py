@@ -166,7 +166,7 @@ ARTICLES = [
         ],
         'faq': [
             ("Posso usare Stokka con il mio ERP?", "Sì, con API e webhook o scambio di file. Il collegamento si valuta in base al sistema."),
-            ("Avete un ERP?", "Sì, TiTechERP, in arrivo online a breve. È già collegato a Stokka."),
+            ("Avete un ERP?", "Sì, TiTechERP, online su erp.titechdigital.it con una demo da provare. È già collegato a Stokka."),
             ("Devo cambiare ERP per usare Stokka?", "No."),
         ],
         'related': [

@@ -4819,6 +4819,52 @@
       "source": "/blog/come-scegliere-web-agency-milano/",
       "destination": "/blog/preventivo-sito-web-milano/",
       "statusCode": 301
+    },
+    {
+      "source": "/stokka/titecherp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/stokka/titecherp/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/stokka/titecherp/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/stokka/titecherp/",
+      "statusCode": 307
     }
   ],
   "headers": [

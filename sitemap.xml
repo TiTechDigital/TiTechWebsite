@@ -1825,4 +1825,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/connect-stokka-to-claude-or-chatgpt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/collegare-stokka-a-claude-o-chatgpt/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/stokka/titecherp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/titecherp/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/stokka/titecherp/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/stokka/titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/stokka/titecherp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/stokka/titecherp/"/>
+  </url>
 </urlset>

@@ -39,7 +39,7 @@ PAGES.append({
             ('Copre tutto il magazzino, non un pezzo', "Ricevimento, stoccaggio, picking, imballaggio, spedizioni, resi, inventario, lotti e seriali, cross-docking, kit, fatturazione dei servizi. Un solo sistema, un solo dato."),
             ('Il palmare non si ferma senza rete', "Le operazioni restano sul dispositivo e arrivano al server quando la rete torna, una sola volta. In un capannone con zone d'ombra è la differenza tra lavorare e aspettare."),
             ('Più sedi e più aziende con un solo accesso', "Un gruppo o un operatore conto terzi lavora su più magazzini e più aziende senza uscire e rientrare, con trasferimenti tra siti e viste di rete."),
-            ('Un ERP nostro in arrivo, già collegato', "TiTechERP è il nostro gestionale: il collegamento con Stokka (Stokka Connection) è già costruito e collaudato con scambi di articoli, ordini e spedizioni."),
+            ('Un ERP nostro, già collegato', "TiTechERP è il nostro gestionale: il collegamento con Stokka (Stokka Connection) è già costruito e collaudato con scambi di articoli, ordini e spedizioni."),
             ('Sicurezza documentata', "Autovalutazione CSA STAR Level 1 e voce Level 2 pubblicate nel registro della Cloud Security Alliance; verifica in due passaggi, ruoli e registro delle operazioni."),
             ('Trasparenza sul perimetro', "Scriviamo cosa fa Stokka e cosa non fa ancora. Una prova con i tuoi dati prima di impegnarti, non una demo con dati di esempio."),
         ]), lead="Le prime tre riguardano il magazzino, le altre il rapporto con chi lo fornisce."),
@@ -172,7 +172,7 @@ PAGES.append({
 PAGES.append({
     'slug': 'stokka-connection', 'software': True,
     'title': 'Stokka Connection: il collegamento diretto tra Stokka WMS e TiTechERP',
-    'description': "Stokka Connection collega Stokka WMS a TiTechERP, il nostro ERP in arrivo: articoli, giacenze, ordini di vendita e spedizioni sincronizzati. Come funziona e cosa copre oggi.",
+    'description': "Stokka Connection collega Stokka WMS a TiTechERP, il nostro ERP, online con demo: articoli, giacenze, ordini di vendita e spedizioni sincronizzati. Come funziona e cosa copre oggi.",
     'h1': 'Stokka Connection: Stokka WMS e TiTechERP', 'eyebrow': 'Stokka WMS · ERP',
     'lead': "Abbiamo un ERP: TiTechERP, che sarà presto online. Stokka Connection è il collegamento diretto tra il gestionale e il magazzino: l'ERP possiede articoli e ordini, Stokka le quantità reali e le spedizioni.",
     'sections': [
