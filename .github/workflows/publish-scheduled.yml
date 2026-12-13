@@ -23,6 +23,8 @@ jobs:
           python-version: '3.12'
       - name: Publish what is due
         run: python tools/publish_scheduled.py
+      - name: Update the Content-Security-Policy hashes
+        run: python tools/build_csp.py
       - name: Check the site
         run: |
           python tools/check_site.py
