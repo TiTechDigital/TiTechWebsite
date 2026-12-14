@@ -18,6 +18,10 @@ reports/
 # Working dumps and one-off scripts left in the root: never public pages.
 *.txt
 !robots.txt
+!llms.txt
+!erp-site/llms.txt
+!f3226337f5e17434455ce4c44d68ed4b.txt
+!erp-site/f3226337f5e17434455ce4c44d68ed4b.txt
 *.py
 *.ps1
 *.md
