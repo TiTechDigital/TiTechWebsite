@@ -58,7 +58,7 @@ def ensure_jsonld(path, lang, software=False):
 		{'@type': 'BreadcrumbList', '@id': canon + '#breadcrumb', 'itemListElement': [
 			{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs)]},
 		{'@type': 'WebPage', '@id': canon + '#webpage', 'url': canon, 'name': title, 'description': desc,
-			'inLanguage': 'it-IT' if lang == 'it' else 'en', 'breadcrumb': {'@id': canon + '#breadcrumb'}, 'isPartOf': {'@id': base + '/#organization'}}]
+			'inLanguage': 'it-IT' if lang == 'it' else 'en', 'breadcrumb': {'@id': canon + '#breadcrumb'}, 'publisher': {'@id': base + '/#organization'}}]
 	if software:
 		graph.append({'@type': 'SoftwareApplication', '@id': base + '/stokka/#software', 'name': 'Stokka WMS', 'applicationCategory': 'BusinessApplication',
 			'operatingSystem': 'Web', 'url': base + '/stokka/', 'author': {'@id': base + '/#organization'}})

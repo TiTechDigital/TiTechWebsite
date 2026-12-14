@@ -91,7 +91,7 @@ def build(page):
             {'@type': 'ListItem', 'position': 3, 'name': page['h1'], 'item': url}]},
         {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': title, 'inLanguage': 'it-IT', 'description': desc,
          'datePublished': DATE, 'dateModified': DATE, 'breadcrumb': {'@id': url + '#breadcrumb'},
-         'isPartOf': {'@id': SITE + '/#organization'}},
+         'publisher': {'@id': SITE + '/#organization'}},
     ]
     if page.get('software'):
         graph.append({'@type': 'SoftwareApplication', '@id': SITE + '/stokka/#software', 'name': 'Stokka WMS', 'applicationCategory': 'BusinessApplication',
