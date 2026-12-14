@@ -30,6 +30,7 @@ jobs:
           python tools/check_site.py
           python tools/selftest.py
       - name: Commit and push
+        id: commit
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "TiTech Digital publisher"
@@ -37,6 +38,12 @@ jobs:
             git add -A
             git commit -m "Publish scheduled articles ($(date -u +%F))"
             git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "Nothing due today."
           fi
+      - name: Notify search engines
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          sleep 150
+          python tools/indexnow.py --since HEAD~1

@@ -1,0 +1,38 @@
+name: Notify search engines (IndexNow)
+
+# After a push to main that changes pages, tell Bing (and the other IndexNow engines) which URLs changed, once the deploy is live.
+# The first run after the key file is added sends every URL of the sitemap. Run it by hand from the Actions tab with "all" to resend everything.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sitemap.xml'
+      - 'tools/indexnow.key'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Send every URL of the sitemap'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for the deploy
+        run: sleep 150
+      - name: Send
+        run: |
+          BEFORE="${{ github.event.before }}"
+          if [ "${{ inputs.all }}" = "true" ] || { [ -n "$BEFORE" ] && git diff --name-only "$BEFORE" HEAD 2>/dev/null | grep -q '^tools/indexnow.key$'; }; then
+            python tools/indexnow.py --all
+          else
+            python tools/indexnow.py --since "$BEFORE"
+          fi
