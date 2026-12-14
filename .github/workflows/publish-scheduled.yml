@@ -23,6 +23,8 @@ jobs:
           python-version: '3.12'
       - name: Publish what is due
         run: python tools/publish_scheduled.py
+      - name: Add FAQ blocks and structured data to pages that lack them
+        run: python tools/apply_faq.py
       - name: Update the Content-Security-Policy hashes
         run: python tools/build_csp.py
       - name: Check the site
