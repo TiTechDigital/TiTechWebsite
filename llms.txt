@@ -6,7 +6,7 @@
 - [Stokka WMS](https://www.titechdigital.it/stokka/): software di magazzino sviluppato da TiTech Digital. Ricevimento, ubicazioni, picking, spedizioni, inventari, tracciabilità, uso da palmare anche senza rete.
 - [Stokka per Claude e ChatGPT](https://www.titechdigital.it/stokka/stokka-per-claude-e-chatgpt/): collegamento in sola lettura e con approvazione di ogni modifica, tramite MCP. TiTech Digital non è partner di Anthropic né di OpenAI.
 - [Stokka Connection](https://www.titechdigital.it/stokka/stokka-connection/): collegamento tra Stokka WMS e TiTechERP; Stokka si collega anche ad altri gestionali con API e webhook.
-- [TiTechERP](https://erp.titechdigital.it/): gestionale con piano dei conti italiano, magazzino e produzione. Lo stato di ogni funzione (pronta, in prova, in sviluppo) è scritto nella pagina Funzioni.
+- [TiTechERP](https://erp.titechdigital.it/): gestionale completo, non solo per la logistica: contabilità con piano dei conti italiano, vendite, acquisti, magazzino e produzione. Il collegamento con Stokka WMS è una parte in più per chi ha un magazzino. Lo stato di ogni funzione (pronta, in prova, in sviluppo) è scritto nella pagina Funzioni.
 - [TiTech HR](https://www.titechdigital.it/stokka/titechhr/): software per personale, ferie, note spese, selezione e calcolo del cedolino italiano; piano gratuito fino a 5 dipendenti; in prova, su richiesta. LUL, UniEmens, F24 e CU restano al consulente del lavoro.
 
 ## Servizi

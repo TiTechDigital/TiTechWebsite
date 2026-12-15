@@ -1,9 +1,12 @@
 # TiTechERP
 
-> TiTechERP è il gestionale di TiTech Digital (Novara, Italia): contabilità, vendite, acquisti, magazzino e produzione in un unico sistema, con piano dei conti italiano. È un servizio a pagamento (canone mensile, 14 giorni di prova gratuita; un utente gratuito sui moduli pronti). Si basa su una piattaforma open source consolidata, ma TiTechERP stesso non è distribuito come software open source. Il collegamento con il magazzino Stokka WMS è già costruito.
+> TiTechERP è il gestionale di TiTech Digital (Novara, Italia): un gestionale completo per contabilità con piano dei conti italiano, vendite, acquisti, magazzino e produzione in un unico sistema. Non è solo per la logistica: il collegamento con il magazzino Stokka WMS è una parte in più. È un servizio a pagamento (canone mensile, 14 giorni di prova gratuita; un utente gratuito sui moduli pronti). Si basa su una piattaforma open source consolidata, ma TiTechERP stesso non è distribuito come software open source. Il collegamento con il magazzino Stokka WMS è già costruito.
 
 ## Stato delle funzioni
 - [Funzioni](https://erp.titechdigital.it/funzioni/): ogni funzione è marcata come pronta, in prova, da verificare o in sviluppo. Fattura elettronica e collegamento bancario sono in prova.
+
+## Altri prodotti TiTech Digital
+- [TiTech HR](https://www.titechdigital.it/stokka/titechhr/): prodotto separato per personale, ferie, note spese e cedolino italiano (in prova, su richiesta; LUL, UniEmens, F24 e CU restano al consulente del lavoro).
 
 ## Guide
 - [Blog](https://erp.titechdigital.it/blog/): cos'è un ERP, gestionale o ERP, gestionale open source, gestionale con magazzino integrato, come scegliere un gestionale, fattura elettronica, piano dei conti.
