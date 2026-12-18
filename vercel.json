@@ -6,13 +6,13 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/erp-site/:path*",
-      "destination": "https://erp.titechdigital.it/:path*",
+      "source": "/erp-site/(.*)",
+      "destination": "https://erp.titechdigital.it/$1",
       "statusCode": 308
     },
     {
-      "source": "/hr-site/:path*",
-      "destination": "https://hr.titechdigital.it/:path*",
+      "source": "/hr-site/(.*)",
+      "destination": "https://hr.titechdigital.it/$1",
       "statusCode": 308
     },
     {
