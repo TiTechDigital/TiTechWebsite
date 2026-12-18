@@ -139,7 +139,7 @@ export default async function handler(req, res) {
       from: 'TiTech Digital Website <noreply@titechdigital.it>',
       to: 'titechdigital.it@gmail.com',
       replyTo: email,
-      subject: `${subjectPrefix} - ${name}`,
+      subject: service ? `${subjectPrefix} - ${service} - ${name}` : `${subjectPrefix} - ${name}`,
       html: emailBody,
     });
 

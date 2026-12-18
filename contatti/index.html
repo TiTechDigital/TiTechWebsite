@@ -29,7 +29,7 @@
 <link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261218">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -157,13 +157,15 @@
     <section class="sect" aria-labelledby="scrivi-title">
       <div class="sect__top">
         <h2 class="m-text-4" id="scrivi-title" data-exp="contact_headline">Scrivici</h2>
-        <p class="m-text">Il modulo compone il messaggio e apre il tuo programma di posta: nessun dato passa da un server intermedio.</p>
+        <p class="m-text">Scegli il prodotto o il servizio e scrivi due righe: la richiesta ci arriva subito e ti mandiamo una conferma via email.</p>
       </div>
       <form class="form" data-mailto-form="info@titechdigital.it" novalidate
         data-msg-incomplete="Compila nome, email e messaggio: sono i tre campi necessari per risponderti."
         data-msg-invalid="Controlla l'indirizzo email e la casella sul trattamento dei dati."
         data-msg-success="Richiesta inviata. Ti abbiamo scritto una email di conferma e rispondiamo entro 24 ore."
         data-msg-error="Non siamo riusciti a inviare la richiesta. Riprova o scrivi a info@titechdigital.it.">
+        <fieldset class="pick"><legend>Per cosa ci scrivi</legend><div class="pick__grid"><label class="chip"><input type="radio" name="prodotto" value="wms" data-label="Stokka WMS"><span><strong>Stokka WMS</strong><small>magazzino</small></span></label><label class="chip"><input type="radio" name="prodotto" value="erp" data-label="TiTechERP"><span><strong>TiTechERP</strong><small>gestionale</small></span></label><label class="chip"><input type="radio" name="prodotto" value="hr" data-label="TiTech HR"><span><strong>TiTech HR</strong><small>personale e paghe</small></span></label><label class="chip"><input type="radio" name="prodotto" value="ecosistema" data-label="Più prodotti insieme"><span><strong>Più prodotti insieme</strong><small>magazzino, gestionale, personale</small></span></label><label class="chip"><input type="radio" name="prodotto" value="sito" data-label="Sito web o e-commerce"><span><strong>Sito web o e-commerce</strong></span></label><label class="chip"><input type="radio" name="prodotto" value="software" data-label="Software su misura"><span><strong>Software su misura</strong></span></label><label class="chip"><input type="radio" name="prodotto" value="ai" data-label="Automazione con l'AI"><span><strong>Automazione con l'AI</strong></span></label><label class="chip"><input type="radio" name="prodotto" value="altro" data-label="Altro"><span><strong>Altro</strong></span></label></div></fieldset>
+        <fieldset class="pick"><legend>Cosa ti serve</legend><div class="pick__row"><label class="chip chip--s"><input type="radio" name="richiesta" value="demo" data-label="Una demo"><span><strong>Una demo</strong></span></label><label class="chip chip--s"><input type="radio" name="richiesta" value="preventivo" data-label="Un preventivo"><span><strong>Un preventivo</strong></span></label><label class="chip chip--s"><input type="radio" name="richiesta" value="info" data-label="Informazioni"><span><strong>Informazioni</strong></span></label></div></fieldset>
         <div class="form__row">
           <label class="field">
             <span>Nome e cognome</span>
@@ -179,8 +181,12 @@
           <input class="m-field" type="text" name="azienda" data-mail-label="Azienda" autocomplete="organization">
         </label>
         <label class="field">
+          <span>Telefono <em>(facoltativo)</em></span>
+          <input class="m-field" type="tel" name="telefono" autocomplete="tel">
+        </label>
+        <label class="field">
           <span>Il progetto in poche righe</span>
-          <textarea class="m-field" name="messaggio" data-mail-label="" rows="6" required placeholder="Cosa fa l'azienda, cosa deve cambiare, entro quando."></textarea>
+          <textarea class="m-field" name="messaggio" data-mail-label="" rows="6" required placeholder="Cosa fa l'azienda, quante persone siete, cosa deve cambiare ed entro quando."></textarea>
         </label>
         <label class="form__check">
           <input type="checkbox" name="consenso" required>
@@ -312,7 +318,7 @@
   <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="/privacy/" style="color:inherit">Privacy</a> · <a href="/cookie/" style="color:inherit">Cookie</a></p><p>Design e sito web: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Soluzioni digitali · Italia e mercati internazionali</p></div>
 </footer>
 <script src="/assets/js/pages.js?v=20261115" defer></script>
-<script src="/assets/js/contact-form.js?v=20261202n" defer></script>
+<script src="/assets/js/contact-form.js?v=20261218p" defer></script>
 <script src="/assets/js/attribution.js" defer></script>
 <script src="/assets/js/experiments.js?v=3" defer></script>
 <script src="/assets/js/domain-promo.js?v=6" defer></script>

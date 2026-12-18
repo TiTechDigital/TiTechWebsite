@@ -737,3 +737,19 @@ body {
 .creds__meta { font-size: .9em; }
 .creds__list a { justify-self: start; text-decoration: underline; text-underline-offset: 4px; }
 .creds__title { font-size: 1.25rem; line-height: 1.3; font-weight: 600; color: var(--color-2); }
+
+/* modulo contatti: scelta del prodotto e della richiesta */
+.pick { border: 0; margin: 0; padding: 0; min-width: 0; }
+.pick legend { padding: 0; margin-bottom: 10px; color: var(--color-5); font-size: 13px; font-weight: 600; }
+.pick__grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr)); }
+@media (max-width: 420px) { .chip span { padding: 9px 11px; } .chip strong { font-size: 14px; } }
+.pick__row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { position: relative; display: block; cursor: pointer; }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip span { display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 52px; padding: 10px 14px; border-radius: 10px; border: 1.5px solid color-mix(in srgb, currentColor 22%, transparent); transition: border-color .15s, background-color .15s; }
+.chip--s span { min-height: 44px; padding: 8px 16px; }
+.chip strong { font-size: 15px; font-weight: 600; line-height: 1.25; }
+.chip small { font-size: 13px; color: var(--color-5); line-height: 1.3; }
+@media (hover: hover) { .chip:hover span { border-color: color-mix(in srgb, currentColor 45%, transparent); } }
+.chip input:checked + span { border-color: var(--color-3); background: color-mix(in srgb, var(--color-3) 16%, transparent); }
+.chip input:focus-visible + span { outline: 2px solid var(--color-3); outline-offset: 2px; }

@@ -595,6 +595,10 @@ ROWS = [
 # Indirizzi esterni che cambiano con la lingua
 HREFS = {
     "en": {
+        "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=demo": "https://www.titechdigital.it/en/contact/?per=hr&amp;cosa=demo",
+        "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=info": "https://www.titechdigital.it/en/contact/?per=hr&amp;cosa=info",
+        "https://www.titechdigital.it/contatti/?per=hr&cosa=demo": "https://www.titechdigital.it/en/contact/?per=hr&cosa=demo",
+        "https://www.titechdigital.it/contatti/?per=hr&cosa=info": "https://www.titechdigital.it/en/contact/?per=hr&cosa=info",
         f"{WWW}/blog/ferie-permessi-presenze-piccole-imprese/": f"{WWW}/en/blog/leave-absence-attendance-small-business/",
         f"{WWW}/blog/software-buste-paga-cosa-fa-cosa-resta-al-consulente/": f"{WWW}/en/blog/payroll-software-what-it-does-what-consultant-keeps/",
         f"{WWW}/blog/": f"{WWW}/en/blog/",
@@ -611,6 +615,10 @@ HREFS = {
         "https://wa.me/393509205365?text=Ciao%20TiTech,%20vorrei%20una%20demo%20di%20TiTech%20HR.": "https://wa.me/393509205365?text=Hi%20TiTech,%20I%27d%20like%20a%20demo%20of%20TiTech%20HR.",
     },
     "sq": {
+        "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=demo": "https://www.titech.al/kontakt/?per=hr&amp;cosa=demo",
+        "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=info": "https://www.titech.al/kontakt/?per=hr&amp;cosa=info",
+        "https://www.titechdigital.it/contatti/?per=hr&cosa=demo": "https://www.titech.al/kontakt/?per=hr&cosa=demo",
+        "https://www.titechdigital.it/contatti/?per=hr&cosa=info": "https://www.titech.al/kontakt/?per=hr&cosa=info",
         f"{WWW}/blog/ferie-permessi-presenze-piccole-imprese/": f"{WWW}/en/blog/leave-absence-attendance-small-business/",
         f"{WWW}/blog/software-buste-paga-cosa-fa-cosa-resta-al-consulente/": f"{WWW}/en/blog/payroll-software-what-it-does-what-consultant-keeps/",
         f"{WWW}/blog/": f"{AL}/blog/",

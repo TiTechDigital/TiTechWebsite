@@ -2,7 +2,9 @@
 
 SITE = "https://hr.titechdigital.it"
 APP = "https://cloudhr.titechdigital.it/login"
-DEMO = "mailto:info@titechdigital.it?subject=Demo%20TiTech%20HR"
+DEMO = "https://www.titechdigital.it/contatti/?per=hr&cosa=demo"
+QUOTE = "https://www.titechdigital.it/contatti/?per=hr&cosa=preventivo"
+INFO = "https://www.titechdigital.it/contatti/?per=hr&cosa=info"
 WA = "https://wa.me/393509205365?text=Ciao%20TiTech,%20vorrei%20una%20demo%20di%20TiTech%20HR."
 WWW = "https://www.titechdigital.it"
 

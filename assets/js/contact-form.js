@@ -65,6 +65,16 @@
     if (form.dataset.msgSuccess) msg.success = form.dataset.msgSuccess;
     if (form.dataset.msgError) msg.error = form.dataset.msgError;
 
+    // Links from the product sites preselect the product and the request: /contatti/?per=hr&cosa=demo
+    try {
+      const q = new URLSearchParams(window.location.search);
+      [['prodotto', q.get('per')], ['richiesta', q.get('cosa')]].forEach(([n, v]) => {
+        if (!v) return;
+        const r = form.querySelector('input[name="' + n + '"][value="' + String(v).replace(/[^a-z-]/g, '') + '"]');
+        if (r) r.checked = true;
+      });
+    } catch (e) { /* old browsers: nothing preselected */ }
+
     // Bot traps: a hidden field a person never sees, and the time the form has been open.
     const openedAt = Date.now();
     const trap = document.createElement('input');
@@ -133,7 +143,12 @@
       const message = pick('message', 'messaggio');
       const phone = pick('phone', 'telefono');
       const company = pick('company', 'azienda');
-      const service = pick('topic', 'service');
+      // Product and kind of request chosen with the chips (contact pages): sent as one line, e.g. "TiTech HR · Una demo".
+      const chosen = ['prodotto', 'richiesta'].map((n) => {
+        const r = form.querySelector('input[name="' + n + '"]:checked');
+        return r ? (r.dataset.label || r.value) : '';
+      }).filter(Boolean).join(' · ');
+      const service = chosen || pick('topic', 'service');
 
       // Validate required fields
       if (!name || !email || !message) {

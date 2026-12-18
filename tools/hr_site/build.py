@@ -8,7 +8,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from parts import APP, DEMO, SITE, WWW, closing, ico, page  # noqa: E402
+from parts import APP, DEMO, INFO, SITE, WWW, closing, ico, page  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "hr-site"))
 
@@ -319,11 +319,11 @@ def plans(full=False):
     <div class="pc__l"><p>{list_title}</p><ul>{li}</ul></div>
   </article>'''
     a = col("pl-1", "Persone", "Dipendenti, ferie e presenze. Le buste paga restano al tuo consulente.", "3,50 €", "a dipendente attivo, al mese", "Minimo 30 € al mese",
-            "Richiedi una demo", "btn--line", "mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone", "Comprende",
+            "Richiedi una demo", "btn--line", DEMO, "Comprende",
             ["Anagrafica, contratti e documenti", "Ferie, ROL, malattia, congedi, Legge 104", "Saldi di ferie e permessi automatici", "Festività 2026–2028 già caricate",
              "Spazio del dipendente dal telefono", "Note spese, selezione, valutazioni"])
     b = col("pl-2", "Persone + Paghe", "Dalle presenze al cedolino, con i file pronti per il consulente.", "9 €", "a dipendente attivo, al mese", "Minimo 80 € al mese",
-            "Richiedi una demo", "", "mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone%20%2B%20Paghe", "Tutto Persone, più",
+            "Richiedi una demo", "", DEMO, "Tutto Persone, più",
             ["Cedolino italiano 2026", "IRPEF, INPS, cuneo fiscale, TFR", "Tredicesima, quattordicesima, conguaglio", "Straordinari, trasferte, malattia, maternità",
              "Libro Unico, F24, UniEmens, CU", "Costo del personale per mese"])
     c = col("pl-3", "Avvio", "Una volta sola, con qualsiasi piano. Lo facciamo noi, da Novara.", "450 €", "una tantum", "IVA esclusa",
@@ -509,7 +509,7 @@ def consulenti():
   <p class="crumb"><a href="/">TiTech HR</a> / Consulenti del lavoro</p>
   <h1 class="h-xl">Dati dei clienti già pronti, ogni mese.</h1>
   <p class="lead">Basta inseguire presenze e ferie per email. I tuoi clienti usano TiTech HR, tu ricevi cedolini calcolati e file nei formati ufficiali, da controllare e inviare.</p>
-  <div class="hero__act"><a class="btn btn--lg" href="mailto:info@titechdigital.it?subject=TiTech%20HR%20per%20consulenti">Parliamone</a><a class="btn btn--lg btn--line" href="/paghe/">Come calcola le paghe</a></div>
+  <div class="hero__act"><a class="btn btn--lg" href="{INFO}">Parliamone</a><a class="btn btn--lg btn--line" href="/paghe/">Come calcola le paghe</a></div>
 </div></section>
 <section class="sec sec--soft" aria-labelledby="h-c1"><div class="wrap">
   <div class="sh"><h2 id="h-c1">Cosa ricevi da ogni cliente.</h2></div>
