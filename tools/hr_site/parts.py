@@ -231,7 +231,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/hr.css?v=2">
+<link rel="stylesheet" href="/assets/hr.css?v=3">
 {ld}
 </head>
 <body>
@@ -242,7 +242,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 {body}
 </main>
 {footer()}
-<script src="/assets/hr.js?v=2" defer></script>
+<script src="/assets/hr.js?v=3" defer></script>
 </body>
 </html>
 '''
