@@ -291,7 +291,7 @@ def home():
 
 <section class="sec sec--soft" aria-labelledby="h-prz">
   <div class="wrap">
-    <div class="sh"><h2 id="h-prz">Quanto costa</h2><p>Un prezzo per dipendente attivo al mese, più un costo di avvio. Prezzi IVA esclusa.</p></div>
+    <div class="sh"><h2 id="h-prz">Quanto costa</h2><p>Un prezzo per dipendente attivo al mese, più l'avvio una volta sola.</p></div>
     {plans()}
     <p style="margin-top:24px"><a class="lnk" href="/prezzi/">Calcola il costo per la tua azienda e confronta i piani {ico("arrow")}</a></p>
   </div>
@@ -310,37 +310,32 @@ def home():
 
 
 def plans(full=False):
-    def col(pid, name, desc, price, examples, cta_cls, subject, list_title, items):
-        ex = "".join(f'<div><dt>{a}</dt><dd class="num">{b}</dd></div>' for a, b in examples)
+    def col(pid, name, desc, price, unit, note, cta, cta_cls, href, list_title, items):
         li = "".join(f"<li>{CHECK}<span>{t}</span></li>" for t in items)
-        return f'''<article class="pt__col" aria-labelledby="{pid}">
-    <h3 id="{pid}">{name}</h3>
-    <p class="pt__for">{desc}</p>
-    <p class="pt__price"><strong class="num">{price}</strong><span>a dipendente attivo,<br>al mese</span></p>
-    <p class="pt__lt" style="margin-top:22px">Quanto paghi al mese</p><dl class="pt__ex" style="margin-top:8px">{ex}</dl>
-    <a class="btn {cta_cls}" href="mailto:info@titechdigital.it?subject={subject}">Richiedi una demo</a>
-    <p class="pt__lt">{list_title}</p>
-    <ul class="pt__list">{li}</ul>
+        return f'''<article class="pc" aria-labelledby="{pid}">
+    <header class="pc__h"><h3 id="{pid}">{name}</h3><p>{desc}</p></header>
+    <div class="pc__p"><p class="pc__amt"><strong class="num">{price}</strong></p><p class="pc__unit">{unit}</p><p class="pc__note">{note}</p></div>
+    <div class="pc__cta"><a class="btn {cta_cls}" href="{href}">{cta}</a></div>
+    <div class="pc__l"><p>{list_title}</p><ul>{li}</ul></div>
   </article>'''
-    a = col("pl-1", "Persone", "Dati del personale, ferie e presenze. Le buste paga restano al tuo consulente, come oggi.", "3,50 €",
-            [("Fino a 8 dipendenti", "30 €, il minimo"), ("15 dipendenti", "52,50 €"), ("40 dipendenti", "140 €")],
-            "btn--line", "TiTech%20HR%20-%20piano%20Persone", "Cosa comprende",
-            ["Anagrafica, contratti e documenti di ogni dipendente", "Ferie, ROL, malattia, congedi e Legge 104, con i saldi che si aggiornano da soli",
-             "Festività nazionali dal 2026 al 2028 già caricate", "Ogni dipendente chiede ferie e scarica i documenti dal telefono", "Note spese, selezione del personale e valutazioni"])
-    b = col("pl-2", "Persone + Paghe", "Le presenze del mese diventano cedolini e file per il consulente, senza ricopiare niente.", "9 €",
-            [("Fino a 8 dipendenti", "80 €, il minimo"), ("15 dipendenti", "135 €"), ("40 dipendenti", "360 €")],
-            "", "TiTech%20HR%20-%20piano%20Persone%20%2B%20Paghe", "Tutto Persone, più",
-            ["Cedolino 2026: IRPEF, INPS, taglio del cuneo fiscale, TFR, tredicesima e quattordicesima", "Straordinari, trasferte, malattia e maternità calcolati dalle presenze",
-             "Libro Unico, F24, UniEmens e CU da consegnare al consulente", "Costo del personale per mese e per dipendente"])
-    return f'''<div class="pt">
+    a = col("pl-1", "Persone", "Dipendenti, ferie e presenze. Le buste paga restano al tuo consulente.", "3,50 €", "a dipendente attivo, al mese", "Minimo 30 € al mese",
+            "Richiedi una demo", "btn--line", "mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone", "Comprende",
+            ["Anagrafica, contratti e documenti", "Ferie, ROL, malattia, congedi, Legge 104", "Saldi di ferie e permessi automatici", "Festività 2026–2028 già caricate",
+             "Spazio del dipendente dal telefono", "Note spese, selezione, valutazioni"])
+    b = col("pl-2", "Persone + Paghe", "Dalle presenze al cedolino, con i file pronti per il consulente.", "9 €", "a dipendente attivo, al mese", "Minimo 80 € al mese",
+            "Richiedi una demo", "", "mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone%20%2B%20Paghe", "Tutto Persone, più",
+            ["Cedolino italiano 2026", "IRPEF, INPS, cuneo fiscale, TFR", "Tredicesima, quattordicesima, conguaglio", "Straordinari, trasferte, malattia, maternità",
+             "Libro Unico, F24, UniEmens, CU", "Costo del personale per mese"])
+    c = col("pl-3", "Avvio", "Una volta sola, con qualsiasi piano. Lo facciamo noi, da Novara.", "450 €", "una tantum", "IVA esclusa",
+            "Parliamone", "btn--line", DEMO, "Comprende",
+            ["Azienda, sedi e contratto collettivo", "Importazione dei dipendenti da Excel", "Saldi iniziali di ferie e permessi", "Un'ora di formazione per l'HR",
+             "Festività e tipi di assenza", "Guida breve per i dipendenti"])
+    return f'''<div class="pg">
   {a}
   {b}
-  <div class="pt__setup">
-    <div><h3>Avvio</h3><p class="pt__price pt__price--s"><strong class="num">450 €</strong><span>una volta sola, con qualsiasi piano</span></p></div>
-    <ul><li>Impostiamo azienda, sedi e contratto collettivo</li><li>Importiamo i dipendenti dal tuo Excel o dal programma che usi</li><li>Un'ora di formazione con chi gestisce il personale</li></ul>
-  </div>
+  {c}
 </div>
-<p class="fine">Prezzi IVA esclusa. Contiamo i dipendenti attivi in ogni mese.</p>'''
+<p class="fine">Prezzi IVA esclusa. Si contano i dipendenti attivi in ogni mese.</p>'''
 
 
 # ---------------------------------------------------------------- funzioni
