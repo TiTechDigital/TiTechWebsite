@@ -25,14 +25,14 @@ def hashes():
 
 def policy():
 	scripts = ["'self'"] + ["'%s'" % h for h in hashes()] + [
-		'https://cdn.jsdelivr.net', 'https://www.googletagmanager.com', 'https://titechwebsite-chatbot.onrender.com']
+		'https://cdn.jsdelivr.net', 'https://www.googletagmanager.com', 'https://titechwebsite-chatbot-2jso.onrender.com']
 	parts = [
 		"default-src 'self'",
 		'script-src ' + ' '.join(scripts),
 		"style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
 		"font-src 'self' https://fonts.gstatic.com data:",
 		"img-src 'self' data: https://images.unsplash.com https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com",
-		"connect-src 'self' https://titechwebsite-chatbot.onrender.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
+		"connect-src 'self' https://titechwebsite-chatbot-2jso.onrender.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
 		"media-src 'self'",
 		"frame-src 'none'",
 		"object-src 'none'",
