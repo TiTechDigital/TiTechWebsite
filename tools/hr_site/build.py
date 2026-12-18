@@ -1,0 +1,600 @@
+"""Genera hr-site/ (sito di TiTech HR). Uso: python3 tools/hr_site/build.py
+
+Le cifre del cedolino vengono dal motore paghe di TiTech HR (hrms/regional/italy/engine.py), mese di novembre 2026,
+senza addizionali: Sara 24.500 €/14, Luca 28.000 €/14, Ahmed 31.200 €/13, Ana 36.400 €/13, Marco 22.100 €/14.
+"""
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+from parts import APP, DEMO, SITE, WWW, closing, ico, page  # noqa: E402
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "hr-site"))
+
+CHECK = ico("check")
+
+
+def ticks(items):
+    return '<ul class="ticks">' + "".join(f"<li>{CHECK}<span>{t}</span></li>" for t in items) + "</ul>"
+
+
+# ---------------------------------------------------------------- product window
+def side(active):
+    items = [("home", "Home", ""), ("users", "Dipendenti", ""), ("clock", "Presenze", ""), ("cal", "Ferie e permessi", "3"),
+             ("receipt", "Paghe", ""), ("wallet", "Note spese", ""), ("search", "Selezione", "")]
+    rows = "".join(f'<div class="si{" is-on" if label == active else ""}">{ico(i)}<span>{label}</span>{f"<em>{n}</em>" if n else ""}</div>' for i, label, n in items)
+    return f'''<div class="side" aria-hidden="true">
+  <div class="ws"><img src="/assets/logo.svg" width="22" height="22" alt=""><div>TiTech Digital<small>Novara</small></div></div>
+  {rows}
+  <div class="side__sep"></div>
+  <div class="si{" is-on" if active == "Prospetti" else ""}">{ico("filecheck")}<span>Prospetti</span></div>
+  <div class="si">{ico("chart")}<span>Report</span></div>
+  <div class="side__me"><span class="av av--7">ER</span><div><b style="font-weight:600;color:var(--ink)">Elena Ricci</b><small style="display:block;color:var(--faint);font-size:.75rem">Responsabile HR</small></div></div>
+</div>'''
+
+
+PEOPLE = [("SC", 1, "Sara Colombo", "Amministrazione"), ("LM", 2, "Luca Moretti", "Magazzino"), ("AB", 3, "Ahmed Benali", "Logistica"),
+          ("AP", 4, "Ana Popescu", "Vendite"), ("MG", 5, "Marco Galli", "Produzione")]
+
+
+def who(i):
+    ini, c, name, dept = PEOPLE[i]
+    return f'<div class="who"><span class="av av--{c}">{ini}</span><div>{name}<small>{dept}</small></div></div>'
+
+
+def panel_ferie():
+    rows = [
+        (0, "Ferie", "3–7 ago", "5 giorni", "12 giorni"),
+        (1, "Permesso ROL", "20 ago, 14:00–18:00", "4 ore", "28 ore"),
+        (2, "Ferie", "24–28 ago", "5 giorni", "9 giorni"),
+        (3, "Permesso Legge 104", "12 ago", "1 giorno", "2 giorni"),
+    ]
+    tr = "".join(f'<tr><td>{who(i)}</td><td>{t}</td><td class="num">{p}</td><td class="num">{d}</td><td class="num">{s}</td><td><span class="acts"><span>Approva</span><span>Rifiuta</span></span></td></tr>' for i, t, p, d, s in rows)
+    return f'''<div class="main">
+  <div class="main__h"><div><h3>Ferie e permessi</h3><p>Agosto 2026 · TiTech Digital</p></div>
+    <div style="display:flex;gap:8px"><span class="fake-btn fake-btn--line">{ico("cal")}Calendario</span><span class="fake-btn">{ico("plus")}Nuova richiesta</span></div></div>
+  <div class="seg"><span class="is-on">Da approvare<b>4</b></span><span>Approvate</span><span>Rifiutate</span></div>
+  <div class="t-scroll"><table class="grid-t"><thead><tr><th>Dipendente</th><th>Tipo</th><th>Periodo</th><th>Durata</th><th>Saldo dopo</th><th></th></tr></thead><tbody>{tr}</tbody></table></div>
+</div>'''
+
+
+PAY = [(0, "Terziario · 14 mensilità", "1.750,00", "1.527,23", "ok", "Confermato"),
+       (1, "Terziario · 14 mensilità", "2.000,00", "1.688,31", "ok", "Confermato"),
+       (2, "Terziario · 13 mensilità", "2.400,00", "1.940,17", "warn", "Bozza"),
+       (3, "Terziario · 13 mensilità", "2.800,00", "2.166,67", "ok", "Confermato"),
+       (4, "Terziario · 14 mensilità", "1.578,57", "1.414,14", "warn", "Bozza")]
+
+
+def panel_paghe():
+    tr = "".join(f'<tr><td>{who(i)}</td><td>{c}</td><td class="r num">{l} €</td><td class="r num">{n} €</td><td><span class="pill pill--{k}">{s}</span></td></tr>' for i, c, l, n, k, s in PAY)
+    return f'''<div class="main">
+  <div class="main__h"><div><h3>Paghe · novembre 2026</h3><p>5 cedolini · F24 da versare entro il 16 dicembre</p></div>
+    <div style="display:flex;gap:8px"><span class="fake-btn fake-btn--line">{ico("dl")}Libro Unico</span><span class="fake-btn">{ico("check")}Conferma cedolini</span></div></div>
+  <div class="sum"><div><span>Lordo totale</span><strong class="num">10.528,57 €</strong></div><div><span>Netto in busta</span><strong class="num">8.736,52 €</strong></div>
+    <div><span>IRPEF trattenuta</span><strong class="num">969,56 €</strong></div><div><span>Costo azienda</span><strong class="num">13.811,43 €</strong></div></div>
+  <div class="t-scroll"><table class="grid-t"><thead><tr><th>Dipendente</th><th>Contratto</th><th class="r">Lordo</th><th class="r">Netto</th><th>Stato</th></tr></thead><tbody>{tr}</tbody></table></div>
+</div>'''
+
+
+def panel_persone():
+    data = [(0, "Impiegata", "Indeterminato", "10 gen 2025"), (1, "Magazziniere", "Indeterminato", "3 mar 2025"),
+            (2, "Autista", "Determinato", "2 giu 2026"), (3, "Commerciale", "Indeterminato", "15 set 2025"), (4, "Operaio", "Indeterminato", "7 apr 2026")]
+    tr = "".join(f'<tr><td>{who(i)}</td><td>{r}</td><td><span class="pill pill--{"info" if c == "Determinato" else "mute"} pill--plain">{c}</span></td><td class="num">{d}</td><td><span class="pill pill--ok">Attivo</span></td></tr>' for i, r, c, d in data)
+    return f'''<div class="main">
+  <div class="main__h"><div><h3>Dipendenti</h3><p>5 attivi · sede di Novara</p></div>
+    <div style="display:flex;gap:8px"><span class="fake-btn fake-btn--line">{ico("dl")}Importa da Excel</span><span class="fake-btn">{ico("plus")}Nuovo dipendente</span></div></div>
+  <div class="t-scroll"><table class="grid-t"><thead><tr><th>Nome</th><th>Ruolo</th><th>Contratto</th><th>Assunzione</th><th>Stato</th></tr></thead><tbody>{tr}</tbody></table></div>
+</div>'''
+
+
+def file_row(tag, title, sub, pill, ptxt):
+    return f'<div class="file"><span class="file__ic">{tag}</span><div><strong>{title}</strong><small>{sub}</small></div><span class="pill pill--{pill}">{ptxt}</span><span class="dl">{ico("dl")}</span></div>'
+
+
+def panel_file():
+    files = "".join([
+        file_row("F24", "F24 · novembre 2026", "Ritenute IRPEF, addizionali e contributi INPS · versamento entro il 16/12", "warn", "Da controllare"),
+        file_row("XML", "UniEmens · novembre 2026", "Verificato contro lo schema pubblicato dall'INPS · invio entro il 31/12", "ok", "Schema valido"),
+        file_row("LUL", "Libro Unico · novembre 2026", "PDF con presenze e voci di 5 dipendenti", "ok", "Pronto"),
+        file_row("CU", "Certificazione Unica 2027", "Redditi 2026 di ogni dipendente", "mute", "A gennaio"),
+    ])
+    return f'''<div class="main">
+  <div class="main__h"><div><h3>Prospetti per il consulente</h3><p>Generati dai cedolini confermati di novembre 2026</p></div>
+    <span class="fake-btn">{ico("mail")}Invia al consulente</span></div>
+  <div class="files">{files}</div>
+</div>'''
+
+
+def tour():
+    tabs = [("ferie", "cal", "Ferie e permessi", "Ferie e permessi", panel_ferie), ("paghe", "receipt", "Paghe", "Paghe", panel_paghe),
+            ("persone", "users", "Dipendenti", "Dipendenti", panel_persone), ("file", "filecheck", "Prospetti", "Prospetti", panel_file)]
+    btns = "".join(f'<button class="tab" type="button" role="tab" id="tab-{k}" aria-controls="tp-{k}" aria-selected="{"true" if n == 0 else "false"}" tabindex="{0 if n == 0 else -1}">{ico(i)}{label}</button>'
+                   for n, (k, i, label, _a, _f) in enumerate(tabs))
+    panels = "".join(f'<div class="app" role="tabpanel" id="tp-{k}" aria-labelledby="tab-{k}"{"" if n == 0 else " hidden"} tabindex="0">{side(active)}{fn()}</div>'
+                     for n, (k, _i, _l, active, fn) in enumerate(tabs))
+    return f'<div class="stage"><div class="tabs" role="tablist" aria-label="Schermate di TiTech HR">{btns}</div>{panels}</div>'
+
+
+def cal_aug():
+    out = ['<span class="o"></span>'] * 5
+    for d in range(1, 32):
+        wd = (5 + d - 1) % 7  # 1 agosto 2026 = sabato (indice 5, lunedì = 0)
+        cls = "fe" if d == 15 else "we" if wd >= 5 else "lv" if 3 <= d <= 7 else "pe" if d == 20 else ""
+        out.append(f'<span class="{cls}">{d}</span>' if cls else f"<span>{d}</span>")
+    head = "".join(f"<b>{x}</b>" for x in "LMMGVSD")
+    return f'''<div class="cal__h"><span>Agosto 2026</span><small>Sara Colombo</small></div>
+<div class="cal" role="img" aria-label="Calendario di agosto 2026: ferie dal 3 al 7, Ferragosto il 15, permesso il 20"><div style="display:contents" aria-hidden="true">{head}{"".join(out)}</div></div>
+<div class="legend" aria-hidden="true"><span><i style="background:var(--ink)"></i>Ferie</span><span><i style="background:var(--acc-soft);border:1px solid var(--info)"></i>Permesso</span><span><i style="background:var(--bad-bg);border:1px solid var(--bad)"></i>Festività</span></div>'''
+
+
+def phone():
+    return f'''<div class="phone" role="img" aria-label="Spazio del dipendente sul telefono: cedolino di novembre, 12 giorni di ferie residue, una nota spese in attesa">
+  <div class="phone__scr" aria-hidden="true">
+    <div class="phone__hi">Ciao Sara<small>Martedì 1 dicembre</small></div>
+    <div class="tile">{ico("receipt")}<div><strong>Cedolino di novembre</strong><small>Netto 1.527,23 €</small></div><span class="pill pill--info pill--plain">PDF</span></div>
+    <div class="tile">{ico("cal")}<div><strong>Ferie residue</strong><small>Anno 2026</small></div><span class="pill pill--ok pill--plain">12 gg</span></div>
+    <div class="tile">{ico("wallet")}<div><strong>Trasferta Torino</strong><small>86,40 € · 2 ricevute</small></div><span class="pill pill--warn pill--plain">In attesa</span></div>
+    <div class="tile" style="justify-content:center;font-weight:600;color:var(--ink)">{ico("plus")}Chiedi ferie o permesso</div>
+  </div>
+</div>'''
+
+
+def slip_breakdown():
+    rows = [("Retribuzione lorda", "2.000,00 €", ""), ("Contributi INPS del dipendente (9,19%)", "−183,80 €", "color:var(--bad)"),
+            ("Imponibile fiscale", "1.816,20 €", ""), ("Reddito annuo stimato per le detrazioni", "21.794,40 €", "color:var(--faint)"),
+            ("IRPEF del mese, dopo le detrazioni", "−127,89 €", "color:var(--bad)")]
+    tr = "".join(f'<div class="mini__row"><span>{a}</span><span class="num r" style="{s}">{b}</span></div>' for a, b, s in rows)
+    return f'''<div class="mini" role="group" aria-label="Esempio di cedolino spiegato voce per voce">
+  <div class="mini__h"><span>Luca Moretti · marzo 2026</span><small>RAL 28.000 € · 14 mensilità</small></div>
+  {tr}
+  <div class="mini__row" style="background:var(--soft);font-weight:700;color:var(--ink)"><span>Netto in busta</span><span class="num r">1.688,31 €</span></div>
+</div>'''
+
+
+FILINGS = [("Cedolino", "Calcolo completo e stampa in PDF per ogni dipendente", "ok", "Pronto"),
+           ("Libro Unico (LUL)", "Stampa mensile con presenze e voci di ogni dipendente", "ok", "Pronto"),
+           ("UniEmens", "File XML mensile, verificato contro lo schema pubblicato dall'INPS", "warn", "Da controllare col programma INPS"),
+           ("F24", "File telematico con ritenute IRPEF, addizionali e contributi INPS", "warn", "Da controllare col Desktop Telematico"),
+           ("Certificazione Unica", "File annuale con redditi, ritenute e contributi di ogni dipendente", "warn", "Da controllare col Desktop Telematico")]
+
+
+def filings_table():
+    rows = "".join(f'<div class="ft__r"><strong>{a}</strong><span>{b}</span><div><span class="pill pill--{k}">{s}</span></div></div>' for a, b, k, s in FILINGS)
+    return f'<div class="ft" role="table" aria-label="Documenti preparati da TiTech HR"><div class="ft__r ft__h" role="row"><span>Documento</span><span>Cosa prepara TiTech HR</span><span>Stato oggi</span></div>{rows}</div>'
+
+
+def faq(items):
+    return "".join(f'<details><summary>{q}<span class="pl" aria-hidden="true"></span></summary><p>{a}</p></details>' for q, a in items)
+
+
+def faq_ld(items):
+    import re
+    strip = lambda s: re.sub(r"<[^>]+>", "", s)
+    return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in items]}
+
+
+ORG = {"@type": "Organization", "@id": WWW + "/#organization", "name": "TiTech Digital", "url": WWW + "/", "email": "info@titechdigital.it",
+       "telephone": "+39 350 9205365", "vatID": "IT02829190038", "address": {"@type": "PostalAddress", "addressLocality": "Novara", "addressCountry": "IT"}}
+APPLD = {"@type": "SoftwareApplication", "@id": SITE + "/#software", "name": "TiTech HR", "applicationCategory": "BusinessApplication", "operatingSystem": "Web",
+         "url": SITE + "/", "inLanguage": ["it-IT", "sq"], "publisher": {"@id": WWW + "/#organization"},
+         "offers": [{"@type": "Offer", "name": "Persone", "price": "3.50", "priceCurrency": "EUR", "description": "Per dipendente attivo al mese, IVA esclusa, minimo 30 euro al mese"},
+                    {"@type": "Offer", "name": "Persone + Paghe", "price": "9.00", "priceCurrency": "EUR", "description": "Per dipendente attivo al mese, IVA esclusa, minimo 80 euro al mese"}]}
+
+
+def ld(*nodes):
+    return json.dumps({"@context": "https://schema.org", "@graph": list(nodes)}, ensure_ascii=False)
+
+
+# ---------------------------------------------------------------- home
+HOME_FAQ = [
+    ("TiTech HR sostituisce il consulente del lavoro?", "No. Calcola i cedolini e prepara i file di F24, UniEmens e Certificazione Unica. Il consulente del lavoro li controlla, li firma e li invia, come oggi, ma senza ricopiare i dati."),
+    ("Quali contratti collettivi gestisce?", "Oggi ci sono profili pronti per il Terziario Confcommercio e per la Metalmeccanica. Per altri contratti impostiamo il profilo durante l'avvio: chiedici prima se il tuo è già coperto."),
+    ("Quanto tempo serve per partire?", "Di solito una settimana: configuriamo azienda e contratto, importiamo i dipendenti dal tuo Excel e facciamo un'ora di formazione."),
+    ("Dove sono i dati e chi li vede?", "In un data center nell'Unione europea, a Stoccolma, con copie di sicurezza giornaliere cifrate. Ogni dipendente vede solo i propri dati."),
+    ("Funziona dal telefono?", "Sì, dal browser del telefono, senza installare niente: ferie, permessi, cedolini e note spese."),
+]
+
+
+def home():
+    std = ["Scaglioni IRPEF 2026", "Taglio del cuneo fiscale", "Trattamento integrativo", "Circolari INPS 94/2009 e 30/2010", "Tracciato F24 telematico",
+           "Schema UniEmens dell'INPS", "Certificazione Unica 2026", "CCNL Terziario Confcommercio", "CCNL Metalmeccanica"]
+    body = f'''
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <a class="eyebrow" href="/paghe/"><span class="dot" aria-hidden="true"></span>Nuovo: F24, UniEmens e CU in formato ufficiale</a>
+    <div class="hero__top">
+      <h1 class="h-xl" id="h-hero">Ferie, presenze e buste paga. <em>Finalmente in ordine.</em></h1>
+      <div>
+        <p class="lead">TiTech HR è il posto unico dove l'azienda gestisce le persone e il consulente del lavoro trova i dati pronti, ogni mese.</p>
+        <div class="hero__act">
+          <a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a>
+          <a class="btn btn--lg btn--line" href="/prezzi/">Vedi i prezzi</a>
+        </div>
+        <p class="hero__fine">Demo di 20 minuti sui tuoi casi. Sviluppato a Novara.</p>
+      </div>
+    </div>
+    {tour()}
+    <div class="std"><p>Costruito sulle regole italiane del 2026</p><ul>{"".join(f"<li>{s}</li>" for s in std)}</ul></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-bento">
+  <div class="wrap">
+    <div class="sh"><span class="kick">Il prodotto</span><h2 id="h-bento">Tutto quello che oggi sta in tre fogli Excel e una chat.</h2>
+      <p>Persone, assenze e cedolini restano collegati. Cambi un dato una volta e lo ritrovi ovunque, dal calendario al file per l'INPS.</p></div>
+    <div class="bento">
+      <article class="card c-4"><div class="card__t"><h3>Ogni numero del cedolino ha un perché</h3><p>Lordo, contributi, imponibile, detrazioni e IRPEF: vedi ogni passaggio, non solo il netto.</p></div><div class="card__v">{slip_breakdown()}</div></article>
+      <article class="card c-2"><div class="card__t"><h3>Dal telefono, per tutti</h3><p>Il dipendente scarica il cedolino e chiede ferie, senza app da installare.</p></div><div class="card__v">{phone()}</div></article>
+      <article class="card c-2"><div class="card__t"><h3>Festività già caricate</h3><p>Calendario nazionale dal 2026 al 2028, pronto dal primo giorno.</p></div>
+        <div class="card__v"><div class="hol"><div><b>Ferragosto</b><span>15 agosto</span></div><div><b>Ognissanti</b><span>1 novembre</span></div><div><b>Immacolata</b><span>8 dicembre</span></div><div><b>Natale</b><span>25 dicembre</span></div></div></div></article>
+      <article class="card c-2"><div class="card__t"><h3>Italiano e albanese</h3><p>Ognuno usa TiTech HR nella sua lingua, sugli stessi dati.</p></div>
+        <div class="card__v"><div class="lang"><div lang="it"><small>Italiano</small><strong>Richiesta ferie</strong><span>Approvata</span></div><div lang="sq"><small>Shqip</small><strong>Kërkesë për pushime</strong><span>Miratuar</span></div></div></div></article>
+      <article class="card c-2"><div class="card__t"><h3>Note spese con la ricevuta</h3><p>Foto della ricevuta, approvazione e rimborso nel cedolino.</p></div>
+        <div class="card__v"><div class="mini"><div class="mini__row"><span>Trasferta Torino</span><span class="pill pill--warn">In attesa</span></div><div class="mini__row"><span>Pranzo con cliente</span><span class="pill pill--ok">Rimborsata</span></div><div class="mini__row"><span>Parcheggio Malpensa</span><span class="pill pill--ok">Rimborsata</span></div></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--soft" aria-labelledby="h-month">
+  <div class="wrap">
+    <div class="sh"><span class="kick">Un mese con TiTech HR</span><h2 id="h-month">La chiusura del mese smette di essere un'emergenza.</h2>
+      <p>Ogni passaggio parte dai dati del precedente. Nessuno ricopia niente.</p></div>
+    <ol class="tl">
+      <li><b>Durante il mese</b><h3>Ferie e presenze</h3><p>Le richieste approvate entrano nel calendario e nel cedolino.</p></li>
+      <li><b>Alla chiusura</b><h3>Cedolini calcolati</h3><p>Con assenze, straordinari, trasferte e note spese del mese.</p></li>
+      <li><b>Lo stesso giorno</b><h3>Ogni dipendente ha il suo</h3><p>Il cedolino in PDF arriva nello spazio personale.</p></li>
+      <li><b>Entro il 16</b><h3>F24 pronto</h3><p>Ritenute e contributi da versare, nel tracciato telematico.</p></li>
+      <li><b>Entro fine mese</b><h3>UniEmens pronto</h3><p>Il file per l'INPS, verificato contro lo schema ufficiale.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-aud">
+  <div class="wrap">
+    <div class="sh"><span class="kick">Per chi</span><h2 id="h-aud">Un solo strumento, tre persone più tranquille.</h2></div>
+    <div class="aud">
+      <article><span class="who-ic">{ico("building")}</span><h3>Chi guida l'azienda</h3><p>Sai sempre chi c'è, chi è in ferie e quanto costa il personale.</p>
+        <ul><li>{CHECK}Costo del personale per mese e per persona</li><li>{CHECK}Approvazioni in un tocco</li><li>{CHECK}Niente fogli che girano per email</li></ul>
+        <a class="lnk" href="/funzioni/">Le funzioni {ico("arrow")}</a></article>
+      <article><span class="who-ic">{ico("brief")}</span><h3>Il consulente del lavoro</h3><p>Riceve cedolini calcolati e file nei formati ufficiali, da controllare e inviare.</p>
+        <ul><li>{CHECK}LUL, F24, UniEmens e CU già compilati</li><li>{CHECK}Meno dati da ricopiare per ogni cliente</li><li>{CHECK}Ogni calcolo è spiegato voce per voce</li></ul>
+        <a class="lnk" href="/consulenti/">Per i consulenti {ico("arrow")}</a></article>
+      <article><span class="who-ic">{ico("user")}</span><h3>Chi lavora con te</h3><p>Ha il suo spazio: cedolini, ferie residue e richieste, anche dal telefono.</p>
+        <ul><li>{CHECK}Cedolino in PDF sempre disponibile</li><li>{CHECK}Ferie e permessi senza chiedere a voce</li><li>{CHECK}In italiano o in albanese</li></ul>
+        <a class="lnk" href="/funzioni/#spazio">Lo spazio del dipendente {ico("arrow")}</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dk dk" aria-labelledby="h-paghe">
+  <div class="wrap">
+    <div class="sh"><span class="kick">Paghe</span><h2 id="h-paghe">Il consulente riceve file pronti, non fogli da ricopiare.</h2>
+      <p>Dai cedolini confermati TiTech HR prepara i file nei formati ufficiali. Il consulente li controlla con i programmi dell'Agenzia delle Entrate e dell'INPS, li firma e li invia.</p></div>
+    {filings_table()}
+    <p class="note-dk">Gli stati sono quelli reali di oggi. Li aggiorniamo quando i file passano i controlli ufficiali con i dati dei primi clienti.</p>
+    <p style="margin-top:28px"><a class="btn btn--white" href="/paghe/">Come calcola le paghe</a></p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-sic">
+  <div class="wrap">
+    <div class="sh"><span class="kick">Sicurezza</span><h2 id="h-sic">Dati dei dipendenti, trattati come tali.</h2></div>
+    <div class="sg">
+      <div>{ico("pin")}<div><h3>Server nell'Unione europea</h3><p>Data center a Stoccolma, su Amazon Web Services.</p></div></div>
+      <div>{ico("history")}<div><h3>Copie di sicurezza ogni giorno</h3><p>Backup cifrati, con una prova di ripristino già eseguita.</p></div></div>
+      <div>{ico("eye")}<div><h3>Ognuno vede solo il suo</h3><p>Accessi per ruolo, verificati con prove di accesso da dipendente.</p></div></div>
+      <div>{ico("key")}<div><h3>Accesso a due fattori</h3><p>Per gli amministratori, con l'app di autenticazione.</p></div></div>
+    </div>
+    <p style="margin-top:24px"><a class="lnk" href="/sicurezza/">Tutto sulla sicurezza {ico("arrow")}</a></p>
+  </div>
+</section>
+
+<section class="sec sec--soft" aria-labelledby="h-prz">
+  <div class="wrap">
+    <div class="sh"><span class="kick">Prezzi</span><h2 id="h-prz">Paghi solo le persone attive.</h2><p>Due piani, un avvio una tantum. Prezzi IVA esclusa.</p></div>
+    {plans()}
+    <p style="margin-top:24px"><a class="lnk" href="/prezzi/">Confronta i piani e calcola il costo {ico("arrow")}</a></p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div><h2 class="h-l" id="h-faq">Domande frequenti</h2><p style="margin-top:16px;color:var(--muted)">Non trovi la risposta? Scrivi a <a href="mailto:info@titechdigital.it">info@titechdigital.it</a>.</p></div>
+    <div class="faq__l">{faq(HOME_FAQ)}</div>
+  </div>
+</section>
+{closing()}'''
+    return page("/", "TiTech HR: ferie, presenze e buste paga per aziende italiane",
+                "TiTech HR è il software online per gestire dipendenti, ferie, presenze e cedolini italiani, con F24, UniEmens e CU pronti per il consulente. Dati in Europa.",
+                body, "", ld(ORG, APPLD, faq_ld(HOME_FAQ)))
+
+
+def plans(full=False):
+    a = ["Anagrafica e contratti dei dipendenti", "Ferie, permessi e presenze", "Spazio personale per ogni dipendente", "Note spese, selezione e valutazioni"]
+    b = ["Tutto il piano Persone", "Cedolini italiani calcolati ogni mese", "Libro Unico, F24, UniEmens e CU in formato ufficiale", "Costo del personale per mese e per dipendente"]
+    return f'''<div class="plans">
+  <article class="plan" aria-labelledby="pl-1">
+    <div class="plan__h"><h3 id="pl-1">Persone</h3></div>
+    <p class="plan__d">Per gestire dipendenti e assenze senza fogli Excel.</p>
+    <p class="plan__p"><strong class="num">3,50 €</strong><span>per dipendente al mese</span></p>
+    <p class="plan__m">Minimo 30 € al mese</p>
+    <a class="btn btn--line" href="mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone">Chiedi il piano Persone</a>
+    {ticks(a)}
+  </article>
+  <article class="plan plan--hi" aria-labelledby="pl-2">
+    <div class="plan__h"><h3 id="pl-2">Persone + Paghe</h3><span class="pill pill--info pill--plain">Il più completo</span></div>
+    <p class="plan__d">Per arrivare dal calendario al cedolino e ai file del consulente.</p>
+    <p class="plan__p"><strong class="num">9 €</strong><span>per dipendente al mese</span></p>
+    <p class="plan__m">Minimo 80 € al mese</p>
+    <a class="btn" href="mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone%20%2B%20Paghe">Chiedi il piano Persone + Paghe</a>
+    {ticks(b)}
+  </article>
+</div>
+<div class="addon"><div><strong>Avvio, una tantum</strong><p>Configurazione, importazione dei dati e formazione, per qualsiasi piano.</p></div><div class="amt num">450 €</div></div>'''
+
+
+# ---------------------------------------------------------------- funzioni
+def funzioni():
+    dip = "".join(f'<div class="mini__row">{who(i)}<span class="pill pill--{"info" if c == "Determinato" else "mute"} pill--plain">{c}</span></div>'
+                  for i, c in [(0, "Indeterminato"), (2, "Determinato"), (3, "Indeterminato"), (4, "Indeterminato")])
+    body = f'''
+<section class="ph"><div class="wrap">
+  <p class="crumb"><a href="/">TiTech HR</a> / Funzioni</p>
+  <h1 class="h-xl">Tutto il lavoro sulle persone, in un posto solo.</h1>
+  <p class="lead">Dall'assunzione al cedolino: anagrafica, assenze, spazio del dipendente, note spese, selezione e valutazioni.</p>
+  <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/prezzi/">Vedi i prezzi</a></div>
+</div></section>
+<section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap rows">
+  <div class="row" id="dipendenti"><div><span class="kick">Dipendenti</span><h2>Un'anagrafica che serve davvero.</h2>
+    <p>Dati personali, contratto, mensilità, qualifica e documenti. Tutto quello che serve anche al cedolino, inserito una volta sola.</p>
+    {ticks(["Contratto a tempo indeterminato o determinato, part-time orizzontale, verticale o misto", "12, 13 o 14 mensilità", "Importazione iniziale dal tuo foglio Excel", "Storico di ogni cambio"])}</div>
+    <div class="vis"><div class="mini"><div class="mini__h"><span>Dipendenti</span><small>5 attivi</small></div>{dip}</div></div></div>
+
+  <div class="row row--flip" id="ferie"><div><span class="kick">Ferie e presenze</span><h2>Richieste, approvazioni e calendario, senza rincorrere nessuno.</h2>
+    <p>Il dipendente chiede dal telefono, il responsabile approva con un tocco, il calendario e i saldi si aggiornano da soli.</p>
+    {ticks(["Ferie, permessi ROL, malattia, congedi, Legge 104, infortunio", "Festività nazionali 2026–2028 già caricate", "Saldi di ferie e permessi sempre aggiornati", "Le assenze approvate entrano nel cedolino del mese"])}</div>
+    <div class="vis">{cal_aug()}</div></div>
+
+  <div class="row" id="spazio"><div><span class="kick">Spazio del dipendente</span><h2>Ognuno ha il suo, anche dal telefono.</h2>
+    <p>Cedolini, saldo delle ferie, richieste e note spese. Nessuno vede i dati degli altri: l'abbiamo verificato con prove di accesso da dipendente.</p>
+    {ticks(["Cedolino in PDF sempre disponibile", "Richieste di ferie e permessi con il saldo", "Note spese con la foto della ricevuta", "In italiano o in albanese"])}</div>
+    <div class="vis">{phone()}</div></div>
+
+  <div class="row row--flip" id="note-spese"><div><span class="kick">Note spese e anticipi</span><h2>Dalla ricevuta al rimborso in busta.</h2>
+    <p>Il dipendente carica la spesa, il responsabile la approva, il rimborso finisce nel cedolino del mese.</p>
+    {ticks(["Richiesta con allegato", "Approvazione del responsabile", "Anticipi e loro recupero", "Storico per dipendente"])}</div>
+    <div class="vis"><div class="mini"><div class="mini__h"><span>Note spese</span><small>Dicembre 2026</small></div>
+      <div class="mini__row">{who(0)}<span class="num r">86,40 €</span><span class="pill pill--warn">In attesa</span></div>
+      <div class="mini__row">{who(3)}<span class="num r">42,00 €</span><span class="pill pill--ok">Approvata</span></div>
+      <div class="mini__row">{who(1)}<span class="num r">18,50 €</span><span class="pill pill--ok">Rimborsata</span></div></div></div></div>
+
+  <div class="row" id="selezione"><div><span class="kick">Selezione del personale</span><h2>Le candidature in fila, non nella casella di posta.</h2>
+    <p>Pubblichi l'annuncio, raccogli le candidature e segui i colloqui in un unico elenco.</p>
+    {ticks(["Annunci per posizione", "Candidature con curriculum", "Colloqui e valutazioni", "Dall'offerta all'anagrafica del nuovo dipendente"])}</div>
+    <div class="vis" role="img" aria-label="Esempio di selezione per un magazziniere: candidature, colloqui e offerta"><div class="pipe" aria-hidden="true">
+      <div><h4>Candidature <span>3</span></h4><div class="cd"><span class="av av--6">GR</span>Giulia R.</div><div class="cd"><span class="av av--3">DT</span>Davide T.</div><div class="cd"><span class="av av--5">FK</span>Fatima K.</div></div>
+      <div><h4>Colloquio <span>2</span></h4><div class="cd"><span class="av av--2">PB</span>Paolo B.</div><div class="cd"><span class="av av--4">EM</span>Elira M.</div></div>
+      <div><h4>Offerta <span>1</span></h4><div class="cd"><span class="av av--1">SN</span>Simone N.</div></div></div></div></div>
+
+  <div class="row row--flip" id="valutazioni"><div><span class="kick">Valutazioni e obiettivi</span><h2>Obiettivi chiari, valutazioni senza carta.</h2>
+    <p>Imposti gli obiettivi per persona e chiudi i cicli di valutazione con lo storico di ogni anno.</p>
+    {ticks(["Cicli di valutazione", "Obiettivi per dipendente", "Commenti del responsabile", "Storico negli anni"])}</div>
+    <div class="vis"><div class="mini"><div class="mini__h"><span>Obiettivi 2026 · Luca Moretti</span><small>Magazzino</small></div>
+      <div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Inventario senza differenze</span><span class="num">80%</span></div><div class="prog"><i style="width:80%"></i></div></div>
+      <div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Patentino del muletto</span><span class="num">100%</span></div><div class="prog"><i style="width:100%"></i></div></div>
+      <div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Formazione sicurezza</span><span class="num">50%</span></div><div class="prog"><i style="width:50%"></i></div></div></div></div></div>
+</div></section>
+{closing()}'''
+    return page("/funzioni/", "Funzioni di TiTech HR: dipendenti, ferie, presenze, note spese",
+                "Anagrafica, ferie e presenze, spazio del dipendente, note spese, selezione e valutazioni: tutte le funzioni di TiTech HR.", body, "",
+                ld(ORG, APPLD))
+
+
+# ---------------------------------------------------------------- paghe
+def paghe():
+    src = [("Circolare Agenzia delle Entrate 4/E del 2025", "Detrazioni per lavoro dipendente e taglio del cuneo fiscale"),
+           ("Circolari INPS 94/2009 e 30/2010", "Retribuzione media giornaliera di impiegati e operai per malattia e maternità"),
+           ("Specifiche tecniche F24 dell'Agenzia delle Entrate", "Tracciato del file telematico, record da 1.900 caratteri"),
+           ("Schema UniEmens dell'INPS", "Ogni file viene verificato contro lo schema pubblicato sul sito dell'INPS"),
+           ("Certificazione Unica 2026, Allegato A", "Tracciato dei record del file annuale"),
+           ("CCNL Terziario Confcommercio e Metalmeccanica", "Maggiorazioni degli straordinari e integrazioni di malattia e infortunio")]
+    srcs = "".join(f"<li><strong>{a}</strong><span>{b}</span></li>" for a, b in src)
+    prof = '''<div class="mini"><div class="mini__h"><span>Profili dei contratti collettivi</span><small>Impostabili per cliente</small></div>
+      <div class="mini__row"><span><b style="color:var(--ink)">Terziario Confcommercio</b><br><small style="color:var(--faint)">Divisore orario 168 · straordinari 15, 20, 30, 50%</small></span><span class="pill pill--ok">Pronto</span></div>
+      <div class="mini__row"><span><b style="color:var(--ink)">Metalmeccanica</b><br><small style="color:var(--faint)">Divisore orario 173 · straordinari 25%</small></span><span class="pill pill--ok">Pronto</span></div>
+      <div class="mini__row"><span><b style="color:var(--ink)">Il tuo contratto</b><br><small style="color:var(--faint)">Lo impostiamo durante l'avvio</small></span><span class="pill pill--mute">Su richiesta</span></div></div>'''
+    body = f'''
+<section class="ph"><div class="wrap">
+  <p class="crumb"><a href="/">TiTech HR</a> / Paghe</p>
+  <h1 class="h-xl">Il cedolino italiano, calcolato e spiegato.</h1>
+  <p class="lead">TiTech HR calcola le buste paga con le regole del 2026 e prepara i file ufficiali per il consulente del lavoro. Ogni passaggio è visibile.</p>
+  <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/consulenti/">Sei un consulente?</a></div>
+</div></section>
+<section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap rows">
+  <div class="row" id="cedolino"><div><span class="kick">Cedolino</span><h2>Dal lordo al netto, senza scatole nere.</h2>
+    <p>Imposti il contratto una volta. Ogni mese TiTech HR calcola contributi, IRPEF e netto, con tutto quello che è successo nel mese.</p>
+    {ticks(["Detrazioni per lavoro dipendente, taglio del cuneo fiscale, trattamento integrativo", "Tredicesima, quattordicesima, conguaglio di dicembre, TFR", "Straordinari, trasferte, malattia, maternità e infortunio", "Addizionali regionali e comunali, acconto comunale", "Stampa del cedolino in PDF"])}</div>
+    <div class="vis">{slip_breakdown()}</div></div>
+  <div class="row row--flip" id="contratti"><div><span class="kick">Contratti collettivi</span><h2>Le regole del tuo contratto, non regole generiche.</h2>
+    <p>Divisore orario, maggiorazioni degli straordinari e integrazioni di malattia e infortunio cambiano da contratto a contratto. Li impostiamo per ogni cliente.</p></div>
+    <div class="vis">{prof}</div></div>
+</div></section>
+<section class="sec sec--dk dk" id="prospetti" aria-labelledby="h-pr"><div class="wrap">
+  <div class="sh"><span class="kick">Prospetti</span><h2 id="h-pr">LUL, F24, UniEmens e CU, nei formati ufficiali.</h2>
+    <p>I file partono dai cedolini confermati. Il consulente del lavoro li controlla con i programmi ufficiali, li firma e li invia: TiTech HR non invia niente al suo posto.</p></div>
+  {filings_table()}
+  <p class="note-dk">Il file UniEmens passa il controllo contro lo schema ufficiale dell'INPS. F24 e CU rispettano il tracciato a record fissi; il controllo finale si fa con il Desktop Telematico.</p>
+</div></section>
+<section class="sec" aria-labelledby="h-src"><div class="wrap">
+  <div class="sh"><span class="kick">Fonti</span><h2 id="h-src">Calcolato su documenti ufficiali.</h2><p>Le regole vengono dai documenti dell'Agenzia delle Entrate, dell'INPS e dei contratti collettivi, letti alla fonte.</p></div>
+  <ul class="src">{srcs}</ul>
+  <p class="fine">I parametri fiscali vanno verificati dal consulente del lavoro prima di emettere cedolini veri.</p>
+</div></section>
+{closing("Portiamo i tuoi cedolini in TiTech HR.", "Mandaci una busta paga di esempio, senza dati personali: la ricalcoliamo e ti mostriamo il confronto voce per voce.")}'''
+    return page("/paghe/", "Paghe con TiTech HR: cedolino italiano, F24, UniEmens e CU",
+                "Cedolini italiani 2026 calcolati e spiegati voce per voce, con Libro Unico, F24, UniEmens e Certificazione Unica nei formati ufficiali per il consulente.",
+                body, "paghe", ld(ORG, APPLD))
+
+
+# ---------------------------------------------------------------- consulenti
+CONS_FAQ = [
+    ("Devo cambiare il mio programma paghe?", "No. Puoi controllare i file di TiTech HR con i programmi ufficiali e inviarli come fai oggi. TiTech HR riduce il lavoro di raccolta e di inserimento dei dati."),
+    ("Chi è responsabile dei calcoli?", "Il consulente del lavoro resta responsabile di ciò che firma e invia. TiTech HR mostra ogni passaggio del calcolo, così il controllo è veloce."),
+    ("Posso seguire più aziende?", "Sì. Ogni cliente ha la sua azienda in TiTech HR, con i suoi dati e il suo contratto collettivo."),
+    ("Come funziona il prezzo per i miei clienti?", "Il cliente paga il suo piano. Se porti più clienti, scrivici: prepariamo un accordo per lo studio."),
+]
+
+
+def consulenti():
+    body = f'''
+<section class="ph"><div class="wrap">
+  <p class="crumb"><a href="/">TiTech HR</a> / Consulenti del lavoro</p>
+  <h1 class="h-xl">Dati dei clienti già pronti, ogni mese.</h1>
+  <p class="lead">Basta inseguire presenze e ferie per email. I tuoi clienti usano TiTech HR, tu ricevi cedolini calcolati e file nei formati ufficiali, da controllare e inviare.</p>
+  <div class="hero__act"><a class="btn btn--lg" href="mailto:info@titechdigital.it?subject=TiTech%20HR%20per%20consulenti">Parliamone</a><a class="btn btn--lg btn--line" href="/paghe/">Come calcola le paghe</a></div>
+</div></section>
+<section class="sec sec--soft" aria-labelledby="h-c1"><div class="wrap">
+  <div class="sh"><h2 id="h-c1">Cosa ricevi da ogni cliente.</h2></div>
+  <div class="sg sg--3">
+    <div>{ico("clock")}<div><h3>Presenze e assenze approvate</h3><p>Ferie, permessi, malattia e straordinari, già approvati dal cliente.</p></div></div>
+    <div>{ico("receipt")}<div><h3>Cedolini calcolati</h3><p>Con ogni passaggio visibile, dal lordo al netto.</p></div></div>
+    <div>{ico("doc")}<div><h3>Libro Unico</h3><p>La stampa mensile con presenze e voci.</p></div></div>
+    <div>{ico("filecheck")}<div><h3>F24</h3><p>Il file telematico con ritenute e contributi del mese.</p></div></div>
+    <div>{ico("db")}<div><h3>UniEmens</h3><p>Il file XML, già verificato contro lo schema dell'INPS.</p></div></div>
+    <div>{ico("book")}<div><h3>Certificazione Unica</h3><p>Il file annuale con redditi e ritenute di ogni dipendente.</p></div></div>
+  </div>
+</div></section>
+<section class="sec" aria-labelledby="h-c2"><div class="wrap">
+  <div class="sh"><h2 id="h-c2">Come funziona con lo studio.</h2></div>
+  <ol class="steps">
+    <li><h3>Il cliente lavora in TiTech HR</h3><p>Dipendenti, ferie, presenze e note spese durante il mese.</p></li>
+    <li><h3>A fine mese tu controlli</h3><p>Accedi all'azienda del cliente, verifichi i cedolini e li confermi.</p></li>
+    <li><h3>Scarichi e invii</h3><p>LUL, F24 e UniEmens pronti: li controlli con i programmi ufficiali e li invii.</p></li>
+  </ol>
+</div></section>
+<section class="sec sec--soft" aria-labelledby="h-cf"><div class="wrap faq">
+  <div><h2 class="h-l" id="h-cf">Domande dei consulenti</h2></div>
+  <div class="faq__l">{faq(CONS_FAQ)}</div>
+</div></section>
+{closing("Proviamolo su un tuo cliente.", "Scegli un cliente con pochi dipendenti: lo configuriamo insieme e confrontiamo i cedolini con i tuoi.")}'''
+    return page("/consulenti/", "TiTech HR per i consulenti del lavoro",
+                "I clienti gestiscono ferie e presenze in TiTech HR, il consulente del lavoro riceve cedolini calcolati e file LUL, F24, UniEmens e CU da controllare e inviare.",
+                body, "", ld(ORG, APPLD, faq_ld(CONS_FAQ)))
+
+
+# ---------------------------------------------------------------- prezzi
+PRICE_FAQ = [
+    ("Come contate i dipendenti?", "Ogni mese contiamo i dipendenti attivi. Se assumi o qualcuno esce, il costo si adegua il mese dopo, sempre con il minimo del piano."),
+    ("Cosa comprende l'avvio da 450 €?", "Configurazione di azienda e contratto, importazione dei dipendenti dal tuo foglio Excel o dal programma che usi, e un'ora di formazione."),
+    ("Posso passare da un piano all'altro?", "Sì, dal mese successivo. I dati restano gli stessi."),
+    ("I prezzi sono IVA inclusa?", "No, tutti i prezzi sono IVA esclusa."),
+    ("Oltre 200 dipendenti o più aziende?", "Scrivici: prepariamo un'offerta su misura per gruppi e aziende più grandi."),
+]
+
+
+def prezzi():
+    yes = f'<span class="yes" aria-label="Incluso">{ico("check")}</span>'
+    no = '<span class="no" aria-label="Non incluso">—</span>'
+    groups = [("Persone", [("Anagrafica e contratti", 1, 1), ("Ferie, permessi e presenze", 1, 1), ("Festività nazionali caricate", 1, 1), ("Spazio del dipendente", 1, 1),
+                           ("Note spese e anticipi", 1, 1), ("Selezione e valutazioni", 1, 1), ("Italiano e albanese", 1, 1)]),
+              ("Paghe", [("Cedolino italiano calcolato", 0, 1), ("Libro Unico", 0, 1), ("F24, UniEmens e Certificazione Unica", 0, 1), ("Costo del personale per mese", 0, 1),
+                         ("Profilo del contratto collettivo", 0, 1)]),
+              ("Sicurezza", [("Dati nell'Unione europea", 1, 1), ("Copie di sicurezza giornaliere", 1, 1), ("Accesso a due fattori per gli amministratori", 1, 1)])]
+    rows = ""
+    for g, items in groups:
+        rows += f'<tr class="grp"><th scope="rowgroup" colspan="3">{g}</th></tr>'
+        rows += "".join(f'<tr><th scope="row">{t}</th><td>{yes if a else no}</td><td>{yes if b else no}</td></tr>' for t, a, b in items)
+    body = f'''
+<section class="ph"><div class="wrap">
+  <p class="crumb"><a href="/">TiTech HR</a> / Prezzi</p>
+  <h1 class="h-xl">Prezzi chiari, per dipendente.</h1>
+  <p class="lead">Paghi solo le persone attive del mese. Nessun costo nascosto, prezzi IVA esclusa.</p>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">
+  {plans()}
+  <div class="calc" id="calc">
+    <div><label for="emp-n">Quanti dipendenti hai?</label>
+      <div class="calc__in"><input type="range" id="emp-range" min="1" max="200" value="20" aria-label="Numero di dipendenti, cursore"><input type="number" id="emp-n" min="1" max="5000" value="20" inputmode="numeric"></div></div>
+    <div class="calc__out" aria-live="polite">
+      <div><span>Persone</span><strong class="num" id="out-a">70 €</strong><em>al mese, IVA esclusa</em></div>
+      <div><span>Persone + Paghe</span><strong class="num" id="out-b">180 €</strong><em>al mese, IVA esclusa</em></div>
+    </div>
+  </div>
+  <p class="fine">Più l'avvio una tantum di 450 €.</p>
+</div></section>
+<section class="sec sec--soft" aria-labelledby="h-cmp"><div class="wrap">
+  <div class="sh"><h2 id="h-cmp">Confronta i piani</h2></div>
+  <div class="cmp-wrap"><table class="cmp"><caption class="sr-only">Funzioni incluse in ogni piano</caption>
+    <thead><tr><th scope="col">Funzione</th><th scope="col">Persone</th><th scope="col">Persone + Paghe</th></tr></thead><tbody>{rows}</tbody></table></div>
+</div></section>
+<section class="sec" aria-labelledby="h-pf"><div class="wrap faq">
+  <div><h2 class="h-l" id="h-pf">Domande sui prezzi</h2></div>
+  <div class="faq__l">{faq(PRICE_FAQ)}</div>
+</div></section>
+{closing()}'''
+    return page("/prezzi/", "Prezzi di TiTech HR",
+                "Persone a 3,50 € e Persone + Paghe a 9 € per dipendente al mese, IVA esclusa, con avvio una tantum di 450 €. Calcola il costo per la tua azienda.",
+                body, "prezzi", ld(ORG, APPLD, faq_ld(PRICE_FAQ)))
+
+
+# ---------------------------------------------------------------- sicurezza
+def sicurezza():
+    body = f'''
+<section class="ph"><div class="wrap">
+  <p class="crumb"><a href="/">TiTech HR</a> / Sicurezza</p>
+  <h1 class="h-xl">Dati dei dipendenti, trattati come tali.</h1>
+  <p class="lead">Buste paga, salute e dati personali sono informazioni delicate. Ecco come le proteggiamo, senza giri di parole.</p>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="sg sg--3">
+    <div>{ico("pin")}<div><h3>Server nell'Unione europea</h3><p>I dati stanno in un data center a Stoccolma, su Amazon Web Services.</p></div></div>
+    <div>{ico("history")}<div><h3>Copie di sicurezza giornaliere</h3><p>Backup cifrati ogni giorno, con una prova di ripristino già eseguita.</p></div></div>
+    <div>{ico("lock")}<div><h3>Connessione cifrata</h3><p>Tutto il traffico passa su HTTPS.</p></div></div>
+    <div>{ico("eye")}<div><h3>Accessi per ruolo</h3><p>Il dipendente vede solo i suoi dati; responsabili e amministrazione vedono quello che serve al loro lavoro. Verificato con prove di accesso da dipendente.</p></div></div>
+    <div>{ico("key")}<div><h3>Accesso a due fattori</h3><p>Per gli amministratori, con un codice dall'app di autenticazione sul telefono.</p></div></div>
+    <div>{ico("shield")}<div><h3>Aggiornamenti controllati</h3><p>Ogni nuova versione fa una copia del database prima di partire e torna indietro da sola se qualcosa non va.</p></div></div>
+  </div>
+</div></section>
+<section class="sec sec--soft" aria-labelledby="h-gdpr"><div class="wrap">
+  <div class="sh"><h2 id="h-gdpr">Privacy e GDPR</h2><p>Per i dati dei tuoi dipendenti TiTech Digital tratta i dati per tuo conto, come responsabile del trattamento. Firmiamo con te l'atto di nomina previsto dal GDPR.</p></div>
+  <ul class="src">
+    <li><strong>Informativa privacy</strong><span><a href="{WWW}/privacy-titechhr/">Leggi l'informativa di TiTech HR</a></span></li>
+    <li><strong>Condizioni d'uso</strong><span><a href="{WWW}/termini-titechhr/">Leggi le condizioni d'uso</a></span></li>
+    <li><strong>Chi accede ai dati</strong><span>Solo le persone della tua azienda che autorizzi. Noi accediamo solo per l'assistenza che ci chiedi.</span></li>
+    <li><strong>Contatto</strong><span><a href="mailto:info@titechdigital.it">info@titechdigital.it</a></span></li>
+  </ul>
+</div></section>
+{closing("Domande sulla sicurezza?", "Ti rispondiamo per iscritto, anche con il tuo responsabile IT o il tuo DPO.")}'''
+    return page("/sicurezza/", "Sicurezza e privacy di TiTech HR",
+                "Server nell'Unione europea, copie di sicurezza giornaliere cifrate, accessi per ruolo e accesso a due fattori: come TiTech HR protegge i dati dei dipendenti.",
+                body, "", ld(ORG, APPLD))
+
+
+def notfound():
+    body = f'''<section class="ph"><div class="wrap"><h1 class="h-xl">Questa pagina non esiste.</h1>
+<p class="lead">Forse il link è vecchio. Torna alla pagina iniziale di TiTech HR.</p>
+<div class="hero__act"><a class="btn btn--lg" href="/">Vai alla pagina iniziale</a></div></div></section>'''
+    return page("/404", "Pagina non trovata · TiTech HR", "Pagina non trovata.", body).replace('<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">', '<meta name="robots" content="noindex">')
+
+
+PAGES = {"index.html": home, "funzioni/index.html": funzioni, "paghe/index.html": paghe, "consulenti/index.html": consulenti,
+         "prezzi/index.html": prezzi, "sicurezza/index.html": sicurezza, "404.html": notfound}
+
+
+def main():
+    for rel, fn in PAGES.items():
+        path = os.path.join(ROOT, rel)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(fn())
+    urls = [p for p in ("/", "/funzioni/", "/paghe/", "/consulenti/", "/prezzi/", "/sicurezza/")]
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+        f.write("".join(f"  <url><loc>{SITE}{u}</loc><lastmod>2026-12-18</lastmod></url>\n" for u in urls))
+        f.write("</urlset>\n")
+    print("ok:", ", ".join(PAGES))
+
+
+if __name__ == "__main__":
+    main()
