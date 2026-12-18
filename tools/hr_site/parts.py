@@ -107,6 +107,7 @@ SOLUZIONI = [
     ("Con", [
         ("https://erp.titechdigital.it/", "plug", "TiTechERP", "Il gestionale sulla stessa piattaforma"),
         (f"{WWW}/stokka/", "db", "Stokka WMS", "Il software di magazzino"),
+        (f"{WWW}/prodotti/", "plug", "Tutti i prodotti TiTech", "Magazzino, gestionale e personale"),
         ("/sicurezza/", "shield", "Sicurezza e privacy", "Dati in Europa, accessi per ruolo"),
     ]),
 ]
@@ -114,6 +115,7 @@ RISORSE = [
     ("Leggi", [
         (f"{WWW}/blog/ferie-permessi-presenze-piccole-imprese/", "book", "Ferie e presenze senza Excel", "Guida per le piccole imprese"),
         (f"{WWW}/blog/software-buste-paga-cosa-fa-cosa-resta-al-consulente/", "book", "Software paghe e consulente", "Cosa fa il software, cosa resta a lui"),
+        (f"{WWW}/blog/taglio-cuneo-fiscale-2026-busta-paga/", "book", "Taglio del cuneo fiscale 2026", "Come entra nel cedolino"),
         (f"{WWW}/blog/", "book", "Blog di TiTech", "Tutti gli articoli"),
     ]),
     ("Azienda", [

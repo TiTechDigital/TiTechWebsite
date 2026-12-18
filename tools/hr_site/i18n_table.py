@@ -590,11 +590,17 @@ ROWS = [
     ("Scarichi l'F24, lo controlli con il Desktop Telematico e lo invii", "You download the F24, check it with Desktop Telematico and file it", "Shkarkoni F24, e kontrolloni me Desktop Telematico dhe e dërgoni"),
     ("Scarichi l'UniEmens, lo controlli con il programma dell'INPS e lo invii", "You download the UniEmens, check it with the INPS software and file it", "Shkarkoni UniEmens, e kontrolloni me programin e INPS dhe e dërgoni"),
     ("TiTech HR", "TiTech HR", "TiTech HR"),
+    ("Tutti i prodotti TiTech", "All TiTech products", "Të gjitha produktet TiTech"),
+    ("Magazzino, gestionale e personale", "Warehouse, ERP and people", "Magazina, ERP dhe personeli"),
+    ("Taglio del cuneo fiscale 2026", "Italy's 2026 tax wedge cut", "Ulja e pykës fiskale 2026"),
+    ("Come entra nel cedolino", "How it reaches the payslip", "Si hyn në fletëpagesë"),
 ]
 
 # Indirizzi esterni che cambiano con la lingua
 HREFS = {
     "en": {
+        f"{WWW}/prodotti/": f"{WWW}/en/products/",
+        f"{WWW}/blog/taglio-cuneo-fiscale-2026-busta-paga/": f"{WWW}/en/blog/italy-tax-wedge-cut-2026-payslip/",
         "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=demo": "https://www.titechdigital.it/en/contact/?per=hr&amp;cosa=demo",
         "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=info": "https://www.titechdigital.it/en/contact/?per=hr&amp;cosa=info",
         "https://www.titechdigital.it/contatti/?per=hr&cosa=demo": "https://www.titechdigital.it/en/contact/?per=hr&cosa=demo",
@@ -615,6 +621,8 @@ HREFS = {
         "https://wa.me/393509205365?text=Ciao%20TiTech,%20vorrei%20una%20demo%20di%20TiTech%20HR.": "https://wa.me/393509205365?text=Hi%20TiTech,%20I%27d%20like%20a%20demo%20of%20TiTech%20HR.",
     },
     "sq": {
+        f"{WWW}/prodotti/": f"{WWW}/en/products/",
+        f"{WWW}/blog/taglio-cuneo-fiscale-2026-busta-paga/": f"{WWW}/en/blog/italy-tax-wedge-cut-2026-payslip/",
         "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=demo": "https://www.titech.al/kontakt/?per=hr&amp;cosa=demo",
         "https://www.titechdigital.it/contatti/?per=hr&amp;cosa=info": "https://www.titech.al/kontakt/?per=hr&amp;cosa=info",
         "https://www.titechdigital.it/contatti/?per=hr&cosa=demo": "https://www.titech.al/kontakt/?per=hr&cosa=demo",

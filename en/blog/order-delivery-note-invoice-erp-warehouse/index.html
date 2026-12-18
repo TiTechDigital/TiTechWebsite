@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>Order, delivery note and invoice: the path of an order between ERP and warehouse</title>
+<meta name="description" content="From the confirmed order to the e-invoice: what the ERP does, what the warehouse does, when stock is reduced and where errors start if the two are not connected.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="Order, delivery note and invoice: the path of an order between ERP and warehouse | TiTech Digital">
+<meta property="og:description" content="From the confirmed order to the e-invoice: what the ERP does, what the warehouse does, when stock is reduced and where errors start if the two are not connected.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="article:section" content="Management software">
+<link rel="canonical" href="https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/ordine-ddt-fattura-gestionale-magazzino/">
+<link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/ordine-ddt-fattura-gestionale-magazzino/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/titech-digital",
+        "https://github.com/titechdigital",
+        "https://www.instagram.com/titech.digital/",
+        "https://www.tiktok.com/@titechdigital"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.titechdigital.it/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Order, delivery note and invoice: the path of an order between ERP and warehouse",
+          "item": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.titechdigital.it/#enea-muja",
+      "name": "Enea Muja",
+      "jobTitle": "CEO",
+      "url": "https://www.titechdigital.it/en/about/#enea-muja",
+      "worksFor": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "image": "https://www.titechdigital.it/assets/img/og-card-en-1200x630.png",
+      "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#article",
+      "headline": "Order, delivery note and invoice: the path of an order between ERP and warehouse",
+      "description": "From the confirmed order to the e-invoice: what the ERP does, what the warehouse does, when stock is reduced and where errors start if the two are not connected.",
+      "url": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/",
+      "mainEntityOfPage": {
+        "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#webpage"
+      },
+      "inLanguage": "en",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://www.titechdigital.it/#enea-muja"
+      },
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "articleSection": "Management software",
+      "keywords": "order delivery note invoice, ERP warehouse integration, WMS ERP orders, delivery note warehouse, e-invoicing warehouse",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://www.titechdigital.it/blog/#blog",
+        "name": "TiTech Digital Blog",
+        "url": "https://www.titechdigital.it/en/blog/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#webpage",
+      "url": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/",
+      "name": "Order, delivery note and invoice: the path of an order between ERP and warehouse",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://www.titechdigital.it/#enea-muja"
+      },
+      "breadcrumb": {
+        "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#breadcrumb"
+      },
+      "about": {
+        "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#article"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#faq",
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/en/blog/order-delivery-note-invoice-erp-warehouse/#webpage"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who reduces stock, the ERP or the warehouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Book stock goes down when the delivery note is confirmed, once only. The warehouse keeps physical quantities and locations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the delivery note be made before shipping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Better not: the document must show what actually left, so it comes from the shipment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a WMS to link orders and warehouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a small warehouse the ERP is enough; with many locations and picks a WMS avoids errors and searching."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the e-invoice start from the warehouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, from the ERP, based on the confirmed delivery note."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Main navigation">
+    <ul>
+      <li><a class="m-link-2" href="/en/products/">Products</a></li>
+      <li><a class="m-link-2" href="/en/services/">Services</a></li>
+      <li><a class="m-link-2" href="/en/services/ai-automation/">AI Automation</a></li>
+      <li><a class="m-link-2" href="/en/domains/">Domains</a></li>
+      <li><a class="m-link-2" href="/en/work/">Work</a></li>
+      <li><a class="m-link-2" href="/en/how-we-work/">How we work</a></li>
+      <li><a class="m-link-2" href="/en/about/">About</a></li>
+      <li><a class="m-link-2" href="/en/blog/" aria-current="true">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/blog/ordine-ddt-fattura-gestionale-magazzino/" hreflang="it" lang="it" aria-label="Switch to Italian">IT</a>
+  <a class="m-btn nav__cta" href="/en/contact/"><span class="m-btn__label">Let's talk</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/blog/ordine-ddt-fattura-gestionale-magazzino/" hreflang="it" lang="it" aria-label="Switch to Italian">Italiano</a>
+      <button class="m-icon menu__close" type="button" aria-label="Close menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/en/products/">Products<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/services/">Services<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/services/ai-automation/">AI Automation<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/domains/">Domains<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/industries/">Industries<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/work/">Work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/how-we-work/">How we work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/about/">About<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/blog/" aria-current="true">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/contact/">Contact<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Technology and digital solutions · Italy and international markets</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page">
+    <nav aria-label="Breadcrumb">
+      <ol class="crumbs">
+        <li><a href="/en/">Home</a></li>
+        <li><a href="/en/blog/">Blog</a></li>
+        <li aria-current="page">Order, delivery note and invoice: the path of an order between ERP and warehouse</li>
+      </ol>
+    </nav>
+    <div class="head">
+      <p class="m-eyebrow">Blog · Management software</p>
+      <h1 class="m-text-3 head__title">Order, delivery note and invoice: the path of an order between ERP and warehouse<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">An order crosses two worlds: the ERP, which knows customers, prices and invoices, and the warehouse, which knows the goods and where they are. Here is the path step by step, who does what and where errors start when the two don't talk.</p>
+      <div class="head__actions">
+        <a class="m-btn" href="/en/contact/"><span>Talk about your project</span></a>
+        <a class="m-link" href="/en/products/"><span class="m-link__label">Our products</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      </div>
+      <p class="byline"><a class="byline__name" href="/en/about/#enea-muja" style="color:inherit">Enea Muja</a><span class="byline__role">CEO, TiTech Digital · 7 min read</span><time class="byline__date" datetime="2026-12-18">Updated 18 December 2026</time></p>
+    </div>
+
+    <aside class="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="m-text-7" id="takeaways-title">In brief</h2>
+      <ul>
+        <li><strong>The ERP owns customers and prices.</strong> The warehouse owns quantities and locations.</li>
+        <li><strong>The order travels by itself.</strong> Confirmed in the ERP, it reaches the warehouse without re-typing.</li>
+        <li><strong>The delivery note comes from the real shipment.</strong> With the quantities actually shipped.</li>
+        <li><strong>Stock is reduced once.</strong> When the delivery note is confirmed.</li>
+      </ul>
+    </aside>
+
+    <nav class="toc" aria-label="On this page">
+      <ol>
+        <li><a href="#path"><span class="toc__num">01</span><span>The path in five steps</span></a></li>
+        <li><a href="#owner"><span class="toc__num">02</span><span>Who owns which data</span></a></li>
+        <li><a href="#errors"><span class="toc__num">03</span><span>Where errors start</span></a></li>
+        <li><a href="#link"><span class="toc__num">04</span><span>What a good link must do</span></a></li>
+        <li><a href="#us"><span class="toc__num">05</span><span>What we do</span></a></li>
+      </ol>
+    </nav>
+
+    <section class="sect" id="path" aria-labelledby="path-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="path-title">The path in five steps</h2>
+        <p class="m-text">From order to invoice.</p>
+      </div>
+      <div class="prose">
+        <ol><li><strong>Order confirmed in the ERP</strong>: customer, items, prices, delivery date.</li><li><strong>The order reaches the warehouse</strong>, with the lines to prepare.</li><li><strong>The warehouse picks and ships</strong>: scan-based picking, parcel check, labels.</li><li><strong>The ERP drafts the delivery note</strong> with the quantities actually shipped, and someone confirms it.</li><li><strong>The invoice comes from the delivery note</strong>, as an e-invoice for the Italian exchange system (SdI).</li></ol>
+      </div>
+    </section>
+
+    <section class="sect" id="owner" aria-labelledby="owner-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="owner-title">Who owns which data</h2>
+        <p class="m-text">One source for each piece of data.</p>
+      </div>
+      <div class="prose">
+        <ul class="checks">
+        <li><strong>The ERP</strong><span>Item codes and names, prices, customers, orders and invoices.</span></li>
+        <li><strong>The warehouse</strong><span>Quantities, locations, lots and parcels: what is there and where.</span></li>
+        <li><strong>The delivery note</strong><span>The moment book stock goes down: once only.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sect" id="errors" aria-labelledby="errors-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="errors-title">Where errors start</h2>
+        <p class="m-text">When the two systems are not connected.</p>
+      </div>
+      <div class="prose">
+        <ul><li><strong>Re-typed orders</strong>: a forgotten line or a wrong quantity.</li><li><strong>Delivery notes written before shipping</strong>: the document says one thing, the truck carries another.</li><li><strong>Stock reduced twice</strong>: once by the warehouse, once by the ERP.</li><li><strong>Late invoices</strong>: nobody knows the goods have left.</li></ul>
+      </div>
+    </section>
+
+    <section class="sect" id="link" aria-labelledby="link-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="link-title">What a good link must do</h2>
+        <p class="m-text">Four things.</p>
+      </div>
+      <div class="prose">
+        <ul><li>Send confirmed orders automatically, retrying if something fails, without duplicates.</li><li>Report stock to the ERP at regular intervals, with available and reserved.</li><li>Draft the delivery note from shipped quantities, leaving the confirmation to a person.</li><li>Flag differences instead of hiding them.</li></ul>
+      </div>
+    </section>
+
+    <section class="sect" id="us" aria-labelledby="us-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="us-title">What we do</h2>
+        <p class="m-text">Stokka Connection.</p>
+      </div>
+      <div class="prose">
+        <p>Between <a href="https://erp.titechdigital.it/en/">TiTechERP</a> and <a href="/en/stokka/">Stokka WMS</a> the link is ready: selected items go to Stokka, confirmed orders reach the warehouse, stock returns to the ERP every 15 minutes and at shipping the ERP drafts the delivery note. Details in <a href="https://erp.titechdigital.it/en/stokka-connection/">Stokka Connection</a>.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Who reduces stock, the ERP or the warehouse?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Book stock goes down when the delivery note is confirmed, once only. The warehouse keeps physical quantities and locations.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Can the delivery note be made before shipping?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Better not: the document must show what actually left, so it comes from the shipment.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Do I need a WMS to link orders and warehouse?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">For a small warehouse the ERP is enough; with many locations and picks a WMS avoids errors and searching.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Does the e-invoice start from the warehouse?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No, from the ERP, based on the confirmed delivery note.</p></details>
+      </div>
+    </section>
+
+    <section class="sect" id="related" aria-labelledby="related-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="related-title">Keep reading</h2>
+      </div>
+      <div class="cards">
+        <article class="card card--link">
+          <h3 class="card__title"><a href="https://erp.titechdigital.it/en/stokka-connection/">Stokka Connection</a></h3>
+          <p class="card__text">ERP and warehouse connected.</p>
+        </article>
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/en/stokka/">Stokka WMS</a></h3>
+          <p class="card__text">The warehouse software.</p>
+        </article>
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/en/blog/warehouse-erp-hr-working-together-small-business/">Warehouse, ERP and HR</a></h3>
+          <p class="card__text">Making them work together.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Show us how your orders travel<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Tell us which ERP you use and how the warehouse works today. We reply with a first assessment of the link.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="/en/contact/"><span>Write to TiTech</span></a>
+          <a class="m-link" href="/en/work/" style="color:inherit"><span class="m-link__label">See our work</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:3"><span class="footer__word">Bye</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Explore</p>
+      <a class="m-link-2" href="/en/products/">Products</a>
+      <a class="m-link-2" href="/en/services/">Services</a>
+      <a class="m-link-2" href="/en/industries/">Industries</a>
+      <a class="m-link-2" href="/en/work/">Work</a>
+      <a class="m-link-2" href="/en/how-we-work/">How we work</a>
+      <a class="m-link-2" href="/en/about/">About</a>
+      <a class="m-link-2" href="/en/blog/">Blog</a>
+      <a class="m-link-2" href="/en/contact/">Contact</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Services</p>
+      <a class="m-link-2" href="/en/services/website-design/">Websites</a>
+      <a class="m-link-2" href="/en/services/ecommerce/">E-commerce</a>
+      <a class="m-link-2" href="/en/services/custom-software/">Custom software</a>
+      <a class="m-link-2" href="/en/services/mobile-apps/">Mobile apps</a>
+      <a class="m-link-2" href="/en/services/ai-automation/">AI automation</a>
+      <a class="m-link-2" href="/en/services/seo/">SEO consulting</a>
+      <a class="m-link-2" href="/en/domains/">Domains</a>
+      <a class="m-link-2" href="/en/contact/">Let's talk about a project</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Technology partner for companies, from Italy to international markets.</p>
+      <p class="m-text">Strategy, design and development with a focus on continuity.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Have a digital project to build?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/en/contact/">Tell us what you need</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contact TiTech Digital to assess the most suitable solution." data-success="Request received." data-error="Email info@titechdigital.it to send your request.">Contact TiTech Digital to assess the most suitable solution.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Hello%20TiTech%2C%20I%20wrote%20from%20your%20website.%20I%20would%20like%20to%20talk%20about%20my%20project.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5.0 on Google · 5 reviews</a>
+    <span>Novara, Italy</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · VAT 02829190038 · <a href="/en/privacy/" style="color:inherit">Privacy</a> · <a href="/en/cookies/" style="color:inherit">Cookie</a></p><p>Website design: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Digital solutions · Italy and international markets</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot-2jso.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot-2jso.onrender.com" defer></script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".nav__lang,.menu__lang");var l=a&&a.getAttribute("hreflang");if(l==="it"||l==="en")document.cookie="lang_pref="+l+";path=/;max-age=31536000;SameSite=Lax"});</script>
+</body>
+</html>
