@@ -177,7 +177,7 @@ def faq_ld(items):
 ORG = {"@type": "Organization", "@id": WWW + "/#organization", "name": "TiTech Digital", "url": WWW + "/", "email": "info@titechdigital.it",
        "telephone": "+39 350 9205365", "vatID": "IT02829190038", "address": {"@type": "PostalAddress", "addressLocality": "Novara", "addressCountry": "IT"}}
 APPLD = {"@type": "SoftwareApplication", "@id": SITE + "/#software", "name": "TiTech HR", "applicationCategory": "BusinessApplication", "operatingSystem": "Web",
-         "url": SITE + "/", "inLanguage": ["it-IT", "sq"], "publisher": {"@id": WWW + "/#organization"},
+         "url": SITE + "/", "inLanguage": ["it-IT", "en", "sq"], "publisher": {"@id": WWW + "/#organization"},
          "offers": [{"@type": "Offer", "name": "Persone", "price": "3.50", "priceCurrency": "EUR", "description": "Per dipendente attivo al mese, IVA esclusa, minimo 30 euro al mese"},
                     {"@type": "Offer", "name": "Persone + Paghe", "price": "9.00", "priceCurrency": "EUR", "description": "Per dipendente attivo al mese, IVA esclusa, minimo 80 euro al mese"}]}
 
@@ -227,8 +227,8 @@ def home():
       <article class="card c-2"><div class="card__t"><h3>Dal telefono, per tutti</h3><p>Il dipendente scarica il cedolino e chiede ferie, senza app da installare.</p></div><div class="card__v">{phone()}</div></article>
       <article class="card c-2"><div class="card__t"><h3>Festività già caricate</h3><p>Calendario nazionale dal 2026 al 2028, pronto dal primo giorno.</p></div>
         <div class="card__v"><div class="hol"><div><b>Ferragosto</b><span>15 agosto</span></div><div><b>Ognissanti</b><span>1 novembre</span></div><div><b>Immacolata</b><span>8 dicembre</span></div><div><b>Natale</b><span>25 dicembre</span></div></div></div></article>
-      <article class="card c-2"><div class="card__t"><h3>Italiano e albanese</h3><p>Ognuno usa TiTech HR nella sua lingua, sugli stessi dati.</p></div>
-        <div class="card__v"><div class="lang"><div lang="it"><small>Italiano</small><strong>Richiesta ferie</strong><span>Approvata</span></div><div lang="sq"><small>Shqip</small><strong>Kërkesë për pushime</strong><span>Miratuar</span></div></div></div></article>
+      <article class="card c-2"><div class="card__t"><h3>Italiano, inglese e albanese</h3><p>Ognuno usa TiTech HR nella sua lingua, sugli stessi dati.</p></div>
+        <div class="card__v"><div class="lang"><div lang="it"><small>Italiano</small><strong>Richiesta ferie</strong><span>Approvata</span></div><div lang="en"><small>English</small><strong>Leave request</strong><span>Approved</span></div><div lang="sq"><small>Shqip</small><strong>Kërkesë për pushime</strong><span>Miratuar</span></div></div></div></article>
       <article class="card c-2"><div class="card__t"><h3>Note spese con la ricevuta</h3><p>Foto della ricevuta, approvazione e rimborso nel cedolino.</p></div>
         <div class="card__v"><div class="mini"><div class="mini__row"><span>Trasferta Torino</span><span class="pill pill--warn">In attesa</span></div><div class="mini__row"><span>Pranzo con cliente</span><span class="pill pill--ok">Rimborsata</span></div><div class="mini__row"><span>Parcheggio Malpensa</span><span class="pill pill--ok">Rimborsata</span></div></div></div></article>
     </div>
@@ -260,7 +260,7 @@ def home():
         <ul><li>{CHECK}LUL, F24, UniEmens e CU già compilati</li><li>{CHECK}Meno dati da ricopiare per ogni cliente</li><li>{CHECK}Ogni calcolo è spiegato voce per voce</li></ul>
         <a class="lnk" href="/consulenti/">Per i consulenti {ico("arrow")}</a></article>
       <article><span class="who-ic">{ico("user")}</span><h3>Chi lavora con te</h3><p>Ha il suo spazio: cedolini, ferie residue e richieste, anche dal telefono.</p>
-        <ul><li>{CHECK}Cedolino in PDF sempre disponibile</li><li>{CHECK}Ferie e permessi senza chiedere a voce</li><li>{CHECK}In italiano o in albanese</li></ul>
+        <ul><li>{CHECK}Cedolino in PDF sempre disponibile</li><li>{CHECK}Ferie e permessi senza chiedere a voce</li><li>{CHECK}In italiano, inglese o albanese</li></ul>
         <a class="lnk" href="/funzioni/#spazio">Lo spazio del dipendente {ico("arrow")}</a></article>
     </div>
   </div>
@@ -362,7 +362,7 @@ def funzioni():
 
   <div class="row" id="spazio"><div><h2>Lo spazio del dipendente</h2>
     <p>Cedolini, saldo delle ferie, richieste e note spese. Nessuno vede i dati degli altri: l'abbiamo verificato con prove di accesso da dipendente.</p>
-    {ticks(["Cedolino in PDF sempre disponibile", "Richieste di ferie e permessi con il saldo", "Note spese con la foto della ricevuta", "In italiano o in albanese"])}</div>
+    {ticks(["Cedolino in PDF sempre disponibile", "Richieste di ferie e permessi con il saldo", "Note spese con la foto della ricevuta", "In italiano, inglese o albanese"])}</div>
     <div class="vis">{phone()}</div></div>
 
   <div class="row row--flip" id="note-spese"><div><h2>Note spese e anticipi</h2>
@@ -501,7 +501,7 @@ def prezzi():
     yes = f'<span class="yes" aria-label="Incluso">{ico("check")}</span>'
     no = '<span class="no" aria-label="Non incluso">—</span>'
     groups = [("Persone", [("Anagrafica e contratti", 1, 1), ("Ferie, permessi e presenze", 1, 1), ("Festività nazionali caricate", 1, 1), ("Spazio del dipendente", 1, 1),
-                           ("Note spese e anticipi", 1, 1), ("Selezione e valutazioni", 1, 1), ("Italiano e albanese", 1, 1)]),
+                           ("Note spese e anticipi", 1, 1), ("Selezione e valutazioni", 1, 1), ("Italiano, inglese e albanese", 1, 1)]),
               ("Paghe", [("Cedolino italiano calcolato", 0, 1), ("Libro Unico", 0, 1), ("F24, UniEmens e Certificazione Unica", 0, 1), ("Costo del personale per mese", 0, 1),
                          ("Profilo del contratto collettivo", 0, 1)]),
               ("Sicurezza", [("Dati nell'Unione europea", 1, 1), ("Copie di sicurezza giornaliere", 1, 1), ("Accesso a due fattori per gli amministratori", 1, 1)])]

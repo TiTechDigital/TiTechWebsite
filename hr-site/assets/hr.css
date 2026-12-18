@@ -528,3 +528,10 @@ button{font:inherit;color:inherit}
 }
 @media (max-width:760px){.main__h .fake-btn--line{display:none}.main__h .fake-btn{height:36px;font-size:.8125rem}}
 @media (max-width:760px){.grid-t tbody tr:nth-child(3){border-bottom:0}}
+/* lingue: righe, non riquadri affiancati */
+.lang{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r-m);background:#fff;overflow:hidden}
+.lang div{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:10px;padding:11px 14px;border:0;border-radius:0;flex:none}
+.lang div+div{border-top:1px solid var(--line)}
+.lang small{margin:0;font-size:.75rem;color:var(--faint)}
+.lang strong{font-size:.875rem;font-weight:600}
+.lang span{font-size:.8125rem;color:var(--ok);font-weight:500}
