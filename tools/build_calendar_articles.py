@@ -213,8 +213,8 @@ def write_all(articles):
 
 
 if __name__ == '__main__':
-    import calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f
+    import calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g
     allarticles = []
-    for mod in (calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f):
+    for mod in (calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g):
         allarticles += mod.ARTICLES
     write_all(allarticles)

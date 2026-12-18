@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>Apps built with artificial intelligence: the security risks to check before going live</title>
+<meta name="description" content="An AI-built app can work and still be unsafe. Seven checks: keys in code, access, other users&#x27; data, input, dependencies, backups and logs.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="Apps built with artificial intelligence: the security risks to check before going live | TiTech Digital">
+<meta property="og:description" content="An AI-built app can work and still be unsafe. Seven checks: keys in code, access, other users&#x27; data, input, dependencies, backups and logs.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<meta property="article:published_time" content="2026-12-18">
+<meta property="article:modified_time" content="2026-12-18">
+<meta property="article:section" content="Security">
+<link rel="canonical" href="https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/app-create-con-ai-rischi-sicurezza/">
+<link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/app-create-con-ai-rischi-sicurezza/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/titech-digital",
+        "https://github.com/titechdigital",
+        "https://www.instagram.com/titech.digital/",
+        "https://www.tiktok.com/@titechdigital"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.titechdigital.it/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Apps built with artificial intelligence: the security risks to check before going live",
+          "item": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.titechdigital.it/#enea-muja",
+      "name": "Enea Muja",
+      "jobTitle": "CEO",
+      "url": "https://www.titechdigital.it/en/about/#enea-muja",
+      "worksFor": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "image": "https://www.titechdigital.it/assets/img/og-card-en-1200x630.png",
+      "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#article",
+      "headline": "Apps built with artificial intelligence: the security risks to check before going live",
+      "description": "An AI-built app can work and still be unsafe. Seven checks: keys in code, access, other users' data, input, dependencies, backups and logs.",
+      "url": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/",
+      "mainEntityOfPage": {
+        "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#webpage"
+      },
+      "inLanguage": "en",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@id": "https://www.titechdigital.it/#enea-muja"
+      },
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "articleSection": "Security",
+      "keywords": "security of AI-built apps, vibe coding risks, API keys in code, access control, web application security, AI code review",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://www.titechdigital.it/blog/#blog",
+        "name": "TiTech Digital Blog",
+        "url": "https://www.titechdigital.it/en/blog/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#webpage",
+      "url": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/",
+      "name": "Apps built with artificial intelligence: the security risks to check before going live",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://www.titechdigital.it/#enea-muja"
+      },
+      "breadcrumb": {
+        "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#breadcrumb"
+      },
+      "about": {
+        "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#article"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#faq",
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/#webpage"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is an AI-built app secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can work very well and still have flaws: keys in the code, missing permissions, other users' data visible. It should be reviewed by someone who knows security."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the main risks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keys and passwords in the code, access checks that are only apparent, unchecked input, old libraries, backups never tested and no logs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check that users' data is separated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sign in as two different users and try to read the other's data by changing a number in the address. If you can, there is a problem."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a review needed before going live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, especially if the app handles customer, employee or payment data."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Main navigation">
+    <ul>
+      <li><a class="m-link-2" href="/en/services/">Services</a></li>
+      <li><a class="m-link-2" href="/en/services/ai-automation/">AI Automation</a></li>
+      <li><a class="m-link-2" href="/en/domains/">Domains</a></li>
+      <li><a class="m-link-2" href="/en/work/">Work</a></li>
+      <li><a class="m-link-2" href="/en/how-we-work/">How we work</a></li>
+      <li><a class="m-link-2" href="/en/about/">About</a></li>
+      <li><a class="m-link-2" href="/en/blog/" aria-current="true">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/blog/app-create-con-ai-rischi-sicurezza/" hreflang="it" lang="it" aria-label="Switch to Italian">IT</a>
+  <a class="m-btn nav__cta" href="/en/contact/"><span class="m-btn__label">Let's talk</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/blog/app-create-con-ai-rischi-sicurezza/" hreflang="it" lang="it" aria-label="Switch to Italian">Italiano</a>
+      <button class="m-icon menu__close" type="button" aria-label="Close menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/en/services/">Services<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/services/ai-automation/">AI Automation<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/domains/">Domains<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/industries/">Industries<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/work/">Work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/how-we-work/">How we work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/about/">About<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/blog/" aria-current="true">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/contact/">Contact<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Technology and digital solutions · Italy and international markets</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page">
+    <nav aria-label="Breadcrumb">
+      <ol class="crumbs">
+        <li><a href="/en/">Home</a></li>
+        <li><a href="/en/blog/">Blog</a></li>
+        <li aria-current="page">Apps built with artificial intelligence: the security risks to check before going live</li>
+      </ol>
+    </nav>
+    <div class="head">
+      <p class="m-eyebrow">Blog · Security</p>
+      <h1 class="m-text-3 head__title">Apps built with artificial intelligence: the security risks to check before going live<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">Today you can build an app in an afternoon by describing it to an AI assistant. The result often works, and that is exactly why the most important question gets forgotten: is it safe? Here are seven checks to run before putting it in the hands of customers and staff.</p>
+      <div class="head__actions">
+        <a class="m-btn" href="/en/contact/"><span>Talk about your project</span></a>
+        <a class="m-link" href="/en/services/custom-software/"><span class="m-link__label">Custom software</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      </div>
+      <p class="byline"><a class="byline__name" href="/en/about/#enea-muja" style="color:inherit">Enea Muja</a><span class="byline__role">CEO, TiTech Digital · 8 min read</span><time class="byline__date" datetime="2026-12-18">Updated 18 December 2026</time></p>
+    </div>
+
+    <aside class="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="m-text-7" id="takeaways-title">In brief</h2>
+      <ul>
+        <li><strong>Working does not mean safe.</strong> The AI writes what you ask, not what you did not think to ask.</li>
+        <li><strong>Keys do not belong in the code.</strong> Passwords and API keys live in a protected place, never in the project.</li>
+        <li><strong>Each user sees only their own data.</strong> You test it, you do not assume it.</li>
+        <li><strong>A human review is needed.</strong> Before going live, someone who understands security looks at the project.</li>
+      </ul>
+    </aside>
+
+    <nav class="toc" aria-label="On this page">
+      <ol>
+        <li><a href="#keys"><span class="toc__num">01</span><span>1. Keys and passwords in the code</span></a></li>
+        <li><a href="#access"><span class="toc__num">02</span><span>2. Access and permissions</span></a></li>
+        <li><a href="#data"><span class="toc__num">03</span><span>3. Other users' data</span></a></li>
+        <li><a href="#input"><span class="toc__num">04</span><span>4. What arrives from outside</span></a></li>
+        <li><a href="#dependencies"><span class="toc__num">05</span><span>5. Libraries and third-party parts</span></a></li>
+        <li><a href="#backup"><span class="toc__num">06</span><span>6. Backups and restore</span></a></li>
+        <li><a href="#logs"><span class="toc__num">07</span><span>7. Logs and alerts</span></a></li>
+        <li><a href="#us"><span class="toc__num">08</span><span>What we do</span></a></li>
+      </ol>
+    </nav>
+
+    <section class="sect" id="keys" aria-labelledby="keys-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="keys-title">1. Keys and passwords in the code</h2>
+        <p class="m-text">The most frequent mistake.</p>
+      </div>
+      <div class="prose">
+        <p>Keys for outside services (payments, email, database) often end up written in the code or in a file published with the project. Whoever finds them can use them at your expense. They belong in environment variables or a secrets manager, and if they have already ended up online they must be <strong>replaced</strong>, not just hidden.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="access" aria-labelledby="access-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="access-title">2. Access and permissions</h2>
+        <p class="m-text">Who can do what.</p>
+      </div>
+      <div class="prose">
+        <p>An app can have a login and still leave functions open to unauthorised people. Check that every operation verifies <strong>who you are and what you may do</strong>, on the server and not only on the screen. If you can, turn on <a href="/en/blog/two-step-verification-authenticator-app-guide/">two-step verification</a> at least for administrators.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="data" aria-labelledby="data-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="data-title">3. Other users' data</h2>
+        <p class="m-text">The simplest test.</p>
+      </div>
+      <div class="prose">
+        <p>Sign in as two different users and try to read or change the other one's data by altering a number in the address or the request. If it works, the app has a serious problem. Run this check every time, on every kind of data.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="input" aria-labelledby="input-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="input-title">4. What arrives from outside</h2>
+        <p class="m-text">Do not trust received data.</p>
+      </div>
+      <div class="prose">
+        <p>Forms, uploaded files and parameters in the address must be verified before use, so that nobody can insert commands or harmful content in place of plain text. Ask how the app checks the type and size of files and how it treats text entered by users.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="dependencies" aria-labelledby="dependencies-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="dependencies-title">5. Libraries and third-party parts</h2>
+        <p class="m-text">Every piece needs updating.</p>
+      </div>
+      <div class="prose">
+        <p>An app relies on many libraries, and old ones can have known flaws. Know which ones you use, keep them updated and be wary of oddly named packages suggested by an assistant: check that they really exist and are the right ones.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="backup" aria-labelledby="backup-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="backup-title">6. Backups and restore</h2>
+        <p class="m-text">Having them is not enough.</p>
+      </div>
+      <div class="prose">
+        <p>A backup that has never been restored is a hope. Decide how often you save, where, and test the restore at least once. For a company's data, keep several copies in different places.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="logs" aria-labelledby="logs-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="logs-title">7. Logs and alerts</h2>
+        <p class="m-text">Notice quickly.</p>
+      </div>
+      <div class="prose">
+        <p>If something goes wrong you must know before your customers do: recorded errors, unusual logins flagged and someone who looks at them. Without logs you cannot even tell what happened.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="us" aria-labelledby="us-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="us-title">What we do</h2>
+        <p class="m-text">Our way of working.</p>
+      </div>
+      <div class="prose">
+        <p>We build and secure applications for companies: keys kept out of the code, permissions checked on the server, tested backups and checks before going live. If you already have an AI-built app, we can review it with you. The starting point is the page on <a href="/en/services/custom-software/">custom software</a> and, for processes, <a href="/en/services/ai-automation/">AI automation</a>.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Is an AI-built app secure?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">It can work very well and still have flaws: keys in the code, missing permissions, other users' data visible. It should be reviewed by someone who knows security.</p></details>
+        <details class="faq__item"><summary class="m-text-7">What are the main risks?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Keys and passwords in the code, access checks that are only apparent, unchecked input, old libraries, backups never tested and no logs.</p></details>
+        <details class="faq__item"><summary class="m-text-7">How do I check that users' data is separated?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sign in as two different users and try to read the other's data by changing a number in the address. If you can, there is a problem.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Is a review needed before going live?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Yes, especially if the app handles customer, employee or payment data.</p></details>
+      </div>
+    </section>
+
+    <section class="sect" id="related" aria-labelledby="related-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="related-title">Keep reading</h2>
+      </div>
+      <div class="cards">
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/en/services/custom-software/">Custom software</a></h3>
+          <p class="card__text">How we work.</p>
+        </article>
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/en/blog/two-step-verification-authenticator-app-guide/">Two-step verification</a></h3>
+          <p class="card__text">A practical guide.</p>
+        </article>
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/en/blog/ai-automation-smes-5-processes/">AI automation for SMEs</a></h3>
+          <p class="card__text">Five processes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Let us look at your app<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Tell us what your app does and what data it works with. We tell you in writing what we would check and in what order.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="/en/contact/"><span>Write to TiTech</span></a>
+          <a class="m-link" href="/en/work/" style="color:inherit"><span class="m-link__label">See our work</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:3"><span class="footer__word">Bye</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Explore</p>
+      <a class="m-link-2" href="/en/services/">Services</a>
+      <a class="m-link-2" href="/en/industries/">Industries</a>
+      <a class="m-link-2" href="/en/work/">Work</a>
+      <a class="m-link-2" href="/en/how-we-work/">How we work</a>
+      <a class="m-link-2" href="/en/about/">About</a>
+      <a class="m-link-2" href="/en/blog/">Blog</a>
+      <a class="m-link-2" href="/en/contact/">Contact</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Services</p>
+      <a class="m-link-2" href="/en/services/website-design/">Websites</a>
+      <a class="m-link-2" href="/en/services/ecommerce/">E-commerce</a>
+      <a class="m-link-2" href="/en/services/custom-software/">Custom software</a>
+      <a class="m-link-2" href="/en/services/mobile-apps/">Mobile apps</a>
+      <a class="m-link-2" href="/en/services/ai-automation/">AI automation</a>
+      <a class="m-link-2" href="/en/services/seo/">SEO consulting</a>
+      <a class="m-link-2" href="/en/domains/">Domains</a>
+      <a class="m-link-2" href="/en/contact/">Let's talk about a project</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Technology partner for companies, from Italy to international markets.</p>
+      <p class="m-text">Strategy, design and development with a focus on continuity.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Have a digital project to build?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/en/contact/">Tell us what you need</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contact TiTech Digital to assess the most suitable solution." data-success="Request received." data-error="Email info@titechdigital.it to send your request.">Contact TiTech Digital to assess the most suitable solution.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Hello%20TiTech%2C%20I%20wrote%20from%20your%20website.%20I%20would%20like%20to%20talk%20about%20my%20project.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5.0 on Google · 5 reviews</a>
+    <span>Novara, Italy</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · VAT 02829190038 · <a href="/en/privacy/" style="color:inherit">Privacy</a> · <a href="/en/cookies/" style="color:inherit">Cookie</a></p><p>Website design: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Digital solutions · Italy and international markets</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot-2jso.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot-2jso.onrender.com" defer></script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".nav__lang,.menu__lang");var l=a&&a.getAttribute("hreflang");if(l==="it"||l==="en")document.cookie="lang_pref="+l+";path=/;max-age=31536000;SameSite=Lax"});</script>
+</body>
+</html>
