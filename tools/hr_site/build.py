@@ -202,7 +202,6 @@ def home():
     body = f'''
 <section class="hero" aria-labelledby="h-hero">
   <div class="wrap">
-    <a class="eyebrow" href="/paghe/"><span class="dot" aria-hidden="true"></span>Nuovo: F24, UniEmens e CU in formato ufficiale</a>
     <div class="hero__top">
       <h1 class="h-xl" id="h-hero">Ferie, presenze e buste paga. <em>Finalmente in ordine.</em></h1>
       <div>
@@ -221,7 +220,7 @@ def home():
 
 <section class="sec" aria-labelledby="h-bento">
   <div class="wrap">
-    <div class="sh"><span class="kick">Il prodotto</span><h2 id="h-bento">Tutto quello che oggi sta in tre fogli Excel e una chat.</h2>
+    <div class="sh"><h2 id="h-bento">Persone, assenze e cedolini, collegati tra loro.</h2>
       <p>Persone, assenze e cedolini restano collegati. Cambi un dato una volta e lo ritrovi ovunque, dal calendario al file per l'INPS.</p></div>
     <div class="bento">
       <article class="card c-4"><div class="card__t"><h3>Ogni numero del cedolino ha un perché</h3><p>Lordo, contributi, imponibile, detrazioni e IRPEF: vedi ogni passaggio, non solo il netto.</p></div><div class="card__v">{slip_breakdown()}</div></article>
@@ -238,7 +237,7 @@ def home():
 
 <section class="sec sec--soft" aria-labelledby="h-month">
   <div class="wrap">
-    <div class="sh"><span class="kick">Un mese con TiTech HR</span><h2 id="h-month">La chiusura del mese smette di essere un'emergenza.</h2>
+    <div class="sh"><h2 id="h-month">Come va un mese con TiTech HR.</h2>
       <p>Ogni passaggio parte dai dati del precedente. Nessuno ricopia niente.</p></div>
     <ol class="tl">
       <li><b>Durante il mese</b><h3>Ferie e presenze</h3><p>Le richieste approvate entrano nel calendario e nel cedolino.</p></li>
@@ -252,7 +251,7 @@ def home():
 
 <section class="sec" aria-labelledby="h-aud">
   <div class="wrap">
-    <div class="sh"><span class="kick">Per chi</span><h2 id="h-aud">Un solo strumento, tre persone più tranquille.</h2></div>
+    <div class="sh"><h2 id="h-aud">Chi lo usa, e per fare cosa.</h2></div>
     <div class="aud">
       <article><span class="who-ic">{ico("building")}</span><h3>Chi guida l'azienda</h3><p>Sai sempre chi c'è, chi è in ferie e quanto costa il personale.</p>
         <ul><li>{CHECK}Costo del personale per mese e per persona</li><li>{CHECK}Approvazioni in un tocco</li><li>{CHECK}Niente fogli che girano per email</li></ul>
@@ -269,7 +268,7 @@ def home():
 
 <section class="sec sec--dk dk" aria-labelledby="h-paghe">
   <div class="wrap">
-    <div class="sh"><span class="kick">Paghe</span><h2 id="h-paghe">Il consulente riceve file pronti, non fogli da ricopiare.</h2>
+    <div class="sh"><h2 id="h-paghe">Cosa riceve il consulente del lavoro.</h2>
       <p>Dai cedolini confermati TiTech HR prepara i file nei formati ufficiali. Il consulente li controlla con i programmi dell'Agenzia delle Entrate e dell'INPS, li firma e li invia.</p></div>
     {filings_table()}
     <p class="note-dk">Gli stati sono quelli reali di oggi. Li aggiorniamo quando i file passano i controlli ufficiali con i dati dei primi clienti.</p>
@@ -279,7 +278,7 @@ def home():
 
 <section class="sec" aria-labelledby="h-sic">
   <div class="wrap">
-    <div class="sh"><span class="kick">Sicurezza</span><h2 id="h-sic">Dati dei dipendenti, trattati come tali.</h2></div>
+    <div class="sh"><h2 id="h-sic">Dove stanno i dati, e chi li vede.</h2></div>
     <div class="sg">
       <div>{ico("pin")}<div><h3>Server nell'Unione europea</h3><p>Data center a Stoccolma, su Amazon Web Services.</p></div></div>
       <div>{ico("history")}<div><h3>Copie di sicurezza ogni giorno</h3><p>Backup cifrati, con una prova di ripristino già eseguita.</p></div></div>
@@ -292,9 +291,9 @@ def home():
 
 <section class="sec sec--soft" aria-labelledby="h-prz">
   <div class="wrap">
-    <div class="sh"><span class="kick">Prezzi</span><h2 id="h-prz">Paghi solo le persone attive.</h2><p>Due piani, un avvio una tantum. Prezzi IVA esclusa.</p></div>
+    <div class="sh"><h2 id="h-prz">Quanto costa</h2><p>Un prezzo per dipendente attivo al mese, più un costo di avvio. Prezzi IVA esclusa.</p></div>
     {plans()}
-    <p style="margin-top:24px"><a class="lnk" href="/prezzi/">Confronta i piani e calcola il costo {ico("arrow")}</a></p>
+    <p style="margin-top:24px"><a class="lnk" href="/prezzi/">Calcola il costo per la tua azienda e confronta i piani {ico("arrow")}</a></p>
   </div>
 </section>
 
@@ -311,27 +310,37 @@ def home():
 
 
 def plans(full=False):
-    a = ["Anagrafica e contratti dei dipendenti", "Ferie, permessi e presenze", "Spazio personale per ogni dipendente", "Note spese, selezione e valutazioni"]
-    b = ["Tutto il piano Persone", "Cedolini italiani calcolati ogni mese", "Libro Unico, F24, UniEmens e CU in formato ufficiale", "Costo del personale per mese e per dipendente"]
-    return f'''<div class="plans">
-  <article class="plan" aria-labelledby="pl-1">
-    <div class="plan__h"><h3 id="pl-1">Persone</h3></div>
-    <p class="plan__d">Per gestire dipendenti e assenze senza fogli Excel.</p>
-    <p class="plan__p"><strong class="num">3,50 €</strong><span>per dipendente al mese</span></p>
-    <p class="plan__m">Minimo 30 € al mese</p>
-    <a class="btn btn--line" href="mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone">Chiedi il piano Persone</a>
-    {ticks(a)}
-  </article>
-  <article class="plan plan--hi" aria-labelledby="pl-2">
-    <div class="plan__h"><h3 id="pl-2">Persone + Paghe</h3><span class="pill pill--info pill--plain">Il più completo</span></div>
-    <p class="plan__d">Per arrivare dal calendario al cedolino e ai file del consulente.</p>
-    <p class="plan__p"><strong class="num">9 €</strong><span>per dipendente al mese</span></p>
-    <p class="plan__m">Minimo 80 € al mese</p>
-    <a class="btn" href="mailto:info@titechdigital.it?subject=TiTech%20HR%20-%20piano%20Persone%20%2B%20Paghe">Chiedi il piano Persone + Paghe</a>
-    {ticks(b)}
-  </article>
+    def col(pid, name, desc, price, examples, cta_cls, subject, list_title, items):
+        ex = "".join(f'<div><dt>{a}</dt><dd class="num">{b}</dd></div>' for a, b in examples)
+        li = "".join(f"<li>{CHECK}<span>{t}</span></li>" for t in items)
+        return f'''<article class="pt__col" aria-labelledby="{pid}">
+    <h3 id="{pid}">{name}</h3>
+    <p class="pt__for">{desc}</p>
+    <p class="pt__price"><strong class="num">{price}</strong><span>a dipendente attivo,<br>al mese</span></p>
+    <p class="pt__lt" style="margin-top:22px">Quanto paghi al mese</p><dl class="pt__ex" style="margin-top:8px">{ex}</dl>
+    <a class="btn {cta_cls}" href="mailto:info@titechdigital.it?subject={subject}">Richiedi una demo</a>
+    <p class="pt__lt">{list_title}</p>
+    <ul class="pt__list">{li}</ul>
+  </article>'''
+    a = col("pl-1", "Persone", "Dati del personale, ferie e presenze. Le buste paga restano al tuo consulente, come oggi.", "3,50 €",
+            [("Fino a 8 dipendenti", "30 €, il minimo"), ("15 dipendenti", "52,50 €"), ("40 dipendenti", "140 €")],
+            "btn--line", "TiTech%20HR%20-%20piano%20Persone", "Cosa comprende",
+            ["Anagrafica, contratti e documenti di ogni dipendente", "Ferie, ROL, malattia, congedi e Legge 104, con i saldi che si aggiornano da soli",
+             "Festività nazionali dal 2026 al 2028 già caricate", "Ogni dipendente chiede ferie e scarica i documenti dal telefono", "Note spese, selezione del personale e valutazioni"])
+    b = col("pl-2", "Persone + Paghe", "Le presenze del mese diventano cedolini e file per il consulente, senza ricopiare niente.", "9 €",
+            [("Fino a 8 dipendenti", "80 €, il minimo"), ("15 dipendenti", "135 €"), ("40 dipendenti", "360 €")],
+            "", "TiTech%20HR%20-%20piano%20Persone%20%2B%20Paghe", "Tutto Persone, più",
+            ["Cedolino 2026: IRPEF, INPS, taglio del cuneo fiscale, TFR, tredicesima e quattordicesima", "Straordinari, trasferte, malattia e maternità calcolati dalle presenze",
+             "Libro Unico, F24, UniEmens e CU da consegnare al consulente", "Costo del personale per mese e per dipendente"])
+    return f'''<div class="pt">
+  {a}
+  {b}
+  <div class="pt__setup">
+    <div><h3>Avvio</h3><p class="pt__price pt__price--s"><strong class="num">450 €</strong><span>una volta sola, con qualsiasi piano</span></p></div>
+    <ul><li>Impostiamo azienda, sedi e contratto collettivo</li><li>Importiamo i dipendenti dal tuo Excel o dal programma che usi</li><li>Un'ora di formazione con chi gestisce il personale</li></ul>
+  </div>
 </div>
-<div class="addon"><div><strong>Avvio, una tantum</strong><p>Configurazione, importazione dei dati e formazione, per qualsiasi piano.</p></div><div class="amt num">450 €</div></div>'''
+<p class="fine">Prezzi IVA esclusa. Contiamo i dipendenti attivi in ogni mese.</p>'''
 
 
 # ---------------------------------------------------------------- funzioni
@@ -341,27 +350,27 @@ def funzioni():
     body = f'''
 <section class="ph"><div class="wrap">
   <p class="crumb"><a href="/">TiTech HR</a> / Funzioni</p>
-  <h1 class="h-xl">Tutto il lavoro sulle persone, in un posto solo.</h1>
+  <h1 class="h-xl">Dall'assunzione al cedolino.</h1>
   <p class="lead">Dall'assunzione al cedolino: anagrafica, assenze, spazio del dipendente, note spese, selezione e valutazioni.</p>
   <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/prezzi/">Vedi i prezzi</a></div>
 </div></section>
 <section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap rows">
-  <div class="row" id="dipendenti"><div><span class="kick">Dipendenti</span><h2>Un'anagrafica che serve davvero.</h2>
+  <div class="row" id="dipendenti"><div><h2>Anagrafica e contratti.</h2>
     <p>Dati personali, contratto, mensilità, qualifica e documenti. Tutto quello che serve anche al cedolino, inserito una volta sola.</p>
     {ticks(["Contratto a tempo indeterminato o determinato, part-time orizzontale, verticale o misto", "12, 13 o 14 mensilità", "Importazione iniziale dal tuo foglio Excel", "Storico di ogni cambio"])}</div>
     <div class="vis"><div class="mini"><div class="mini__h"><span>Dipendenti</span><small>5 attivi</small></div>{dip}</div></div></div>
 
-  <div class="row row--flip" id="ferie"><div><span class="kick">Ferie e presenze</span><h2>Richieste, approvazioni e calendario, senza rincorrere nessuno.</h2>
+  <div class="row row--flip" id="ferie"><div><h2>Ferie, permessi e presenze.</h2>
     <p>Il dipendente chiede dal telefono, il responsabile approva con un tocco, il calendario e i saldi si aggiornano da soli.</p>
     {ticks(["Ferie, permessi ROL, malattia, congedi, Legge 104, infortunio", "Festività nazionali 2026–2028 già caricate", "Saldi di ferie e permessi sempre aggiornati", "Le assenze approvate entrano nel cedolino del mese"])}</div>
     <div class="vis">{cal_aug()}</div></div>
 
-  <div class="row" id="spazio"><div><span class="kick">Spazio del dipendente</span><h2>Ognuno ha il suo, anche dal telefono.</h2>
+  <div class="row" id="spazio"><div><h2>Lo spazio del dipendente.</h2>
     <p>Cedolini, saldo delle ferie, richieste e note spese. Nessuno vede i dati degli altri: l'abbiamo verificato con prove di accesso da dipendente.</p>
     {ticks(["Cedolino in PDF sempre disponibile", "Richieste di ferie e permessi con il saldo", "Note spese con la foto della ricevuta", "In italiano o in albanese"])}</div>
     <div class="vis">{phone()}</div></div>
 
-  <div class="row row--flip" id="note-spese"><div><span class="kick">Note spese e anticipi</span><h2>Dalla ricevuta al rimborso in busta.</h2>
+  <div class="row row--flip" id="note-spese"><div><h2>Note spese e anticipi.</h2>
     <p>Il dipendente carica la spesa, il responsabile la approva, il rimborso finisce nel cedolino del mese.</p>
     {ticks(["Richiesta con allegato", "Approvazione del responsabile", "Anticipi e loro recupero", "Storico per dipendente"])}</div>
     <div class="vis"><div class="mini"><div class="mini__h"><span>Note spese</span><small>Dicembre 2026</small></div>
@@ -369,7 +378,7 @@ def funzioni():
       <div class="mini__row">{who(3)}<span class="num r">42,00 €</span><span class="pill pill--ok">Approvata</span></div>
       <div class="mini__row">{who(1)}<span class="num r">18,50 €</span><span class="pill pill--ok">Rimborsata</span></div></div></div></div>
 
-  <div class="row" id="selezione"><div><span class="kick">Selezione del personale</span><h2>Le candidature in fila, non nella casella di posta.</h2>
+  <div class="row" id="selezione"><div><h2>Selezione del personale.</h2>
     <p>Pubblichi l'annuncio, raccogli le candidature e segui i colloqui in un unico elenco.</p>
     {ticks(["Annunci per posizione", "Candidature con curriculum", "Colloqui e valutazioni", "Dall'offerta all'anagrafica del nuovo dipendente"])}</div>
     <div class="vis" role="img" aria-label="Esempio di selezione per un magazziniere: candidature, colloqui e offerta"><div class="pipe" aria-hidden="true">
@@ -377,7 +386,7 @@ def funzioni():
       <div><h4>Colloquio <span>2</span></h4><div class="cd"><span class="av av--2">PB</span>Paolo B.</div><div class="cd"><span class="av av--4">EM</span>Elira M.</div></div>
       <div><h4>Offerta <span>1</span></h4><div class="cd"><span class="av av--1">SN</span>Simone N.</div></div></div></div></div>
 
-  <div class="row row--flip" id="valutazioni"><div><span class="kick">Valutazioni e obiettivi</span><h2>Obiettivi chiari, valutazioni senza carta.</h2>
+  <div class="row row--flip" id="valutazioni"><div><h2>Valutazioni e obiettivi.</h2>
     <p>Imposti gli obiettivi per persona e chiudi i cicli di valutazione con lo storico di ogni anno.</p>
     {ticks(["Cicli di valutazione", "Obiettivi per dipendente", "Commenti del responsabile", "Storico negli anni"])}</div>
     <div class="vis"><div class="mini"><div class="mini__h"><span>Obiettivi 2026 · Luca Moretti</span><small>Magazzino</small></div>
@@ -412,22 +421,22 @@ def paghe():
   <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/consulenti/">Sei un consulente?</a></div>
 </div></section>
 <section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap rows">
-  <div class="row" id="cedolino"><div><span class="kick">Cedolino</span><h2>Dal lordo al netto, senza scatole nere.</h2>
+  <div class="row" id="cedolino"><div><h2>Il cedolino, voce per voce.</h2>
     <p>Imposti il contratto una volta. Ogni mese TiTech HR calcola contributi, IRPEF e netto, con tutto quello che è successo nel mese.</p>
     {ticks(["Detrazioni per lavoro dipendente, taglio del cuneo fiscale, trattamento integrativo", "Tredicesima, quattordicesima, conguaglio di dicembre, TFR", "Straordinari, trasferte, malattia, maternità e infortunio", "Addizionali regionali e comunali, acconto comunale", "Stampa del cedolino in PDF"])}</div>
     <div class="vis">{slip_breakdown()}</div></div>
-  <div class="row row--flip" id="contratti"><div><span class="kick">Contratti collettivi</span><h2>Le regole del tuo contratto, non regole generiche.</h2>
+  <div class="row row--flip" id="contratti"><div><h2>Contratti collettivi.</h2>
     <p>Divisore orario, maggiorazioni degli straordinari e integrazioni di malattia e infortunio cambiano da contratto a contratto. Li impostiamo per ogni cliente.</p></div>
     <div class="vis">{prof}</div></div>
 </div></section>
 <section class="sec sec--dk dk" id="prospetti" aria-labelledby="h-pr"><div class="wrap">
-  <div class="sh"><span class="kick">Prospetti</span><h2 id="h-pr">LUL, F24, UniEmens e CU, nei formati ufficiali.</h2>
+  <div class="sh"><h2 id="h-pr">LUL, F24, UniEmens e CU, nei formati ufficiali.</h2>
     <p>I file partono dai cedolini confermati. Il consulente del lavoro li controlla con i programmi ufficiali, li firma e li invia: TiTech HR non invia niente al suo posto.</p></div>
   {filings_table()}
   <p class="note-dk">Il file UniEmens passa il controllo contro lo schema ufficiale dell'INPS. F24 e CU rispettano il tracciato a record fissi; il controllo finale si fa con il Desktop Telematico.</p>
 </div></section>
 <section class="sec" aria-labelledby="h-src"><div class="wrap">
-  <div class="sh"><span class="kick">Fonti</span><h2 id="h-src">Calcolato su documenti ufficiali.</h2><p>Le regole vengono dai documenti dell'Agenzia delle Entrate, dell'INPS e dei contratti collettivi, letti alla fonte.</p></div>
+  <div class="sh"><h2 id="h-src">Le fonti dei calcoli.</h2><p>Le regole vengono dai documenti dell'Agenzia delle Entrate, dell'INPS e dei contratti collettivi, letti alla fonte.</p></div>
   <ul class="src">{srcs}</ul>
   <p class="fine">I parametri fiscali vanno verificati dal consulente del lavoro prima di emettere cedolini veri.</p>
 </div></section>
@@ -508,8 +517,8 @@ def prezzi():
     body = f'''
 <section class="ph"><div class="wrap">
   <p class="crumb"><a href="/">TiTech HR</a> / Prezzi</p>
-  <h1 class="h-xl">Prezzi chiari, per dipendente.</h1>
-  <p class="lead">Paghi solo le persone attive del mese. Nessun costo nascosto, prezzi IVA esclusa.</p>
+  <h1 class="h-xl">Quanto costa TiTech HR</h1>
+  <p class="lead">Un prezzo per dipendente attivo al mese, più un costo di avvio una volta sola. Prezzi IVA esclusa.</p>
 </div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">
   {plans()}
@@ -521,7 +530,7 @@ def prezzi():
       <div><span>Persone + Paghe</span><strong class="num" id="out-b">180 €</strong><em>al mese, IVA esclusa</em></div>
     </div>
   </div>
-  <p class="fine">Più l'avvio una tantum di 450 €.</p>
+  <p class="fine">A questi importi si aggiunge l'avvio di 450 €, una volta sola.</p>
 </div></section>
 <section class="sec sec--soft" aria-labelledby="h-cmp"><div class="wrap">
   <div class="sh"><h2 id="h-cmp">Confronta i piani</h2></div>
@@ -543,8 +552,8 @@ def sicurezza():
     body = f'''
 <section class="ph"><div class="wrap">
   <p class="crumb"><a href="/">TiTech HR</a> / Sicurezza</p>
-  <h1 class="h-xl">Dati dei dipendenti, trattati come tali.</h1>
-  <p class="lead">Buste paga, salute e dati personali sono informazioni delicate. Ecco come le proteggiamo, senza giri di parole.</p>
+  <h1 class="h-xl">Sicurezza e privacy</h1>
+  <p class="lead">Buste paga, assenze per malattia e dati personali sono informazioni delicate. Qui trovi dove stanno, chi può vederle e come le proteggiamo.</p>
 </div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">
   <div class="sg sg--3">

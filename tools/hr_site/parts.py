@@ -169,7 +169,7 @@ def sheet():
 </dialog>'''
 
 
-def closing(title="Vediamolo sui tuoi dipendenti.", text="Raccontaci quante persone hai, che contratto applichi e chi fa oggi le buste paga. In 20 minuti ti mostriamo come cambierebbe il tuo mese."):
+def closing(title="Ti mostriamo TiTech HR in 20 minuti.", text="Dicci quante persone hai, che contratto collettivo applichi e chi fa oggi le buste paga. La demo la facciamo sui tuoi casi, non su dati di esempio."):
     return f'''<section class="end" aria-labelledby="h-end">
   <div class="wrap">
     <h2 id="h-end">{title}</h2>
