@@ -150,7 +150,7 @@ def sheet():
         links = "".join(f'<li><a href="{h}">{t}</a></li>' for _, items in groups for (h, _i, t, _d) in items)
         return f'<details><summary>{title} {ico("chev", "ico chev")}</summary><ul>{links}</ul></details>'
 
-    return f'''<dialog class="sheet" id="sheet" aria-label="Menu">
+    return f'''<dialog class="sheet" id="sheet" aria-label="Menu" tabindex="-1">
   <div class="sheet__top">
     <a class="brand" href="/"><img src="/assets/logo.svg" width="28" height="28" alt=""><span>TiTech HR</span></a>
     <button class="burger" type="button" data-close aria-label="Chiudi il menu">{ico("x")}</button>
@@ -231,7 +231,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/hr.css?v=3">
+<link rel="stylesheet" href="/assets/hr.css?v=4">
 {ld}
 </head>
 <body>
@@ -242,7 +242,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 {body}
 </main>
 {footer()}
-<script src="/assets/hr.js?v=3" defer></script>
+<script src="/assets/hr.js?v=4" defer></script>
 </body>
 </html>
 '''

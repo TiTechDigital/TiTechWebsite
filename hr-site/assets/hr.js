@@ -58,7 +58,7 @@
   var sheet = document.getElementById("sheet");
   var burger = document.querySelector(".hdr .burger");
   if (sheet && burger && typeof sheet.showModal === "function") {
-    burger.addEventListener("click", function () { sheet.showModal(); document.body.classList.add("no-scroll"); });
+    burger.addEventListener("click", function () { sheet.showModal(); sheet.focus({ preventScroll: true }); document.body.classList.add("no-scroll"); });
     sheet.addEventListener("close", function () { document.body.classList.remove("no-scroll"); burger.focus(); });
     sheet.querySelector("[data-close]").addEventListener("click", function () { sheet.close(); });
     sheet.addEventListener("click", function (e) { if (e.target.closest("a")) sheet.close(); });

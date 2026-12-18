@@ -535,3 +535,4 @@ button{font:inherit;color:inherit}
 .lang small{margin:0;font-size:.75rem;color:var(--faint)}
 .lang strong{font-size:.875rem;font-weight:600}
 .lang span{font-size:.8125rem;color:var(--ok);font-weight:500}
+.sheet:focus,.sheet:focus-visible{outline:none}
