@@ -11,6 +11,11 @@
       "statusCode": 308
     },
     {
+      "source": "/hr-site/:path*",
+      "destination": "https://hr.titechdigital.it/:path*",
+      "statusCode": 308
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
