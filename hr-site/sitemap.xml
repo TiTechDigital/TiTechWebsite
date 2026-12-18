@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hr.titechdigital.it/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/en/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/sq/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://hr.titechdigital.it/funzioni/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/en/features/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/sq/funksionet/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://hr.titechdigital.it/paghe/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/en/payroll/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/sq/pagat/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://hr.titechdigital.it/consulenti/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/en/consultants/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/sq/konsulentet/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://hr.titechdigital.it/prezzi/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/en/pricing/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/sq/cmimet/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://hr.titechdigital.it/sicurezza/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/en/security/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://hr.titechdigital.it/sq/siguria/</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

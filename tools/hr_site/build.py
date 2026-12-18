@@ -122,7 +122,7 @@ def cal_aug():
         wd = (5 + d - 1) % 7  # 1 agosto 2026 = sabato (indice 5, lunedì = 0)
         cls = "fe" if d == 15 else "we" if wd >= 5 else "lv" if 3 <= d <= 7 else "pe" if d == 20 else ""
         out.append(f'<span class="{cls}">{d}</span>' if cls else f"<span>{d}</span>")
-    head = "".join(f"<b>{x}</b>" for x in "LMMGVSD")
+    head = "".join(f"<b>{x}</b>" for x in ("Lu", "Ma", "Me", "Gi", "Ve", "Sa", "Do"))
     return f'''<div class="cal__h"><span>Agosto 2026</span><small>Sara Colombo</small></div>
 <div class="cal" role="img" aria-label="Calendario di agosto 2026: ferie dal 3 al 7, Ferragosto il 15, permesso il 20"><div style="display:contents" aria-hidden="true">{head}{"".join(out)}</div></div>
 <div class="legend" aria-hidden="true"><span><i style="background:var(--ink)"></i>Ferie</span><span><i style="background:var(--acc-soft);border:1px solid var(--info)"></i>Permesso</span><span><i style="background:var(--bad-bg);border:1px solid var(--bad)"></i>Festività</span></div>'''
@@ -220,7 +220,7 @@ def home():
 
 <section class="sec" aria-labelledby="h-bento">
   <div class="wrap">
-    <div class="sh"><h2 id="h-bento">Persone, assenze e cedolini, collegati tra loro.</h2>
+    <div class="sh"><h2 id="h-bento">Persone, assenze e cedolini, collegati tra loro</h2>
       <p>Persone, assenze e cedolini restano collegati. Cambi un dato una volta e lo ritrovi ovunque, dal calendario al file per l'INPS.</p></div>
     <div class="bento">
       <article class="card c-4"><div class="card__t"><h3>Ogni numero del cedolino ha un perché</h3><p>Lordo, contributi, imponibile, detrazioni e IRPEF: vedi ogni passaggio, non solo il netto.</p></div><div class="card__v">{slip_breakdown()}</div></article>
@@ -587,12 +587,26 @@ PAGES = {"index.html": home, "funzioni/index.html": funzioni, "paghe/index.html"
 
 
 def main():
-    for rel, fn in PAGES.items():
+    from i18n import translate
+    from parts import PATHS
+
+    def write(rel, html):
         path = os.path.join(ROOT, rel)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
-            f.write(fn())
-    urls = [p for p in ("/", "/funzioni/", "/paghe/", "/consulenti/", "/prezzi/", "/sicurezza/")]
+            f.write(html)
+
+    urls = []
+    for rel, fn in PAGES.items():
+        html = fn()
+        write(rel, html)
+        it_path = "/" + rel[: -len("index.html")] if rel.endswith("index.html") else None
+        if it_path in PATHS:
+            urls.append(it_path)
+            for lang in ("en", "sq"):
+                lp = PATHS[it_path][lang]
+                write(lp.strip("/") + "/index.html", translate(html, lang))
+                urls.append(lp)
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         f.write("".join(f"  <url><loc>{SITE}{u}</loc><lastmod>2026-12-18</lastmod></url>\n" for u in urls))

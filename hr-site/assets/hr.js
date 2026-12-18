@@ -89,11 +89,18 @@
     });
   });
 
+  /* ---- lingua scelta a mano: la ricordiamo, così il reindirizzamento per paese non la sovrascrive ---- */
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-lang]");
+    if (a) document.cookie = "lang_pref=" + a.getAttribute("data-lang") + ";path=/;max-age=31536000;SameSite=Lax";
+  });
+
   /* ---- calcolatore prezzi ---- */
   var range = document.getElementById("emp-range"), num = document.getElementById("emp-n");
   if (range && num) {
     var outA = document.getElementById("out-a"), outB = document.getElementById("out-b");
-    var eur = new Intl.NumberFormat("it-IT", { style: "currency", currency: "EUR", maximumFractionDigits: 2, minimumFractionDigits: 0 });
+    var loc = document.documentElement.lang === "en" ? "en-IE" : "it-IT";
+    var eur = new Intl.NumberFormat(loc, { style: "currency", currency: "EUR", maximumFractionDigits: 2, minimumFractionDigits: 0 });
     var update = function (n) {
       n = Math.max(1, Math.min(5000, Math.round(Number(n) || 1)));
       outA.textContent = eur.format(Math.max(n * 3.5, 30));

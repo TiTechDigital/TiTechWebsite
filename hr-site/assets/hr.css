@@ -536,3 +536,12 @@ button{font:inherit;color:inherit}
 .lang strong{font-size:.875rem;font-weight:600}
 .lang span{font-size:.8125rem;color:var(--ok);font-weight:500}
 .sheet:focus,.sheet:focus-visible{outline:none}
+
+/* selettore lingua */
+.lsw{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:40px;font-size:.875rem}
+.lsw span{color:var(--faint);margin-right:6px}
+.lsw a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);text-decoration:none}
+@media (hover:hover){.lsw a:hover{border-color:var(--line-2);background:var(--soft)}}
+.lsw a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
+.lsw--sheet{margin-top:28px}
+.lsw--sheet a{min-height:40px;padding:0 14px}

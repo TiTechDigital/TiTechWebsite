@@ -11,6 +11,10 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hr.titechdigital.it/">
 <meta property="og:locale" content="it_IT">
+<link rel="alternate" hreflang="it" href="https://hr.titechdigital.it/">
+<link rel="alternate" hreflang="en" href="https://hr.titechdigital.it/en/">
+<link rel="alternate" hreflang="sq" href="https://hr.titechdigital.it/sq/">
+<link rel="alternate" hreflang="x-default" href="https://hr.titechdigital.it/en/">
 <meta property="og:site_name" content="TiTech HR">
 <meta property="og:title" content="TiTech HR: ferie, presenze e buste paga per aziende italiane">
 <meta property="og:description" content="TiTech HR è il software online per gestire dipendenti, ferie, presenze e cedolini italiani, con F24, UniEmens e CU pronti per il consulente. Dati in Europa.">
@@ -20,7 +24,7 @@
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/hr.css?v=4">
+<link rel="stylesheet" href="/assets/hr.css?v=5">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.titechdigital.it/#organization", "name": "TiTech Digital", "url": "https://www.titechdigital.it/", "email": "info@titechdigital.it", "telephone": "+39 350 9205365", "vatID": "IT02829190038", "address": {"@type": "PostalAddress", "addressLocality": "Novara", "addressCountry": "IT"}}, {"@type": "SoftwareApplication", "@id": "https://hr.titechdigital.it/#software", "name": "TiTech HR", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://hr.titechdigital.it/", "inLanguage": ["it-IT", "en", "sq"], "publisher": {"@id": "https://www.titechdigital.it/#organization"}, "offers": [{"@type": "Offer", "name": "Persone", "price": "3.50", "priceCurrency": "EUR", "description": "Per dipendente attivo al mese, IVA esclusa, minimo 30 euro al mese"}, {"@type": "Offer", "name": "Persone + Paghe", "price": "9.00", "priceCurrency": "EUR", "description": "Per dipendente attivo al mese, IVA esclusa, minimo 80 euro al mese"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "TiTech HR sostituisce il consulente del lavoro?", "acceptedAnswer": {"@type": "Answer", "text": "No. Calcola i cedolini e prepara i file di F24, UniEmens e Certificazione Unica. Il consulente del lavoro li controlla, li firma e li invia, come oggi, ma senza ricopiare i dati."}}, {"@type": "Question", "name": "Quali contratti collettivi gestisce?", "acceptedAnswer": {"@type": "Answer", "text": "Oggi ci sono profili pronti per il Terziario Confcommercio e per la Metalmeccanica. Per altri contratti impostiamo il profilo durante l'avvio: chiedici prima se il tuo è già coperto."}}, {"@type": "Question", "name": "Quanto tempo serve per partire?", "acceptedAnswer": {"@type": "Answer", "text": "Di solito una settimana: configuriamo azienda e contratto, importiamo i dipendenti dal tuo Excel e facciamo un'ora di formazione."}}, {"@type": "Question", "name": "Dove sono i dati e chi li vede?", "acceptedAnswer": {"@type": "Answer", "text": "In un data center nell'Unione europea, a Stoccolma, con copie di sicurezza giornaliere cifrate. Ogni dipendente vede solo i propri dati."}}, {"@type": "Question", "name": "Funziona dal telefono?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, dal browser del telefono, senza installare niente: ferie, permessi, cedolini e note spese."}}]}]}</script>
 </head>
 <body>
@@ -62,6 +66,7 @@
       <a class="btn" href="mailto:info@titechdigital.it?subject=Demo%20TiTech%20HR">Richiedi una demo</a>
       <a class="btn btn--line" href="https://cloudhr.titechdigital.it/login">Accedi</a>
     </div>
+    <div class="lsw lsw--sheet"><span>Lingua</span><a href="/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/en/" hreflang="en" lang="en" data-lang="en">English</a><a href="/sq/" hreflang="sq" lang="sq" data-lang="sq">Shqip</a></div>
   </nav>
 </dialog>
 <main id="main">
@@ -133,7 +138,7 @@
 
 <section class="sec" aria-labelledby="h-bento">
   <div class="wrap">
-    <div class="sh"><h2 id="h-bento">Persone, assenze e cedolini, collegati tra loro.</h2>
+    <div class="sh"><h2 id="h-bento">Persone, assenze e cedolini, collegati tra loro</h2>
       <p>Persone, assenze e cedolini restano collegati. Cambi un dato una volta e lo ritrovi ovunque, dal calendario al file per l'INPS.</p></div>
     <div class="bento">
       <article class="card c-4"><div class="card__t"><h3>Ogni numero del cedolino ha un perché</h3><p>Lordo, contributi, imponibile, detrazioni e IRPEF: vedi ogni passaggio, non solo il netto.</p></div><div class="card__v"><div class="mini" role="group" aria-label="Esempio di cedolino spiegato voce per voce">
@@ -271,12 +276,13 @@
       <div><h2>Azienda</h2><ul><li><a href="https://www.titechdigital.it/chi-siamo/">Chi siamo</a></li><li><a href="https://www.titechdigital.it/blog/">Blog</a></li><li><a href="/sicurezza/">Sicurezza</a></li><li><a href="https://www.titechdigital.it/contatti/">Contatti</a></li></ul></div>
       <div><h2>Legale</h2><ul><li><a href="https://www.titechdigital.it/privacy-titechhr/">Privacy</a></li><li><a href="https://www.titechdigital.it/termini-titechhr/">Condizioni d'uso</a></li><li><a href="https://www.titechdigital.it/cookie/">Cookie</a></li><li><a href="mailto:info@titechdigital.it">info@titechdigital.it</a></li></ul></div>
     </div>
+    <div class="lsw"><span>Lingua</span><a href="/" hreflang="it" lang="it" data-lang="it">Italiano</a><a href="/en/" hreflang="en" lang="en" data-lang="en">English</a><a href="/sq/" hreflang="sq" lang="sq" data-lang="sq">Shqip</a></div>
     <div class="ftr__l">
       <span>© 2026 TiTech Digital · Novara · P.IVA 02829190038</span>
       <a href="tel:+393509205365" style="color:inherit">+39 350 920 5365</a>
     </div>
   </div>
 </footer>
-<script src="/assets/hr.js?v=4" defer></script>
+<script src="/assets/hr.js?v=5" defer></script>
 </body>
 </html>

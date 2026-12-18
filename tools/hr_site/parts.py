@@ -6,6 +6,28 @@ DEMO = "mailto:info@titechdigital.it?subject=Demo%20TiTech%20HR"
 WA = "https://wa.me/393509205365?text=Ciao%20TiTech,%20vorrei%20una%20demo%20di%20TiTech%20HR."
 WWW = "https://www.titechdigital.it"
 
+# Indirizzi delle pagine nelle tre lingue (chiave = indirizzo italiano)
+PATHS = {
+    "/": {"en": "/en/", "sq": "/sq/"},
+    "/funzioni/": {"en": "/en/features/", "sq": "/sq/funksionet/"},
+    "/paghe/": {"en": "/en/payroll/", "sq": "/sq/pagat/"},
+    "/consulenti/": {"en": "/en/consultants/", "sq": "/sq/konsulentet/"},
+    "/prezzi/": {"en": "/en/pricing/", "sq": "/sq/cmimet/"},
+    "/sicurezza/": {"en": "/en/security/", "sq": "/sq/siguria/"},
+}
+LANGS = (("it", "Italiano"), ("en", "English"), ("sq", "Shqip"))
+
+
+def lpath(path, lang):
+    if path not in PATHS:
+        path = "/"
+    return path if lang == "it" else PATHS[path][lang]
+
+
+def langs(path, cls):
+    links = "".join(f'<a href="{lpath(path, code)}" hreflang="{code}" lang="{code}" data-lang="{code}">{name}</a>' for code, name in LANGS)
+    return f'<div class="{cls}"><span>Lingua</span>{links}</div>'
+
 ICONS = {
     "check": '<path d="M20 6 9 17l-5-5"/>',
     "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
@@ -111,7 +133,7 @@ def _panel(pid, groups, feature, three=False):
     return f'<div class="mega" id="{pid}" data-panel><div class="wrap {cls}">{cols}{feature}</div></div>'
 
 
-def header(current=""):
+def header(current="", path="/"):
     def cur(name):
         return ' aria-current="page"' if current == name else ""
 
@@ -142,10 +164,10 @@ def header(current=""):
   {panels}
 </header>
 <div class="scrim" aria-hidden="true"></div>
-{sheet()}'''
+{sheet(path)}'''
 
 
-def sheet():
+def sheet(path="/"):
     def acc(title, groups):
         links = "".join(f'<li><a href="{h}">{t}</a></li>' for _, items in groups for (h, _i, t, _d) in items)
         return f'<details><summary>{title} {ico("chev", "ico chev")}</summary><ul>{links}</ul></details>'
@@ -165,6 +187,7 @@ def sheet():
       <a class="btn" href="{DEMO}">Richiedi una demo</a>
       <a class="btn btn--line" href="{APP}">Accedi</a>
     </div>
+    {langs(path, "lsw lsw--sheet")}
   </nav>
 </dialog>'''
 
@@ -182,7 +205,7 @@ def closing(title="Ti mostriamo TiTech HR in 20 minuti.", text="Dicci quante per
 </section>'''
 
 
-def footer():
+def footer(path="/"):
     def col(title, links):
         items = "".join('<li><a href="%s">%s</a></li>' % (h, t) for h, t in links)
         return f'<div><h2>{title}</h2><ul>{items}</ul></div>'
@@ -198,6 +221,7 @@ def footer():
       {col("Azienda", [(WWW + "/chi-siamo/", "Chi siamo"), (WWW + "/blog/", "Blog"), ("/sicurezza/", "Sicurezza"), (WWW + "/contatti/", "Contatti")])}
       {col("Legale", [(WWW + "/privacy-titechhr/", "Privacy"), (WWW + "/termini-titechhr/", "Condizioni d'uso"), (WWW + "/cookie/", "Cookie"), ("mailto:info@titechdigital.it", "info@titechdigital.it")])}
     </div>
+    {langs(path, "lsw")}
     <div class="ftr__l">
       <span>© 2026 TiTech Digital · Novara · P.IVA 02829190038</span>
       <a href="tel:+393509205365" style="color:inherit">+39 350 920 5365</a>
@@ -208,6 +232,11 @@ def footer():
 
 def page(path, title, desc, body, current="", jsonld=""):
     url = SITE + path
+    alts = ""
+    if path in PATHS:
+        alts = "".join(f'<link rel="alternate" hreflang="{c}" href="{SITE}{lpath(path, c)}">\n' for c, _n in LANGS)
+        alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{lpath(path, "en")}">'
+
     ld = f'<script type="application/ld+json">{jsonld}</script>' if jsonld else ""
     return f'''<!doctype html>
 <html lang="it">
@@ -222,6 +251,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="it_IT">
+{alts}
 <meta property="og:site_name" content="TiTech HR">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -231,18 +261,18 @@ def page(path, title, desc, body, current="", jsonld=""):
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/hr.css?v=4">
+<link rel="stylesheet" href="/assets/hr.css?v=5">
 {ld}
 </head>
 <body>
 <a class="skip" href="#main">Vai al contenuto</a>
 {sprite()}
-{header(current)}
+{header(current, path)}
 <main id="main">
 {body}
 </main>
-{footer()}
-<script src="/assets/hr.js?v=4" defer></script>
+{footer(path)}
+<script src="/assets/hr.js?v=5" defer></script>
 </body>
 </html>
 '''

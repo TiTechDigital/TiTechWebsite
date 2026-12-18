@@ -6,17 +6,115 @@
   "trailingSlash": true,
   "headers": [
     {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Cookie, X-Vercel-IP-Country"
+        }
+      ]
+    },
+    {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang_pref",
+          "value": "^en$"
+        }
+      ],
+      "destination": "/en/",
+      "statusCode": 307
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang_pref",
+          "value": "^sq$"
+        }
+      ],
+      "destination": "/sq/",
+      "statusCode": 307
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^AL$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/sq/",
+      "statusCode": 307
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$|AL$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/",
+      "statusCode": 307
     }
   ]
 }
