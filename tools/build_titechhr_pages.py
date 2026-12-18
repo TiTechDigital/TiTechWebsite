@@ -1,7 +1,10 @@
 """TiTech HR on the main site (IT + EN): product page, privacy notice and terms.
 Facts only from the repository and the AWS setup (HR software on the TiTechERP platform, hosting in the EU,
 daily encrypted backups, Italian payroll calculation in testing). A first draft for review by a lawyer: not legal advice.
-Run: python tools/build_titechhr_pages.py   (then build_sitemap.py, build_csp.py)"""
+Run: python tools/build_titechhr_pages.py   (then build_sitemap.py, build_csp.py)
+
+ATTENZIONE (18/12/2026): le pagine pubblicate sono state aggiornate dopo questo file (prezzi, file per il consulente, lingue,
+collegamento a hr.titechdigital.it e al modulo contatti). Prima di rilanciarlo riporta qui quelle modifiche, o le perdi."""
 import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

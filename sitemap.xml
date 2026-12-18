@@ -1993,4 +1993,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/ai-built-apps-security-risks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/app-create-con-ai-rischi-sicurezza/"/>
   </url>
+  <url>
+    <loc>https://www.titechdigital.it/prodotti/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/prodotti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/prodotti/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/products/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/prodotti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/prodotti/"/>
+  </url>
 </urlset>

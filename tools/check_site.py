@@ -282,7 +282,7 @@ def audit_page(p):
         if href.startswith(('mailto:', 'tel:', '//')):
             continue
         if href.startswith('http'):
-            if href.startswith(SITE) and not os.path.exists(os.path.join(ROOT, file_for(href))):
+            if href.startswith(SITE) and not os.path.exists(os.path.join(ROOT, file_for(href.split('?', 1)[0].split('#', 1)[0]))):
                 problems.append('dead absolute link: %s' % href)
             continue
         if href.startswith('#'):
@@ -294,6 +294,7 @@ def audit_page(p):
                 problems.append('relative link (inner pages use absolute): %s' % href)
             continue
         path, _, anchor = href.partition('#')
+        path = path.split('?', 1)[0]  # query strings (e.g. /contatti/?per=hr) point to the same page
         target = file_for(SITE + path)
         if not os.path.exists(os.path.join(ROOT, target)):
             problems.append('dead link: %s' % href)
