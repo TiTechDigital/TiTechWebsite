@@ -545,3 +545,65 @@ button{font:inherit;color:inherit}
 .lsw a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
 .lsw--sheet{margin-top:28px}
 .lsw--sheet a{min-height:40px;padding:0 14px}
+
+/* ---------- pagine delle funzioni ---------- */
+.h-m{font-size:clamp(1.5rem,1.1rem + 1.2vw,2rem);letter-spacing:-.03em;line-height:1.15;margin-bottom:24px}
+.fv{padding-bottom:clamp(8px,2vw,24px)}
+.vis--big{padding:clamp(16px,3vw,40px)}
+.vis--big>.mini,.vis--big>[role=img],.vis--big>.duo,.vis--big>.app,.vis--big>.phone{max-width:760px;margin-inline:auto}
+.duo{display:grid;gap:16px;align-items:start}
+@media (min-width:860px){.duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}}
+.duo>div:first-child{background:#fff;border:1px solid var(--line);border-radius:var(--r-m);padding:16px}
+.app--flat{min-height:0;grid-template-columns:1fr!important;box-shadow:var(--sh-2)}
+.ico--s{width:13px;height:13px;display:inline-block;vertical-align:-2px}
+/* elenco "cosa fa": scheda tecnica a due colonne */
+.spec{display:grid;gap:8px}
+@media (min-width:960px){.spec{grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:64px}}
+.spec__l{margin:0;border-top:1px solid var(--line)}
+.spec__l>div{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media (min-width:700px){.spec__l>div{grid-template-columns:220px minmax(0,1fr);gap:24px}}
+.spec__l dt{font-weight:600;color:var(--ink)}
+.spec__l dd{margin:0;color:var(--muted)}
+/* indice di pagine */
+.ix{list-style:none;display:grid;border-top:1px solid var(--line)}
+@media (min-width:760px){.ix{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+@media (min-width:1080px){.ix{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.ix li{border-bottom:1px solid var(--line)}
+.ix a{display:flex;flex-direction:column;gap:2px;padding:18px 28px 18px 0;text-decoration:none;position:relative}
+.ix a::after{content:"→";position:absolute;right:4px;top:18px;color:var(--faint);transition:transform .15s}
+.ix strong{color:var(--ink);font-weight:600}
+.ix span{color:var(--muted);font-size:.9375rem}
+@media (hover:hover){.ix a:hover strong{text-decoration:underline}.ix a:hover::after{transform:translateX(3px);color:var(--ink)}}
+/* tabella del processo (consulenti) */
+.pr-wrap{border:1px solid var(--line-2);border-radius:var(--r-m);overflow:hidden;background:#fff}
+.pr{width:100%;border-collapse:collapse;font-size:.9688rem}
+.pr th,.pr td{padding:16px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.pr thead th{font-size:.8125rem;font-weight:600;color:var(--faint);background:var(--soft)}
+.pr tbody th{font-weight:600;color:var(--ink);white-space:nowrap}
+.pr tbody tr:last-child th,.pr tbody tr:last-child td{border-bottom:0}
+.pr td:nth-child(2){color:var(--ink-2);white-space:nowrap}
+.pr td:last-child{color:var(--ink);font-weight:500}
+@media (max-width:760px){
+  .pr thead{display:none}
+  .pr,.pr tbody,.pr tr,.pr th,.pr td{display:block}
+  .pr tr{padding:16px;border-bottom:1px solid var(--line)}
+  .pr tbody tr:last-child{border-bottom:0}
+  .pr th,.pr td{padding:0;border:0!important;white-space:normal}
+  .pr tbody th{font-size:.8125rem;color:var(--acc)}
+  .pr td:nth-child(2){font-weight:600;color:var(--ink);margin-top:2px}
+  .pr td:nth-child(3){color:var(--muted);margin-top:4px}
+  .pr td:last-child{margin-top:8px;font-size:.875rem}
+  .pr td:last-child::before{content:"→ ";color:var(--faint)}
+}
+/* selezione: su telefono una colonna per fase */
+.pipe h4{gap:8px}
+.pipe .cd span:last-child{min-width:0}
+@media (max-width:760px){
+  .pipe{grid-template-columns:1fr}
+  .pipe>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+  .pipe h4{width:100%;margin-bottom:2px}
+  .pipe .cd{margin:0!important;white-space:nowrap}
+}
+/* "chi lo usa": colonne semplici, senza riquadri e icone */
+.aud article{border:0;border-top:2px solid var(--ink);border-radius:0;padding:22px 0 0;background:transparent}
+@media (min-width:900px){.aud{gap:40px}}

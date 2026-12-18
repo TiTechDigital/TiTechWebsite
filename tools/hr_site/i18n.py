@@ -9,8 +9,15 @@ import re
 from i18n_table import ROWS, HREFS
 from parts import PATHS, SITE, WWW
 
+from features import FEATURES, VIS_ROWS
+
 TABLE = {"en": {}, "sq": {}}
-for it, en, sq in ROWS:
+_rows = list(ROWS) + list(VIS_ROWS)
+for _f in FEATURES:
+    _rows += [_f[k] for k in ("name", "line", "title", "h1", "lead")]
+    for _a, _b in _f["specs"] + _f["faqs"]:
+        _rows += [_a, _b]
+for it, en, sq in _rows:
     TABLE["en"][it] = en
     TABLE["sq"][it] = sq
 

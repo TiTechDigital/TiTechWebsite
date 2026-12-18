@@ -229,7 +229,7 @@ def home():
         <div class="card__v"><div class="hol"><div><b>Ferragosto</b><span>15 agosto</span></div><div><b>Ognissanti</b><span>1 novembre</span></div><div><b>Immacolata</b><span>8 dicembre</span></div><div><b>Natale</b><span>25 dicembre</span></div></div></div></article>
       <article class="card c-2"><div class="card__t"><h3>Italiano, inglese e albanese</h3><p>Ognuno usa TiTech HR nella sua lingua, sugli stessi dati.</p></div>
         <div class="card__v"><div class="lang"><div lang="it"><small>Italiano</small><strong>Richiesta ferie</strong><span>Approvata</span></div><div lang="en"><small>English</small><strong>Leave request</strong><span>Approved</span></div><div lang="sq"><small>Shqip</small><strong>Kërkesë për pushime</strong><span>Miratuar</span></div></div></div></article>
-      <article class="card c-2"><div class="card__t"><h3>Note spese con la ricevuta</h3><p>Foto della ricevuta, approvazione e rimborso nel cedolino.</p></div>
+      <article class="card c-2"><div class="card__t"><h3>Note spese con la ricevuta</h3><p>Foto della ricevuta, approvazione del responsabile, rimborso dall'amministrazione.</p></div>
         <div class="card__v"><div class="mini"><div class="mini__row"><span>Trasferta Torino</span><span class="pill pill--warn">In attesa</span></div><div class="mini__row"><span>Pranzo con cliente</span><span class="pill pill--ok">Rimborsata</span></div><div class="mini__row"><span>Parcheggio Malpensa</span><span class="pill pill--ok">Rimborsata</span></div></div></div></article>
     </div>
   </div>
@@ -241,7 +241,7 @@ def home():
       <p>Ogni passaggio parte dai dati del precedente. Nessuno ricopia niente.</p></div>
     <ol class="tl">
       <li><b>Durante il mese</b><h3>Ferie e presenze</h3><p>Le richieste approvate entrano nel calendario e nel cedolino.</p></li>
-      <li><b>Alla chiusura</b><h3>Cedolini calcolati</h3><p>Con assenze, straordinari, trasferte e note spese del mese.</p></li>
+      <li><b>Alla chiusura</b><h3>Cedolini calcolati</h3><p>Con assenze, straordinari e trasferte del mese.</p></li>
       <li><b>Lo stesso giorno</b><h3>Ogni dipendente ha il suo</h3><p>Il cedolino in PDF arriva nello spazio personale.</p></li>
       <li><b>Entro il 16</b><h3>F24 pronto</h3><p>Ritenute e contributi da versare, nel tracciato telematico.</p></li>
       <li><b>Entro fine mese</b><h3>UniEmens pronto</h3><p>Il file per l'INPS, verificato contro lo schema ufficiale.</p></li>
@@ -253,15 +253,15 @@ def home():
   <div class="wrap">
     <div class="sh"><h2 id="h-aud">Chi lo usa, e per fare cosa</h2></div>
     <div class="aud">
-      <article><span class="who-ic">{ico("building")}</span><h3>Chi guida l'azienda</h3><p>Sai sempre chi c'è, chi è in ferie e quanto costa il personale.</p>
+      <article><h3>Chi guida l'azienda</h3><p>Sai sempre chi c'è, chi è in ferie e quanto costa il personale.</p>
         <ul><li>{CHECK}Costo del personale per mese e per persona</li><li>{CHECK}Approvazioni in un tocco</li><li>{CHECK}Niente fogli che girano per email</li></ul>
         <a class="lnk" href="/funzioni/">Le funzioni {ico("arrow")}</a></article>
-      <article><span class="who-ic">{ico("brief")}</span><h3>Il consulente del lavoro</h3><p>Riceve cedolini calcolati e file nei formati ufficiali, da controllare e inviare.</p>
+      <article><h3>Il consulente del lavoro</h3><p>Riceve cedolini calcolati e file nei formati ufficiali, da controllare e inviare.</p>
         <ul><li>{CHECK}LUL, F24, UniEmens e CU già compilati</li><li>{CHECK}Meno dati da ricopiare per ogni cliente</li><li>{CHECK}Ogni calcolo è spiegato voce per voce</li></ul>
         <a class="lnk" href="/consulenti/">Per i consulenti {ico("arrow")}</a></article>
-      <article><span class="who-ic">{ico("user")}</span><h3>Chi lavora con te</h3><p>Ha il suo spazio: cedolini, ferie residue e richieste, anche dal telefono.</p>
+      <article><h3>Chi lavora con te</h3><p>Ha il suo spazio: cedolini, ferie residue e richieste, anche dal telefono.</p>
         <ul><li>{CHECK}Cedolino in PDF sempre disponibile</li><li>{CHECK}Ferie e permessi senza chiedere a voce</li><li>{CHECK}In italiano, inglese o albanese</li></ul>
-        <a class="lnk" href="/funzioni/#spazio">Lo spazio del dipendente {ico("arrow")}</a></article>
+        <a class="lnk" href="/funzioni/spazio-dipendente/">Lo spazio del dipendente {ico("arrow")}</a></article>
     </div>
   </div>
 </section>
@@ -338,56 +338,120 @@ def plans(full=False):
 <p class="fine">Prezzi IVA esclusa. Si contano i dipendenti attivi in ogni mese.</p>'''
 
 
-# ---------------------------------------------------------------- funzioni
+# ---------------------------------------------------------------- funzioni: illustrazioni
+from features import FEATURES  # noqa: E402
+
+
+def vis_employee():
+    rows = [("Contratto", "Indeterminato · Terziario"), ("Mensilità", "13"), ("Orario", "40 ore a settimana"), ("Assunzione", "15 set 2025"), ("Sede", "Novara")]
+    tr = "".join(f'<div class="mini__row"><span style="color:var(--faint)">{a}</span><span class="num r" style="color:var(--ink)">{b}</span></div>' for a, b in rows)
+    files = "".join(f'<div class="mini__row">{ico("doc")}<span>{n}</span></div>' for n in ("Contratto firmato.pdf", "Documento d'identità.pdf"))
+    return f'''<div class="mini" role="group" aria-label="Scheda dipendente">
+  <div class="mini__h"><span style="display:flex;align-items:center;gap:10px">{who(3)}</span><span class="pill pill--ok">Attivo</span></div>
+  {tr}
+  <div class="mini__row" style="background:var(--soft);font-weight:600;color:var(--ink)"><span>Allegati</span></div>
+  {files}
+</div>'''
+
+
+def vis_leave():
+    rows = [(0, "Ferie", "3–7 ago"), (1, "Permesso ROL", "20 ago, 14:00–18:00"), (3, "Permesso Legge 104", "12 ago")]
+    tr = "".join(f'<div class="mini__row">{who(i)}<span style="margin-left:auto;text-align:right"><b style="display:block;color:var(--ink);font-weight:600">{t}</b><small style="color:var(--faint)">{p}</small></span></div>' for i, t, p in rows)
+    return f'''<div class="duo"><div>{cal_aug()}</div><div class="mini"><div class="mini__h"><span>Da approvare</span><small>Agosto 2026</small></div>{tr}</div></div>'''
+
+
+def vis_claim():
+    rows = [("Treno andata e ritorno", "31,80 €"), ("Pranzo", "22,60 €"), ("Taxi", "32,00 €")]
+    tr = "".join(f'<div class="mini__row"><span>{a}</span><small style="color:var(--faint)">{ico("doc", "ico ico--s")} ricevuta</small><span class="num r">{b}</span></div>' for a, b in rows)
+    return f'''<div class="mini" role="group" aria-label="Nota spese · Trasferta Torino">
+  <div class="mini__h"><span>Nota spese · Trasferta Torino</span><small>Sara Colombo</small></div>
+  {tr}
+  <div class="mini__row" style="background:var(--soft);font-weight:700;color:var(--ink)"><span>Totale</span><span class="num r">86,40 €</span></div>
+  <div class="mini__row"><span class="pill pill--warn">In attesa di approvazione · Elena Ricci</span></div>
+</div>'''
+
+
+def vis_pipe():
+    cols = [("Candidature", [("GR", 6, "Giulia R."), ("DT", 3, "Davide T."), ("FK", 5, "Fatima K.")]),
+            ("Colloquio", [("PB", 2, "Paolo B."), ("EM", 4, "Elira M.")]), ("Offerta", [("SN", 1, "Simone N.")])]
+    html = "".join(f'<div><h4><span>{t}</span><span class="num">{len(p)}</span></h4>' + "".join(f'<div class="cd"><span class="av av--{c}">{i}</span><span>{n}</span></div>' for i, c, n in p) + "</div>" for t, p in cols)
+    return f'<div role="img" aria-label="Esempio di selezione per un magazziniere: candidature, colloqui e offerta"><div class="pipe" aria-hidden="true">{html}</div></div>'
+
+
+def vis_goals():
+    rows = [("Inventario senza differenze", 80), ("Patentino del muletto", 100), ("Formazione sicurezza", 50)]
+    tr = "".join(f'<div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between;gap:12px"><span>{a}</span><span class="num">{v}%</span></div><div class="prog"><i style="width:{v}%"></i></div></div>' for a, v in rows)
+    return f'<div class="mini"><div class="mini__h"><span>Obiettivi 2026 · Luca Moretti</span><small>Magazzino</small></div>{tr}</div>'
+
+
+def vis_profiles():
+    return '''<div class="mini"><div class="mini__h"><span>Profili dei contratti collettivi</span><small>Impostabili per cliente</small></div>
+      <div class="mini__row"><span><b style="color:var(--ink)">Terziario Confcommercio</b><br><small style="color:var(--faint)">Divisore orario 168 · straordinari 15, 20, 30, 50%</small></span><span class="pill pill--ok">Pronto</span></div>
+      <div class="mini__row"><span><b style="color:var(--ink)">Metalmeccanica</b><br><small style="color:var(--faint)">Divisore orario 173 · straordinari 25%</small></span><span class="pill pill--ok">Pronto</span></div>
+      <div class="mini__row"><span><b style="color:var(--ink)">Il tuo contratto</b><br><small style="color:var(--faint)">Lo impostiamo durante l'avvio</small></span><span class="pill pill--mute">Su richiesta</span></div></div>'''
+
+
+def vis_files():
+    return f'<div class="app app--flat">{panel_file()}</div>'
+
+
+VISUALS = {"employee": vis_employee, "leave": vis_leave, "phone": lambda: phone(), "claim": vis_claim, "pipe": vis_pipe, "goals": vis_goals,
+           "slip": lambda: slip_breakdown(), "files": vis_files, "profiles": vis_profiles}
+SECTION = {"funzioni": ("Funzioni", "/funzioni/"), "paghe": ("Paghe", "/paghe/")}
+
+
+def fpath(f):
+    return f"/{f['section']}/{f['slug'][0]}/"
+
+
+def feature_page(f):
+    it = lambda t: t[0]  # noqa: E731
+    sec_name, sec_path = SECTION[f["section"]]
+    specs = "".join(f"<div><dt>{it(a)}</dt><dd>{it(b)}</dd></div>" for a, b in f["specs"])
+    faqs = [(it(q), it(a)) for q, a in f["faqs"]]
+    others = [g for g in FEATURES if g["key"] != f["key"]]
+    rel = "".join(f'<li><a href="{fpath(g)}"><strong>{it(g["name"])}</strong><span>{it(g["line"])}</span></a></li>' for g in others)
+    body = f'''
+<section class="ph"><div class="wrap">
+  <p class="crumb"><a href="/">TiTech HR</a> / <a href="{sec_path}">{sec_name}</a> / <span aria-current="page">{it(f["name"])}</span></p>
+  <h1 class="h-xl">{it(f["h1"])}</h1>
+  <p class="lead">{it(f["lead"])}</p>
+  <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/prezzi/">Vedi i prezzi</a></div>
+</div></section>
+<section class="fv"><div class="wrap"><div class="vis vis--big">{VISUALS[f["visual"]]()}</div></div></section>
+<section class="sec" aria-labelledby="h-spec"><div class="wrap spec">
+  <h2 class="h-m" id="h-spec">Cosa fa</h2>
+  <dl class="spec__l">{specs}</dl>
+</div></section>
+<section class="sec sec--soft" aria-labelledby="h-fq"><div class="wrap faq">
+  <div><h2 class="h-l" id="h-fq">Domande</h2></div>
+  <div class="faq__l">{faq(faqs)}</div>
+</div></section>
+<section class="sec" aria-labelledby="h-rel"><div class="wrap">
+  <h2 class="h-m" id="h-rel">Altre funzioni</h2>
+  <ul class="ix">{rel}</ul>
+</div></section>
+{closing()}'''
+    return page(fpath(f), it(f["title"]), it(f["lead"]), body, "paghe" if f["section"] == "paghe" else "", ld(ORG, APPLD, faq_ld(faqs)))
+
+
+def index_list(section):
+    return "".join(f'<li><a href="{fpath(g)}"><strong>{g["name"][0]}</strong><span>{g["line"][0]}</span></a></li>' for g in FEATURES if g["section"] == section)
+
+
+# ---------------------------------------------------------------- funzioni (indice)
 def funzioni():
-    dip = "".join(f'<div class="mini__row">{who(i)}<span class="pill pill--{"info" if c == "Determinato" else "mute"} pill--plain">{c}</span></div>'
-                  for i, c in [(0, "Indeterminato"), (2, "Determinato"), (3, "Indeterminato"), (4, "Indeterminato")])
     body = f'''
 <section class="ph"><div class="wrap">
   <p class="crumb"><a href="/">TiTech HR</a> / Funzioni</p>
   <h1 class="h-xl">Dall'assunzione al cedolino.</h1>
   <p class="lead">Dall'assunzione al cedolino: anagrafica, assenze, spazio del dipendente, note spese, selezione e valutazioni.</p>
-  <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/prezzi/">Vedi i prezzi</a></div>
 </div></section>
-<section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap rows">
-  <div class="row" id="dipendenti"><div><h2>Anagrafica e contratti</h2>
-    <p>Dati personali, contratto, mensilità, qualifica e documenti. Tutto quello che serve anche al cedolino, inserito una volta sola.</p>
-    {ticks(["Contratto a tempo indeterminato o determinato, part-time orizzontale, verticale o misto", "12, 13 o 14 mensilità", "Importazione iniziale dal tuo foglio Excel", "Storico di ogni cambio"])}</div>
-    <div class="vis"><div class="mini"><div class="mini__h"><span>Dipendenti</span><small>5 attivi</small></div>{dip}</div></div></div>
-
-  <div class="row row--flip" id="ferie"><div><h2>Ferie, permessi e presenze</h2>
-    <p>Il dipendente chiede dal telefono, il responsabile approva con un tocco, il calendario e i saldi si aggiornano da soli.</p>
-    {ticks(["Ferie, permessi ROL, malattia, congedi, Legge 104, infortunio", "Festività nazionali 2026–2028 già caricate", "Saldi di ferie e permessi sempre aggiornati", "Le assenze approvate entrano nel cedolino del mese"])}</div>
-    <div class="vis">{cal_aug()}</div></div>
-
-  <div class="row" id="spazio"><div><h2>Lo spazio del dipendente</h2>
-    <p>Cedolini, saldo delle ferie, richieste e note spese. Nessuno vede i dati degli altri: l'abbiamo verificato con prove di accesso da dipendente.</p>
-    {ticks(["Cedolino in PDF sempre disponibile", "Richieste di ferie e permessi con il saldo", "Note spese con la foto della ricevuta", "In italiano, inglese o albanese"])}</div>
-    <div class="vis">{phone()}</div></div>
-
-  <div class="row row--flip" id="note-spese"><div><h2>Note spese e anticipi</h2>
-    <p>Il dipendente carica la spesa, il responsabile la approva, il rimborso finisce nel cedolino del mese.</p>
-    {ticks(["Richiesta con allegato", "Approvazione del responsabile", "Anticipi e loro recupero", "Storico per dipendente"])}</div>
-    <div class="vis"><div class="mini"><div class="mini__h"><span>Note spese</span><small>Dicembre 2026</small></div>
-      <div class="mini__row">{who(0)}<span class="num r">86,40 €</span><span class="pill pill--warn">In attesa</span></div>
-      <div class="mini__row">{who(3)}<span class="num r">42,00 €</span><span class="pill pill--ok">Approvata</span></div>
-      <div class="mini__row">{who(1)}<span class="num r">18,50 €</span><span class="pill pill--ok">Rimborsata</span></div></div></div></div>
-
-  <div class="row" id="selezione"><div><h2>Selezione del personale</h2>
-    <p>Pubblichi l'annuncio, raccogli le candidature e segui i colloqui in un unico elenco.</p>
-    {ticks(["Annunci per posizione", "Candidature con curriculum", "Colloqui e valutazioni", "Dall'offerta all'anagrafica del nuovo dipendente"])}</div>
-    <div class="vis" role="img" aria-label="Esempio di selezione per un magazziniere: candidature, colloqui e offerta"><div class="pipe" aria-hidden="true">
-      <div><h4>Candidature <span>3</span></h4><div class="cd"><span class="av av--6">GR</span>Giulia R.</div><div class="cd"><span class="av av--3">DT</span>Davide T.</div><div class="cd"><span class="av av--5">FK</span>Fatima K.</div></div>
-      <div><h4>Colloquio <span>2</span></h4><div class="cd"><span class="av av--2">PB</span>Paolo B.</div><div class="cd"><span class="av av--4">EM</span>Elira M.</div></div>
-      <div><h4>Offerta <span>1</span></h4><div class="cd"><span class="av av--1">SN</span>Simone N.</div></div></div></div></div>
-
-  <div class="row row--flip" id="valutazioni"><div><h2>Valutazioni e obiettivi</h2>
-    <p>Imposti gli obiettivi per persona e chiudi i cicli di valutazione con lo storico di ogni anno.</p>
-    {ticks(["Cicli di valutazione", "Obiettivi per dipendente", "Commenti del responsabile", "Storico negli anni"])}</div>
-    <div class="vis"><div class="mini"><div class="mini__h"><span>Obiettivi 2026 · Luca Moretti</span><small>Magazzino</small></div>
-      <div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Inventario senza differenze</span><span class="num">80%</span></div><div class="prog"><i style="width:80%"></i></div></div>
-      <div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Patentino del muletto</span><span class="num">100%</span></div><div class="prog"><i style="width:100%"></i></div></div>
-      <div class="mini__row" style="display:block"><div style="display:flex;justify-content:space-between"><span>Formazione sicurezza</span><span class="num">50%</span></div><div class="prog"><i style="width:50%"></i></div></div></div></div></div>
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <h2 class="h-m">Persone</h2>
+  <ul class="ix">{index_list("funzioni")}</ul>
+  <h2 class="h-m" style="margin-top:56px">Paghe</h2>
+  <ul class="ix">{index_list("paghe")}</ul>
 </div></section>
 {closing()}'''
     return page("/funzioni/", "Funzioni di TiTech HR: dipendenti, ferie, presenze, note spese",
@@ -395,7 +459,7 @@ def funzioni():
                 ld(ORG, APPLD))
 
 
-# ---------------------------------------------------------------- paghe
+# ---------------------------------------------------------------- paghe (indice)
 def paghe():
     src = [("Circolare Agenzia delle Entrate 4/E del 2025", "Detrazioni per lavoro dipendente e taglio del cuneo fiscale"),
            ("Circolari INPS 94/2009 e 30/2010", "Retribuzione media giornaliera di impiegati e operai per malattia e maternità"),
@@ -404,10 +468,6 @@ def paghe():
            ("Certificazione Unica 2026, Allegato A", "Tracciato dei record del file annuale"),
            ("CCNL Terziario Confcommercio e Metalmeccanica", "Maggiorazioni degli straordinari e integrazioni di malattia e infortunio")]
     srcs = "".join(f"<li><strong>{a}</strong><span>{b}</span></li>" for a, b in src)
-    prof = '''<div class="mini"><div class="mini__h"><span>Profili dei contratti collettivi</span><small>Impostabili per cliente</small></div>
-      <div class="mini__row"><span><b style="color:var(--ink)">Terziario Confcommercio</b><br><small style="color:var(--faint)">Divisore orario 168 · straordinari 15, 20, 30, 50%</small></span><span class="pill pill--ok">Pronto</span></div>
-      <div class="mini__row"><span><b style="color:var(--ink)">Metalmeccanica</b><br><small style="color:var(--faint)">Divisore orario 173 · straordinari 25%</small></span><span class="pill pill--ok">Pronto</span></div>
-      <div class="mini__row"><span><b style="color:var(--ink)">Il tuo contratto</b><br><small style="color:var(--faint)">Lo impostiamo durante l'avvio</small></span><span class="pill pill--mute">Su richiesta</span></div></div>'''
     body = f'''
 <section class="ph"><div class="wrap">
   <p class="crumb"><a href="/">TiTech HR</a> / Paghe</p>
@@ -415,20 +475,13 @@ def paghe():
   <p class="lead">TiTech HR calcola le buste paga con le regole del 2026 e prepara i file ufficiali per il consulente del lavoro. Ogni passaggio è visibile.</p>
   <div class="hero__act"><a class="btn btn--lg" href="{DEMO}">Richiedi una demo</a><a class="btn btn--lg btn--line" href="/consulenti/">Sei un consulente?</a></div>
 </div></section>
-<section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap rows">
-  <div class="row" id="cedolino"><div><h2>Il cedolino, voce per voce</h2>
-    <p>Imposti il contratto una volta. Ogni mese TiTech HR calcola contributi, IRPEF e netto, con tutto quello che è successo nel mese.</p>
-    {ticks(["Detrazioni per lavoro dipendente, taglio del cuneo fiscale, trattamento integrativo", "Tredicesima, quattordicesima, conguaglio di dicembre, TFR", "Straordinari, trasferte, malattia, maternità e infortunio", "Addizionali regionali e comunali, acconto comunale", "Stampa del cedolino in PDF"])}</div>
-    <div class="vis">{slip_breakdown()}</div></div>
-  <div class="row row--flip" id="contratti"><div><h2>Contratti collettivi</h2>
-    <p>Divisore orario, maggiorazioni degli straordinari e integrazioni di malattia e infortunio cambiano da contratto a contratto. Li impostiamo per ogni cliente.</p></div>
-    <div class="vis">{prof}</div></div>
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <ul class="ix">{index_list("paghe")}</ul>
 </div></section>
-<section class="sec sec--dk dk" id="prospetti" aria-labelledby="h-pr"><div class="wrap">
+<section class="sec sec--dk dk" aria-labelledby="h-pr"><div class="wrap">
   <div class="sh"><h2 id="h-pr">LUL, F24, UniEmens e CU, nei formati ufficiali.</h2>
     <p>I file partono dai cedolini confermati. Il consulente del lavoro li controlla con i programmi ufficiali, li firma e li invia: TiTech HR non invia niente al suo posto.</p></div>
   {filings_table()}
-  <p class="note-dk">Il file UniEmens passa il controllo contro lo schema ufficiale dell'INPS. F24 e CU rispettano il tracciato a record fissi; il controllo finale si fa con il Desktop Telematico.</p>
 </div></section>
 <section class="sec" aria-labelledby="h-src"><div class="wrap">
   <div class="sh"><h2 id="h-src">Le fonti dei calcoli</h2><p>Le regole vengono dai documenti dell'Agenzia delle Entrate, dell'INPS e dei contratti collettivi, letti alla fonte.</p></div>
@@ -470,12 +523,16 @@ def consulenti():
   </div>
 </div></section>
 <section class="sec" aria-labelledby="h-c2"><div class="wrap">
-  <div class="sh"><h2 id="h-c2">Come funziona con lo studio.</h2></div>
-  <ol class="steps">
-    <li><h3>Il cliente lavora in TiTech HR</h3><p>Dipendenti, ferie, presenze e note spese durante il mese.</p></li>
-    <li><h3>A fine mese tu controlli</h3><p>Accedi all'azienda del cliente, verifichi i cedolini e li confermi.</p></li>
-    <li><h3>Scarichi e invii</h3><p>LUL, F24 e UniEmens pronti: li controlli con i programmi ufficiali e li invii.</p></li>
-  </ol>
+  <div class="sh"><h2 id="h-c2">Come va il mese con lo studio</h2></div>
+  <div class="pr-wrap"><table class="pr"><caption class="sr-only">Chi fa cosa, e quando</caption>
+    <thead><tr><th scope="col">Quando</th><th scope="col">Chi</th><th scope="col">Cosa succede</th><th scope="col">Cosa esce</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Durante il mese</th><td>Il cliente</td><td>Approva ferie, permessi, straordinari e note spese</td><td>Presenze del mese</td></tr>
+      <tr><th scope="row">Fine mese</th><td>TiTech HR</td><td>Calcola i cedolini con le regole del contratto collettivo</td><td>Cedolini in bozza</td></tr>
+      <tr><th scope="row">Inizio mese dopo</th><td>Tu</td><td>Controlli i cedolini e li confermi</td><td>Cedolini definitivi e Libro Unico</td></tr>
+      <tr><th scope="row">Entro il 16</th><td>Tu</td><td>Scarichi l'F24, lo controlli con il Desktop Telematico e lo invii</td><td>F24</td></tr>
+      <tr><th scope="row">Entro fine mese</th><td>Tu</td><td>Scarichi l'UniEmens, lo controlli con il programma dell'INPS e lo invii</td><td>UniEmens</td></tr>
+    </tbody></table></div>
 </div></section>
 <section class="sec sec--soft" aria-labelledby="h-cf"><div class="wrap faq">
   <div><h2 class="h-l" id="h-cf">Domande dei consulenti</h2></div>
@@ -589,6 +646,11 @@ PAGES = {"index.html": home, "funzioni/index.html": funzioni, "paghe/index.html"
 def main():
     from i18n import translate
     from parts import PATHS
+
+    for f in FEATURES:
+        base = {"funzioni": PATHS["/funzioni/"], "paghe": PATHS["/paghe/"]}[f["section"]]
+        PATHS[fpath(f)] = {"en": f'{base["en"]}{f["slug"][1]}/', "sq": f'{base["sq"]}{f["slug"][2]}/'}
+        PAGES[fpath(f).strip("/") + "/index.html"] = (lambda g: lambda: feature_page(g))(f)
 
     def write(rel, html):
         path = os.path.join(ROOT, rel)

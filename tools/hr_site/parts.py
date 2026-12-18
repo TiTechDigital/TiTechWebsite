@@ -81,26 +81,26 @@ def mi(href, icon, title, text):
 
 PRODOTTO = [
     ("Persone", [
-        ("/funzioni/#dipendenti", "users", "Dipendenti e contratti", "Anagrafica, documenti e storico"),
-        ("/funzioni/#ferie", "cal", "Ferie e presenze", "Richieste, approvazioni, calendario"),
-        ("/funzioni/#spazio", "phone", "Spazio del dipendente", "Cedolini e richieste dal telefono"),
+        ("/funzioni/dipendenti/", "users", "Dipendenti e contratti", "Anagrafica, documenti e storico"),
+        ("/funzioni/ferie-presenze/", "cal", "Ferie e presenze", "Richieste, approvazioni, calendario"),
+        ("/funzioni/spazio-dipendente/", "phone", "Spazio del dipendente", "Cedolini e richieste dal telefono"),
     ]),
     ("Paghe", [
-        ("/paghe/#cedolino", "receipt", "Cedolino italiano", "IRPEF, INPS, cuneo fiscale, TFR"),
-        ("/paghe/#prospetti", "filecheck", "F24, UniEmens e CU", "File nei formati ufficiali"),
-        ("/paghe/#contratti", "scale", "Contratti collettivi", "Terziario e Metalmeccanica"),
+        ("/paghe/cedolino/", "receipt", "Cedolino italiano", "IRPEF, INPS, cuneo fiscale, TFR"),
+        ("/paghe/prospetti/", "filecheck", "F24, UniEmens e CU", "File nei formati ufficiali"),
+        ("/paghe/contratti-collettivi/", "scale", "Contratti collettivi", "Terziario e Metalmeccanica"),
     ]),
     ("Altro", [
-        ("/funzioni/#note-spese", "wallet", "Note spese", "Richiesta, approvazione, rimborso"),
-        ("/funzioni/#selezione", "search", "Selezione", "Annunci, candidature, colloqui"),
-        ("/funzioni/#valutazioni", "target", "Valutazioni e obiettivi", "Cicli di valutazione"),
+        ("/funzioni/note-spese/", "wallet", "Note spese", "Richiesta, approvazione, rimborso"),
+        ("/funzioni/selezione/", "search", "Selezione", "Annunci, candidature, colloqui"),
+        ("/funzioni/valutazioni/", "target", "Valutazioni e obiettivi", "Cicli di valutazione"),
     ]),
 ]
 SOLUZIONI = [
     ("Per chi", [
         ("/funzioni/", "building", "Piccole e medie imprese", "Da 5 a 200 dipendenti"),
         ("/consulenti/", "brief", "Consulenti del lavoro", "Dati dei clienti già pronti"),
-        ("/funzioni/#spazio", "user", "Dipendenti", "Tutto il loro lavoro in un posto"),
+        ("/funzioni/spazio-dipendente/", "user", "Dipendenti", "Tutto il loro lavoro in un posto"),
     ]),
     ("Con", [
         ("https://erp.titechdigital.it/", "plug", "TiTechERP", "Il gestionale sulla stessa piattaforma"),
@@ -261,7 +261,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/hr.css?v=5">
+<link rel="stylesheet" href="/assets/hr.css?v=6">
 {ld}
 </head>
 <body>
@@ -272,7 +272,7 @@ def page(path, title, desc, body, current="", jsonld=""):
 {body}
 </main>
 {footer(path)}
-<script src="/assets/hr.js?v=5" defer></script>
+<script src="/assets/hr.js?v=6" defer></script>
 </body>
 </html>
 '''

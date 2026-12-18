@@ -568,6 +568,28 @@ ROWS = [
     ("TiTech HR è il software online per gestire dipendenti, ferie, presenze e cedolini italiani, con F24, UniEmens e CU pronti per il consulente. Dati in Europa.", "TiTech HR is online software to manage employees, time off, attendance and Italian payslips, with F24, UniEmens and CU ready for the payroll consultant. Data in Europe.", "TiTech HR është softuer online për të menaxhuar punonjësit, pushimet, prezencën dhe fletëpagesat italiane, me F24, UniEmens dhe CU gati për konsulentin. Të dhënat në Evropë."),
     ("Per dipendente attivo al mese, IVA esclusa, minimo 30 euro al mese", "Per active employee per month, excl. VAT, minimum 30 euros a month", "Për punonjës aktiv në muaj, pa TVSH, minimumi 30 euro në muaj"),
     ("Per dipendente attivo al mese, IVA esclusa, minimo 80 euro al mese", "Per active employee per month, excl. VAT, minimum 80 euros a month", "Për punonjës aktiv në muaj, pa TVSH, minimumi 80 euro në muaj"),
+    # ---- aggiunte: pagine dedicate, studio, correzioni
+    ("Con assenze, straordinari e trasferte del mese.", "With the month's absences, overtime and business trips.", "Me mungesat, orët shtesë dhe udhëtimet e punës të muajit."),
+    ("Foto della ricevuta, approvazione del responsabile, rimborso dall'amministrazione.", "A photo of the receipt, manager approval, reimbursement by accounts.", "Foto e faturës, miratimi i përgjegjësit, rimbursimi nga administrata."),
+    ("Come va il mese con lo studio", "How the month works with your firm", "Si shkon muaji me studion tuaj"),
+    ("Chi fa cosa, e quando", "Who does what, and when", "Kush bën çfarë, dhe kur"),
+    ("Quando", "When", "Kur"),
+    ("Chi", "Who", "Kush"),
+    ("Cosa succede", "What happens", "Çfarë ndodh"),
+    ("Cosa esce", "Output", "Çfarë del"),
+    ("Il cliente", "The client", "Klienti"),
+    ("Tu", "You", "Ju"),
+    ("Approva ferie, permessi, straordinari e note spese", "Approves time off, overtime and expenses", "Miraton pushime, leje, orë shtesë dhe shpenzime"),
+    ("Presenze del mese", "The month's attendance", "Prezenca e muajit"),
+    ("Fine mese", "Month end", "Fundi i muajit"),
+    ("Calcola i cedolini con le regole del contratto collettivo", "Calculates payslips with the collective agreement's rules", "Llogarit fletëpagesat me rregullat e kontratës kolektive"),
+    ("Cedolini in bozza", "Draft payslips", "Fletëpagesa në draft"),
+    ("Inizio mese dopo", "Start of next month", "Fillimi i muajit pasardhës"),
+    ("Controlli i cedolini e li confermi", "You review the payslips and confirm them", "Kontrolloni fletëpagesat dhe i konfirmoni"),
+    ("Cedolini definitivi e Libro Unico", "Final payslips and Libro Unico", "Fletëpagesat përfundimtare dhe Libro Unico"),
+    ("Scarichi l'F24, lo controlli con il Desktop Telematico e lo invii", "You download the F24, check it with Desktop Telematico and file it", "Shkarkoni F24, e kontrolloni me Desktop Telematico dhe e dërgoni"),
+    ("Scarichi l'UniEmens, lo controlli con il programma dell'INPS e lo invii", "You download the UniEmens, check it with the INPS software and file it", "Shkarkoni UniEmens, e kontrolloni me programin e INPS dhe e dërgoni"),
+    ("TiTech HR", "TiTech HR", "TiTech HR"),
 ]
 
 # Indirizzi esterni che cambiano con la lingua
