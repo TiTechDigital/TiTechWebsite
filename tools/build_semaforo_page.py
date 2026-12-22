@@ -154,7 +154,7 @@ CSS = """<style>
 @media (max-width:560px){.sem-page .head__title{max-width:none}}
 @media (prefers-reduced-motion:reduce){.sem-lamp i{transition:none}}
 </style>
-<script src="/assets/js/semaforo.js" defer></script>
+<script src="/assets/js/semaforo.js?v=20261222" defer></script>
 """
 
 
