@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>Guide to Semaforo: how it works, step by step</title>
+<meta name="description" content="How to use Semaforo: prepare the Excel file of your sales, enter your costs, read the results and decide what to do with orders and customers that lose money.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.titechdigital.it/en/semaforo/guide/">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="Guide to Semaforo: how it works, step by step">
+<meta property="og:description" content="How to use Semaforo: prepare the Excel file of your sales, enter your costs, read the results and decide what to do with orders and customers that lose money.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-en-1200x630.png">
+<link rel="canonical" href="https://www.titechdigital.it/en/semaforo/guide/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/semaforo/guida/">
+<link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/semaforo/guide/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/semaforo/guida/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261114">
+<link rel="stylesheet" href="/assets/css/stokka.css?v=20261211">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/en/semaforo/guide/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.titechdigital.it/en/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Semaforo",
+          "item": "https://www.titechdigital.it/en/semaforo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Guide",
+          "item": "https://www.titechdigital.it/en/semaforo/guide/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/en/semaforo/guide/#webpage",
+      "url": "https://www.titechdigital.it/en/semaforo/guide/",
+      "name": "Guide to Semaforo: how it works, step by step",
+      "description": "How to use Semaforo: prepare the Excel file of your sales, enter your costs, read the results and decide what to do with orders and customers that lose money.",
+      "inLanguage": "en",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://www.titechdigital.it/en/semaforo/guide/#article",
+      "headline": "Guide to Semaforo: how it works, step by step",
+      "description": "How to use Semaforo: prepare the Excel file of your sales, enter your costs, read the results and decide what to do with orders and customers that lose money.",
+      "url": "https://www.titechdigital.it/en/semaforo/guide/",
+      "mainEntityOfPage": {
+        "@id": "https://www.titechdigital.it/en/semaforo/guide/#webpage"
+      },
+      "author": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/en/semaforo/guide/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "The total does not match my accounts. Is it a mistake?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, if the difference comes from rent, offices, taxes or overheads: Semaforo does not count them. If the value of the sales does not match, check the rows that were left out."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is a large order red?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually because the price is close to the cost, or because it is heavy. On the orders page the columns for goods, labour and courier show which cost weighs most."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is an order missing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In TiTechERP it is usually because an item has no cost in stock: Semaforo says so and does not make one up. Counter sales and internal customers are excluded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I turn off the question on red orders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in the Semaforo settings. The light stays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I redo the Excel analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every three months is enough, or a month after changing a rule."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+.sem-name{display:flex;align-items:center;gap:12px;font-family:var(--font-1);font-size:26px;font-weight:700;letter-spacing:-.02em}
+
+.sem-page .head__lead{max-width:58ch}
+.sem-try{display:grid;gap:clamp(32px,5vw,72px)}
+.sem-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px;align-content:start}
+.sem-form .field{align-content:end}
+.sem-form .field>span{color:var(--color-6);font-size:15px;line-height:1.3}
+.sem-form .m-field{font-size:22px;font-variant-numeric:tabular-nums}
+.sem-money{display:flex;align-items:baseline;gap:8px}
+.sem-money b{font-weight:500;color:var(--color-6)}
+.sem-answer{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px clamp(20px,2.6vw,36px);align-items:start}
+.sem-lamp{display:grid;gap:9px;padding:11px;border-radius:14px;background:var(--color-1)}
+.sem-lamp i{width:clamp(34px,3.4vw,46px);aspect-ratio:1;border-radius:50%;background:#2b3743;transition:background-color .25s}
+.sem-lamp[data-lamp=red] i:nth-child(1){background:#f0453a}
+.sem-lamp[data-lamp=yellow] i:nth-child(2){background:#ffc02e}
+.sem-lamp[data-lamp=green] i:nth-child(3){background:#2fb36b}
+.sem-says{display:grid;gap:12px;min-height:clamp(120px,11vw,156px);align-content:start}
+.sem-says p{font-family:var(--font-1);font-size:clamp(26px,2.7vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.sem-says ul{display:grid;gap:4px;padding:0;margin:0;list-style:none;font-size:17px;line-height:1.45}
+.sem-sums{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;margin:0;font-size:17px;font-variant-numeric:tabular-nums}
+.sem-sums dt,.sem-sums dd{padding:9px 0;margin:0;border-top:1px solid var(--line-paper)}
+.sem-sums dd{text-align:right;padding-left:20px}
+.sem-sums .sum{font-weight:700;border-top:2px solid var(--color-1)}
+.sem-figs{display:grid;gap:28px}
+.sem-page .figure{margin:0}
+.sem-page .figure figcaption{font-size:16px}
+.sem-page .figure strong{color:var(--color-2)}
+.sem-page .table td,.sem-page .table td:last-child{white-space:normal;color:var(--color-5);line-height:1.5}
+.sem-page .table thead th{letter-spacing:0;text-transform:none;font-size:14px}
+.sem-key{display:inline-block;width:14px;height:14px;margin-right:10px;border-radius:50%}
+@media (min-width:900px){.sem-try{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}.sem-figs{grid-template-columns:repeat(2,minmax(0,1fr))}.sem-two .table th:first-child{width:22%}.sem-two .table td{width:39%}}
+@media (max-width:560px){.sem-page .head__title{max-width:none}}
+@media (prefers-reduced-motion:reduce){.sem-lamp i{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Main navigation">
+    <ul>
+      <li><a class="m-link-2" href="/en/products/">Products</a></li>
+      <li><a class="m-link-2" href="/en/services/">Services</a></li>
+      <li><a class="m-link-2" href="/en/services/ai-automation/">AI Automation</a></li>
+      <li><a class="m-link-2" href="/en/domains/">Domains</a></li>
+      <li><a class="m-link-2" href="/en/work/">Work</a></li>
+      <li><a class="m-link-2" href="/en/how-we-work/">How we work</a></li>
+      <li><a class="m-link-2" href="/en/about/">About</a></li>
+      <li><a class="m-link-2" href="/en/blog/">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/semaforo/guida/" hreflang="it" lang="it" aria-label="Switch to Italian">IT</a>
+  <a class="m-btn nav__cta" href="/en/contact/?per=wms"><span class="m-btn__label">Tell us about the project</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/en/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/semaforo/guida/" hreflang="it" lang="it" aria-label="Switch to Italian">Italiano</a>
+      <button class="m-icon menu__close" type="button" aria-label="Close the menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/en/products/">Products<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/services/">Services<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/services/ai-automation/">AI Automation<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/domains/">Domains<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/industries/">Industries<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/work/">Work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/how-we-work/">How we work<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/about/">About<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/blog/">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/en/contact/?per=wms">Contact<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Technology and digital solutions · Italy and international markets</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page stokka-page sem-page">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/en/">Home</a></li><li><a href="/en/products/">Products</a></li><li><a href="/en/semaforo/">Semaforo</a></li><li aria-current="page">Guide</li></ol></nav>
+
+    <div class="head">
+      <p class="sem-name"><svg viewBox="16 12 88 96" width="34" height="37" aria-hidden="true"><path fill="currentColor" d="M100 16H34L20 30V56L34 70H46L66 50H40V36H80Z"/><path fill="#6f93ff" d="M20 104H86L100 90V64L86 50H74L54 70H80V84H40Z"/></svg>Semaforo</p>
+      <h1 class="m-text-3 head__title">Guide to Semaforo<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">For the owner and for whoever takes the orders. From preparing the Excel file to the light inside the order, and what to do when it is red.</p>
+      <div class="head__actions">
+        <a class="m-btn" href="#excel"><span>Start from the Excel file</span></a>
+        <a class="m-link" href="/en/semaforo/#try"><span class="m-link__label">Try it with your own order</span></a>
+      </div>
+    </div>
+
+<section class="sect" id="sums" aria-labelledby="sums-title">
+<div class="sect__top"><h2 class="m-text-4" id="sums-title">How it does the sums</h2><p class="m-text">It starts from the margin on the goods and takes away what you spend to deliver them and to wait for the money.</p></div>
+<div class="table-wrap">
+  <table class="table">
+    <caption>A 60 euro order with goods that cost 48, in euros</caption>
+    <thead>
+      <tr><th scope="col">Item</th><th scope="col">Amount</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Margin on the goods, what the ERP shows</th><td>+12.00</td></tr>
+      <tr><th scope="row">Labour: 12 minutes at 20 euros an hour</th><td>−3.87</td></tr>
+      <tr><th scope="row">Courier</th><td>−9.00</td></tr>
+      <tr><th scope="row">Paid after 30 days</th><td>−0.39</td></tr>
+      <tr><th scope="row">What is left</th><td><strong>−1.26</strong></td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="prose">
+  <p>The ERP shows a profit, but the order loses money. Semaforo shows it in red and says what to do: reach at least 70 euros of goods, or charge 1.50 euros for delivery.</p>
+  <p>If the customer pays for delivery, that amount is added. If they return the goods, the cost of the return is taken away. Rent, offices and taxes are left out: the sums answer "is this order worth it?" and do not replace your accounts.</p>
+</div>
+</section>
+
+<section class="sect" id="excel" aria-labelledby="excel-title">
+<div class="sect__top"><h2 class="m-text-4" id="excel-title">The analysis from an Excel file</h2><p class="m-text">It works with any ERP that exports sales.</p></div>
+<div class="steps">
+  <div class="step">
+    <h3 class="m-text-7">Export your sales</h3>
+    <p class="m-text">The last three months, in Excel (.xlsx) or CSV, with one row for every item sold. Old .xls files and PDFs do not work.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Open the file in Semaforo</h3>
+    <p class="m-text">The file is read in the browser and stays on your computer. If you are not sure how to prepare it, download the template and copy your data into it.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Check the columns</h3>
+    <p class="m-text">Semaforo recognises them from the headings and asks you if they are right. If one is wrong, you change it from the list.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Run the sums</h3>
+    <p class="m-text">Total rows are ignored. If something is left out, for example an item without a cost, it says so.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Enter your costs</h3>
+    <p class="m-text">The results update at once.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Print the report</h3>
+    <p class="m-text">Or save it as a PDF, to go through it with whoever handles sales.</p>
+  </div>
+</div>
+<figure class="figure"><img src="/assets/img/semaforo/colonne-1400.webp" srcset="/assets/img/semaforo/colonne-700.webp 700w, /assets/img/semaforo/colonne-1400.webp 1400w" sizes="(min-width: 1100px) 1000px, 94vw" width="1400" height="1050" alt="The column check in Semaforo, in Italian: for each piece of data you see the chosen column and the first example row." loading="lazy" decoding="async"><figcaption>The column check: under each choice you see the first row of your file. The program is in Italian today.</figcaption></figure>
+<div class="table-wrap">
+  <table class="table">
+    <caption>What the file needs</caption>
+    <thead>
+      <tr><th scope="col">Column</th><th scope="col">Needed?</th><th scope="col">What it is for</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Customer</th><td>Yes</td><td>To tell which customers pay off and which do not</td></tr>
+      <tr><th scope="row">Order number or date</th><td>Yes, at least one</td><td>To know which rows left together</td></tr>
+      <tr><th scope="row">Line total, or price and quantity</th><td>Yes</td><td>The value of the order</td></tr>
+      <tr><th scope="row">Cost of the goods</th><td>Recommended</td><td>Without it you enter an average margin and the result is less precise</td></tr>
+      <tr><th scope="row">Weight</th><td>If you have it</td><td>To apply the courier rates</td></tr>
+      <tr><th scope="row">Delivery charged and courier cost</th><td>If you have them</td><td>To use real figures instead of estimates</td></tr>
+      <tr><th scope="row">Payment days or date</th><td>If you have them</td><td>To count the wait for the money</td></tr>
+      <tr><th scope="row">Document type</th><td>If you have it</td><td>To recognise credit notes as returns</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+
+<section class="sect" id="costs" aria-labelledby="costs-title">
+<div class="sect__top"><h2 class="m-text-4" id="costs-title">Your costs</h2><p class="m-text">Two matter more than the others: the courier and the minutes to prepare an order. Start from these.</p></div>
+<div class="table-wrap">
+  <table class="table">
+    <caption>The costs to enter and where to find them</caption>
+    <thead>
+      <tr><th scope="col">Cost</th><th scope="col">Starting value</th><th scope="col">Where to find yours</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Courier, per shipment</th><td>9 euros</td><td>Courier invoice: total divided by shipments, or the rates by weight</td></tr>
+      <tr><th scope="row">Time per order</th><td>8 minutes</td><td>Time ten orders with a watch</td></tr>
+      <tr><th scope="row">Time per different item</th><td>1.5 minutes</td><td>As above</td></tr>
+      <tr><th scope="row">Time per piece</th><td>0.1 minutes</td><td>As above</td></tr>
+      <tr><th scope="row">An hour of work</th><td>20 euros</td><td>Company cost divided by hours worked: see <a href="/en/blog/warehouse-labour-cost-per-hour/">how to work it out</a></td></tr>
+      <tr><th scope="row">A return</th><td>15 euros</td><td>Collection plus the time to check and put away</td></tr>
+      <tr><th scope="row">Money</th><td>8% a year</td><td>The rate of your overdraft or invoice advance</td></tr>
+      <tr><th scope="row">Days to be paid</th><td>30</td><td>Your customers' average, if the file does not have them</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="prose">
+  <p>The starting values are an example, not a market average. Until you enter your own, read the results as an indication.</p>
+</div>
+</section>
+
+<section class="sect" id="results" aria-labelledby="results-title">
+<div class="sect__top"><h2 class="m-text-4" id="results-title">Reading the results</h2><p class="m-text">Start from the summary: the first line says how many orders lose money and how much they cost you.</p></div>
+<figure class="figure"><img src="/assets/img/semaforo/riepilogo-1400.webp" srcset="/assets/img/semaforo/riepilogo-700.webp 700w, /assets/img/semaforo/riepilogo-1400.webp 1400w" sizes="(min-width: 1100px) 1000px, 94vw" width="1400" height="840" alt="The Semaforo summary, in Italian, with the margin on the goods, the costs and what is left." loading="lazy" decoding="async"><figcaption>The summary. The company and its customers are invented.</figcaption></figure>
+<div class="table-wrap">
+  <table class="table">
+    <caption>The pages of Semaforo</caption>
+    <thead>
+      <tr><th scope="col">Page</th><th scope="col">What you find</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Summary (Riepilogo)</th><td>What is left of the margin on the goods, the customers who cost more than they bring and where to start</td></tr>
+      <tr><th scope="row">Customers (Clienti)</th><td>Orders, average value, what is left and suggested minimum order for each one</td></tr>
+      <tr><th scope="row">Orders (Ordini)</th><td>Every order with its colour. You can put the ones that lose most first</td></tr>
+      <tr><th scope="row">Try an order (Prova un ordine)</th><td>Enter an order not yet made and see the colour</td></tr>
+      <tr><th scope="row">Your costs (I tuoi costi)</th><td>The values used in the sums</td></tr>
+    </tbody>
+  </table>
+</div>
+<div class="prose">
+  <p>In the summary you can test a rule: what if you charged for delivery on small orders? Choose threshold and amount, and see how much it would have changed on past sales. It is a calculation on the past: it cannot tell how customers will react.</p>
+</div>
+</section>
+
+<section class="sect" id="erp" aria-labelledby="erp-title">
+<div class="sect__top"><h2 class="m-text-4" id="erp-title">Semaforo inside TiTechERP</h2><p class="m-text">The light appears on quotations and sales orders while you write them.</p></div>
+<div class="table-wrap">
+  <table class="table">
+    <caption>Who sees what</caption>
+    <thead>
+      <tr><th scope="col">Who</th><th scope="col">What they see</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">The salesperson</th><td>The colour and the advice. Never costs or margins</td></tr>
+      <tr><th scope="row">The owner, or whoever has their permission</th><td>The amount too, and the summary of customers and orders</td></tr>
+    </tbody>
+  </table>
+</div>
+<ul class="checks">
+  <li><strong>Green</strong><span>The order leaves a profit: accept it.</span></li>
+  <li><strong>Yellow</strong><span>Less than 5% of the value is left: accept it and, if you can, suggest a larger quantity. You can change the threshold.</span></li>
+  <li><strong>Red</strong><span>Once the costs are taken away you lose money: read the advice and talk to the customer. On confirmation the program asks whether to accept it anyway.</span></li>
+  <li><strong>More precise with the other programs</strong><span><a href="/en/stokka/">Stokka WMS</a> sends the real picking minutes, <a href="https://hr.titechdigital.it/en/">TiTech HR</a> the average department cost, only if the owner wants it.</span></li>
+</ul>
+<div class="prose">
+  <p>To turn it on, open the Semaforo settings, choose the company, switch it on and test the connection. We prepare the address and the key. Then enter your costs: from that moment news arrives every hour.</p>
+</div>
+</section>
+
+<section class="sect" id="red" aria-labelledby="red-title">
+<div class="sect__top"><h2 class="m-text-4" id="red-title">What to do with a customer in the red</h2><p class="m-text">It is rarely a customer to drop. They usually buy well, but too often and too little at a time.</p></div>
+<div class="prose">
+  <p>Utensili Landi, an invented customer, places 56 orders in three months, 63 euros on average. The ERP shows a profit, Semaforo shows −57 euros. With the same goods in one delivery a week, 13 deliveries instead of 56, 349 euros would be left.</p>
+</div>
+<figure class="figure"><img src="/assets/img/semaforo/cliente-1400.webp" srcset="/assets/img/semaforo/cliente-700.webp 700w, /assets/img/semaforo/cliente-1400.webp 1400w" sizes="(min-width: 1100px) 1000px, 94vw" width="1400" height="840" alt="A customer page in Semaforo, in Italian, with what is left today and what would be left with fewer deliveries." loading="lazy" decoding="async"><figcaption>The same goods in fewer deliveries. Invented data.</figcaption></figure>
+<div class="steps">
+  <div class="step">
+    <h3 class="m-text-7">Group the deliveries</h3>
+    <p class="m-text">"I deliver everything on Tuesday, at the same price."</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Set a minimum order</h3>
+    <p class="m-text">The customer's page shows the suggested amount: here it is 70 euros.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Ask for a delivery charge</h3>
+    <p class="m-text">Only below that amount.</p>
+  </div>
+  <div class="step">
+    <h3 class="m-text-7">Review the price</h3>
+    <p class="m-text">When a larger quantity is not enough.</p>
+  </div>
+</div>
+<div class="prose">
+  <p>Before changing the rules for everyone, try with two or three customers for a month and compare the results. More advice in <a href="/en/blog/cost-to-serve-unprofitable-customers/">customers who cost more than they bring</a>.</p>
+</div>
+</section>
+
+<section class="sect" id="data" aria-labelledby="data-title">
+<div class="sect__top"><h2 class="m-text-4" id="data-title">Your data</h2></div>
+<ul class="checks">
+  <li><strong>Analysis from Excel</strong><span>The file is read by the browser and is not uploaded to the internet.</span></li>
+  <li><strong>In TiTechERP</strong><span>Semaforo runs on the same server as the ERP, in the European Union.</span></li>
+  <li><strong>People</strong><span>Picking times belong to the order, never to the person who prepared it. Semaforo does not show salaries.</span></li>
+  <li><strong>If it stops</strong><span>Orders are confirmed as usual, without the light.</span></li>
+</ul>
+</section>
+
+<section class="sect" id="faq" aria-labelledby="faq-title">
+<div class="sect__top"><h2 class="m-text-4" id="faq-title">Frequently asked questions</h2></div>
+<div class="faq">
+  <details class="faq__item"><summary class="m-text-7">The total does not match my accounts. Is it a mistake?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">No, if the difference comes from rent, offices, taxes or overheads: Semaforo does not count them. If the value of the sales does not match, check the rows that were left out.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Why is a large order red?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Usually because the price is close to the cost, or because it is heavy. On the orders page the columns for goods, labour and courier show which cost weighs most.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Why is an order missing?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">In TiTechERP it is usually because an item has no cost in stock: Semaforo says so and does not make one up. Counter sales and internal customers are excluded.</p></details>
+  <details class="faq__item"><summary class="m-text-7">Can I turn off the question on red orders?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Yes, in the Semaforo settings. The light stays.</p></details>
+  <details class="faq__item"><summary class="m-text-7">How often should I redo the Excel analysis?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Every three months is enough, or a month after changing a rule.</p></details>
+</div>
+</section>
+
+<section class="sect" id="read" aria-labelledby="read-title">
+<div class="sect__top"><h2 class="m-text-4" id="read-title">Read more</h2></div>
+<div class="cards"><article class="card card--link"><h3 class="card__title"><a href="/en/blog/cost-to-process-an-order/">What it costs to process an order</a></h3><p class="card__text">The items, the minutes and an example.</p></article><article class="card card--link"><h3 class="card__title"><a href="/en/blog/b2b-minimum-order-value-how-to-calculate/">B2B minimum order value</a></h3><p class="card__text">Formula, table and calculator.</p></article><article class="card card--link"><h3 class="card__title"><a href="/en/blog/customer-profitability-excel-template/">Margin per customer in Excel</a></h3><p class="card__text">With the free template.</p></article></div>
+</section>
+
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Let&#x27;s do the analysis together<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Tell us what you sell, how many orders you ship a month and which ERP you use. The analysis is free for the first three companies.</p>
+        <div class="cta__actions"><a class="m-btn-2" href="/en/contact/?per=semaforo&amp;cosa=info"><span>Ask for the analysis</span></a></div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:3"><span class="footer__word">Bye</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Explore</p>
+      <a class="m-link-2" href="/en/products/">Products</a>
+      <a class="m-link-2" href="/en/services/">Services</a>
+      <a class="m-link-2" href="/en/industries/">Industries</a>
+      <a class="m-link-2" href="/en/work/">Work</a>
+      <a class="m-link-2" href="/en/how-we-work/">How we work</a>
+      <a class="m-link-2" href="/en/about/">About</a>
+      <a class="m-link-2" href="/en/blog/">Blog</a>
+      <a class="m-link-2" href="/en/contact/?per=wms">Contact</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Services</p>
+      <a class="m-link-2" href="/en/services/website-design/">Websites</a>
+      <a class="m-link-2" href="/en/services/ecommerce/">E-commerce</a>
+      <a class="m-link-2" href="/en/services/custom-software/">Custom software</a>
+      <a class="m-link-2" href="/en/services/mobile-apps/">Mobile apps</a>
+      <a class="m-link-2" href="/en/services/ai-automation/">AI automation</a>
+      <a class="m-link-2" href="/en/services/seo/">SEO consulting</a>
+      <a class="m-link-2" href="/en/domains/">Domains</a>
+      <a class="m-link-2" href="/en/contact/?per=wms">Let's talk about a project</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Technology partner for companies, from Italy to international markets.</p>
+      <p class="m-text">Strategy, design and development with a focus on continuity.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Have a digital project to build?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/en/contact/?per=wms">Tell us what you need</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contact TiTech Digital to assess the most suitable solution." data-success="Request received." data-error="Email info@titechdigital.it to send your request.">Contact TiTech Digital to assess the most suitable solution.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Hello%20TiTech%2C%20I%20wrote%20from%20your%20website.%20I%20would%20like%20to%20talk%20about%20my%20project.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5.0 on Google · 5 reviews</a>
+    <span>Novara, Italy</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · VAT 02829190038 · <a href="/en/privacy/" style="color:inherit">Privacy</a> · <a href="/en/cookies/" style="color:inherit">Cookie</a></p><p>Website design: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Digital solutions · Italy and international markets</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/motion.js" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot-2jso.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot-2jso.onrender.com" defer></script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".nav__lang,.menu__lang");var l=a&&a.getAttribute("hreflang");if(l==="it"||l==="en")document.cookie="lang_pref="+l+";path=/;max-age=31536000;SameSite=Lax"});</script>
+</body>
+</html>

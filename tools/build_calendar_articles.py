@@ -57,6 +57,9 @@ def load_shell(lang):
         footer=raw[raw.index('<footer id="footer"'):])
 
 
+CSS_VERSION = '20261222'  # change it together with assets/css/pages.css: the file is cached for a year
+
+
 def paths(a):
     return {lang: ('/blog/%s/' if lang == 'it' else '/en/blog/%s/') % a[lang]['slug'] for lang in ('it', 'en')}
 
@@ -67,7 +70,7 @@ def build(a, lang, shell):
     twin = 'en' if lang == 'it' else 'it'
     P = paths(a)
     url = SITE + P[lang]
-    head = shell['head']
+    head = re.sub(r'(/assets/css/pages\.css\?v=)\d+', r'\g<1>%s' % CSS_VERSION, shell['head'])
     head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % esc(d['title']), head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', r'\g<1>%s\g<2>' % html.escape(d['description']), head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*(")', r'\g<1>%s\g<2>' % html.escape(d['title'] + ' | TiTech Digital'), head)
@@ -180,7 +183,7 @@ def build(a, lang, shell):
   </div>
 </main>
 ''' % {'crumbs_label': lb['crumbs'], 'home': lb['home'], 'blog': lb['blog'], 'title': esc(d['title']), 'section': esc(d['section']),
-       'lead': esc(d['lead']), 'contact': lb['contact'], 'talk': lb['talk'], 'link_url': link_url, 'link_label': esc(link_label), 'arrow': arrow,
+       'lead': esc(d['lead']), 'contact': d.get('contact', lb['contact']), 'talk': lb['talk'], 'link_url': link_url, 'link_label': esc(link_label), 'arrow': arrow,
        'author': lb['author'], 'role': lb['role'] % d['minutes'], 'iso': a['pub'], 'updated': lb['updated'] % pretty_date(a['pub'], lang),
        'brief': lb['brief'], 'takeaways': takeaways, 'toc_label': lb['toc'], 'toc': toc, 'sections': sections, 'faq_title': lb['faq'], 'faq': faq,
        'more': lb['more'], 'cards': cards, 'cta_title': esc(d['cta_title']), 'cta_text': esc(d['cta_text']), 'write': lb['write'],
@@ -213,8 +216,8 @@ def write_all(articles):
 
 
 if __name__ == '__main__':
-    import calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h
+    import calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h, calendar_content_i, calendar_content_j
     allarticles = []
-    for mod in (calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h):
+    for mod in (calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h, calendar_content_i, calendar_content_j):
         allarticles += mod.ARTICLES
     write_all(allarticles)

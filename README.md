@@ -162,6 +162,8 @@ In `tools/` ci sono sette script che non fanno parte del sito (esclusi da `.verc
 | `gsc_review.py` | legge gli export CSV di Search Console (intestazioni italiane o inglesi) e propone cosa correggere: pagine senza impression, CTR sotto la fascia della posizione, query con CTR basso, query servite da più URL, pagine senza clic. |
 | `set_ga4.py` | accende o spegne l'ID GA4 in `<meta name="ga4-id">` su tutte le pagine pubblicate; `--check` mostra i valori presenti, `--off` li azzera. |
 
+**Semaforo**: `tools/build_semaforo_page.py` e `tools/build_semaforo_guide.py` scrivono `/semaforo/` e la guida, `tools/calendar_content_i.py` e `_j.py` contengono i sei articoli su costi e margini, `tools/build_margin_templates.py` crea i modelli Excel in `assets/download/` (poi vanno ricalcolati con LibreOffice). Gli importi sono quelli di partenza di Semaforo: se cambiano lì, vanno cambiati anche qui.
+
 Dopo una modifica, l'ordine utile è: `python tools/check_site.py`, e se si sono toccati lingue o URL anche `python tools/set_hreflang.py` e `python tools/build_sitemap.py`. Se cambiano le keyword, `python tools/check_keywords.py`.
 
 ## Anteprima locale

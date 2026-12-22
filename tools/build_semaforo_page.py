@@ -59,8 +59,17 @@ IT = dict(
           ('In TiTechERP restano con il gestionale', "Semaforo gira sullo stesso server, nell'Unione europea. I conti li apre solo chi ha il ruolo scelto dal titolare."),
           ('Nessun controllo sulle persone', "I minuti di preparazione che arrivano da Stokka WMS riguardano l'ordine, mai chi l'ha preparato. Da TiTech HR arriva solo un costo medio di reparto, e solo se il titolare vuole."),
           ('Se Semaforo si ferma, si vende lo stesso', "Senza la luce, gli ordini si confermano come sempre.")],
+    more_title='Guide per fare i conti', more_lead="Anche senza Semaforo: formule, esempi e un modello Excel gratuito.",
+    more=[('/semaforo/guida/', 'Guida a Semaforo', "Come funziona, dall'Excel alla luce sull'ordine."),
+          ('/blog/quanto-costa-evadere-un-ordine/', 'Quanto costa evadere un ordine', 'Le quattro voci da contare e come misurare i minuti.'),
+          ('/blog/ordine-minimo-b2b-come-calcolarlo/', 'Ordine minimo B2B', 'La formula, la tabella e un calcolatore.'),
+          ('/blog/margine-per-cliente-excel-modello/', 'Margine per cliente in Excel', 'Cinque passi e il modello da scaricare.'),
+          ('/blog/cost-to-serve-clienti-in-perdita/', 'I clienti che costano più di quanto rendono', 'Come riconoscerli e cosa proporre.'),
+          ('/blog/porto-franco-soglia-consegna-gratuita/', 'Consegna gratuita: da che importo', 'Soglia, contributo o ordine minimo.'),
+          ('/blog/costo-orario-magazziniere-come-calcolarlo/', "Quanto costa un'ora di magazzino", 'Dallo stipendio al costo vero.')],
     faq_title='Domande frequenti',
     faq=[("Uso un altro gestionale. Mi serve?", "L'analisi sì: basta un file Excel o CSV delle vendite. La luce dentro l'ordine oggi c'è solo in TiTechERP."),
+         ("Non posso farlo da solo in Excel?", "Sì, e per iniziare va benissimo: c'è un <a href=\"/blog/margine-per-cliente-excel-modello/\">modello gratuito</a>. Semaforo serve quando i costi cambiano per articolo o per peso, e quando vuoi saperlo prima di confermare l'ordine."),
          ("Devo dire di no ai clienti piccoli?", "Quasi mai. Di solito basta una quantità minima, un contributo per il trasporto o una consegna a settimana al posto di tre. Semaforo ti dice quale delle strade basta."),
          ("E se non conosco i miei costi?", "Si parte da valori di esempio e si correggono. I due che contano di più sono il costo del corriere, che trovi in fattura, e i minuti per preparare un ordine, che misuri con un orologio su dieci ordini."),
          ("I conti sono quelli della contabilità?", "No. Semaforo aiuta a decidere sul singolo ordine: non conta affitto, uffici e tasse, e non sostituisce il bilancio né il commercialista."),
@@ -108,8 +117,17 @@ EN = dict(
           ('In TiTechERP it stays with the ERP', 'Semaforo runs on the same server, in the European Union. Only people with the role chosen by the owner can open the figures.'),
           ('No monitoring of people', 'The picking minutes that come from Stokka WMS belong to the order, never to the person who prepared it. TiTech HR only sends an average department cost, and only if the owner wants it.'),
           ('If Semaforo stops, you keep selling', 'Without the light, orders are confirmed as usual.')],
+    more_title='Guides to do the sums', more_lead='Even without Semaforo: formulas, examples and a free Excel template.',
+    more=[('/en/semaforo/guide/', 'Guide to Semaforo', 'How it works, from Excel to the light on the order.'),
+          ('/en/blog/cost-to-process-an-order/', 'What it costs to process an order', 'The four items to count and how to time the work.'),
+          ('/en/blog/b2b-minimum-order-value-how-to-calculate/', 'B2B minimum order value', 'The formula, the table and a calculator.'),
+          ('/en/blog/customer-profitability-excel-template/', 'Margin per customer in Excel', 'Five steps and the template to download.'),
+          ('/en/blog/cost-to-serve-unprofitable-customers/', 'Customers who cost more than they bring', 'How to spot them and what to offer.'),
+          ('/en/blog/free-delivery-threshold-wholesale/', 'Free delivery: from what amount', 'Threshold, charge or minimum order.'),
+          ('/en/blog/warehouse-labour-cost-per-hour/', 'What an hour in the warehouse costs', 'From the salary to the real cost.')],
     faq_title='Frequently asked questions',
     faq=[('I use another ERP. Is it useful for me?', 'The analysis is: an Excel or CSV file of your sales is enough. The light inside the order is only in TiTechERP today.'),
+         ("Can't I do it myself in Excel?", 'Yes, and it is a good way to start: there is a <a href="/en/blog/customer-profitability-excel-template/">free template</a>. Semaforo helps when costs change by item or weight, and when you want to know before confirming the order.'),
          ('Do I have to say no to small customers?', 'Hardly ever. A minimum quantity, a delivery charge or one delivery a week instead of three is usually enough. Semaforo tells you which of these will do.'),
          ("What if I don't know my costs?", 'You start from example values and correct them. The two that matter most are the courier cost, which is on the invoice, and the minutes to prepare an order, which you can time on ten orders.'),
          ('Are these the figures from my accounts?', 'No. Semaforo helps you decide on a single order: it leaves out rent, offices and taxes, and it does not replace your accounts or your accountant.'),
@@ -184,13 +202,24 @@ def try_it(p):
   <p class="note">%s</p>''' % (fields, esc(label), esc(title), ''.join('<li>%s</li>' % esc(a) for a in advice), sums, p['try_note'])
 
 
-def build(p):
+def faq_list(p):
+    return section('faq', p['faq_title'], '<div class="faq">\n' + '\n'.join(
+        '  <details class="faq__item"><summary class="m-text-7">%s<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">%s</p></details>' % (esc(q), a)
+        for q, a in p['faq']) + '\n</div>')
+
+
+def cards(items):
+    return '<div class="cards">%s</div>' % ''.join('<article class="card card--link"><h3 class="card__title"><a href="%s">%s</a></h3><p class="card__text">%s</p></article>' % (u, esc(t), esc(x)) for u, t, x in items)
+
+
+def render(p, body, paths, about, css=CSS):
+    """Writes one page: body inside the shell of the Stokka page. paths: the two addresses; about: JSON-LD nodes of this page."""
     lang, it = p['lang'], p['lang'] == 'it'
     src = open(os.path.join(ROOT, 'stokka' if it else 'en/stokka', 'index.html'), encoding='utf-8').read()
     head = src[:src.index('<script type="application/ld+json">')]
     nav = src[src.index('<body>'):src.index('<main id="main">')]
     foot = src[src.index('<footer id="footer"'):]
-    url = SITE + PATHS[lang]
+    url = SITE + paths[lang]
     head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % esc(p['title']), head, flags=re.S)
     for k, v in (('name="description"', p['description']), ('property="og:title"', p['title']), ('property="og:description"', p['description'])):
         head = re.sub(r'(<meta %s content=")[^"]*(")' % k, lambda m: m.group(1) + esc(v) + m.group(2), head, count=1)
@@ -198,36 +227,23 @@ def build(p):
     head = re.sub(r'(<meta property="og:url" content=")[^"]*(")', r'\g<1>%s\2' % url, head)
     head = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*"[^>]*>', '', head)
     head = head.replace('<link rel="icon" href="/favicon.ico"', ''.join(
-        '<link rel="alternate" hreflang="%s" href="%s">\n' % (h, SITE + PATHS[k]) for h, k in (('it-IT', 'it'), ('en', 'en'), ('x-default', 'it'))) + '<link rel="icon" href="/favicon.ico"', 1)
+        '<link rel="alternate" hreflang="%s" href="%s">\n' % (h, SITE + paths[k]) for h, k in (('it-IT', 'it'), ('en', 'en'), ('x-default', 'it'))) + '<link rel="icon" href="/favicon.ico"', 1)
     home, up = ('/', '/prodotti/') if it else ('/en/', '/en/products/')
+    crumbs = (home, up, PATHS[lang], paths[lang])[:len(p['crumbs'])]
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'TiTech Digital', 'url': SITE + '/'},
         {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb', 'itemListElement': [
-            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(zip(p['crumbs'], (home, up, PATHS[lang])))]},
+            {'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': SITE + u} for i, (n, u) in enumerate(zip(p['crumbs'], crumbs))]},
         {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': p['title'], 'description': p['description'], 'inLanguage': 'it-IT' if it else 'en',
          'datePublished': DATE, 'dateModified': DATE, 'publisher': {'@id': SITE + '/#organization'}},
-        {'@type': 'SoftwareApplication', 'name': 'Semaforo', 'url': url, 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Web', 'description': p['description'],
-         'publisher': {'@id': SITE + '/#organization'}},
+        *about,
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(a)}} for q, a in p['faq']]},
     ]}
-    ld = '<script type="application/ld+json">\n' + json.dumps(graph, ensure_ascii=False, indent=2) + '\n</script>\n' + CSS + '</head>\n'
-    lights = table(p['lights_cap'], p['lights_head'], p['lights_rows'])
-    for (name, *_), colour in zip(p['lights_rows'], ('#2fb36b', '#ffc02e', '#f0453a')):
-        lights = lights.replace('<th scope="row">%s' % name, '<th scope="row"><span class="sem-key" style="background:%s"></span>%s' % (colour, name))
-    body = '\n\n'.join([
-        section('prova' if it else 'try', p['try_title'], try_it(p), lead=p['try_lead']).replace('class="sect"', 'class="sect sect--paper"', 1),
-        section('colori' if it else 'colours', p['lights_title'], lights, lead=p['lights_lead']),
-        section('ordine' if it else 'order', p['in_title'], '<div class="sem-figs">%s</div>' % ''.join(figure(f, '(min-width: 900px) 48vw, 94vw') for f in p['figs']), lead=p['in_lead']),
-        section('iniziare' if it else 'start', p['two_title'], '<div class="sem-two">%s</div>' % table(p['two_cap'], p['two_head'], p['two_rows']), lead=p['two_lead']),
-        section('analisi' if it else 'analysis', p['how_title'], steps(p['how']), figure(p['shot'], '94vw'), lead=p['how_lead']),
-        section('dati' if it else 'data', p['data_title'], checks(p['data']), lead=p['data_lead']),
-        section('faq', p['faq_title'], '<div class="faq">\n' + '\n'.join(
-            '  <details class="faq__item"><summary class="m-text-7">%s<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">%s</p></details>' % (esc(q), a)
-            for q, a in p['faq']) + '\n</div>'),
-    ])
+    ld = '<script type="application/ld+json">\n' + json.dumps(graph, ensure_ascii=False, indent=2) + '\n</script>\n' + css + '</head>\n'
+    trail = ''.join('<li><a href="%s">%s</a></li>' % (u, esc(n)) for n, u in zip(p['crumbs'][:-1], crumbs)) + '<li aria-current="page">%s</li>' % esc(p['crumbs'][-1])
     main = '''<main id="main">
   <div class="shell page stokka-page sem-page">
-    <nav aria-label="%(crumbs_label)s"><ol class="crumbs"><li><a href="%(home)s">%(c1)s</a></li><li><a href="%(up)s">%(c2)s</a></li><li aria-current="page">%(c3)s</li></ol></nav>
+    <nav aria-label="%(crumbs_label)s"><ol class="crumbs">%(trail)s</ol></nav>
 
     <div class="head">
       <p class="sem-name">%(logo)sSemaforo</p>
@@ -250,15 +266,34 @@ def build(p):
     </section>
   </div>
 </main>
-''' % dict(crumbs_label=p['crumbs_label'], home=home, up=up, c1=p['crumbs'][0], c2=p['crumbs'][1], c3=p['crumbs'][2], logo=LOGO, h1=esc(p['h1']), lead=esc(p['lead']),
+''' % dict(crumbs_label=p['crumbs_label'], trail=trail, logo=LOGO, h1=esc(p['h1']), lead=esc(p['lead']),
            a1=p['cta1'][0], t1=esc(p['cta1'][1]), a2=p['cta2'][0], t2=esc(p['cta2'][1]), body=body,
            end_title=esc(p['end_title']), end_text=esc(p['end_text']), ea=p['end_cta'][0], et=esc(p['end_cta'][1]))
-    other = PATHS['en' if it else 'it']
+    other = paths['en' if it else 'it']
     nav = re.sub(r'(class="(?:nav|menu)__lang" href=")[^"]*(")', r'\g<1>%s\2' % other, nav)
-    out = os.path.join(ROOT, PATHS[lang].strip('/'))
+    out = os.path.join(ROOT, paths[lang].strip('/'))
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n').write(head + ld + nav + main + foot)
-    print('wrote', PATHS[lang])
+    print('wrote', paths[lang])
+
+
+def build(p):
+    it = p['lang'] == 'it'
+    lights = table(p['lights_cap'], p['lights_head'], p['lights_rows'])
+    for (name, *_), colour in zip(p['lights_rows'], ('#2fb36b', '#ffc02e', '#f0453a')):
+        lights = lights.replace('<th scope="row">%s' % name, '<th scope="row"><span class="sem-key" style="background:%s"></span>%s' % (colour, name))
+    body = '\n\n'.join([
+        section('prova' if it else 'try', p['try_title'], try_it(p), lead=p['try_lead']).replace('class="sect"', 'class="sect sect--paper"', 1),
+        section('colori' if it else 'colours', p['lights_title'], lights, lead=p['lights_lead']),
+        section('ordine' if it else 'order', p['in_title'], '<div class="sem-figs">%s</div>' % ''.join(figure(f, '(min-width: 900px) 48vw, 94vw') for f in p['figs']), lead=p['in_lead']),
+        section('iniziare' if it else 'start', p['two_title'], '<div class="sem-two">%s</div>' % table(p['two_cap'], p['two_head'], p['two_rows']), lead=p['two_lead']),
+        section('analisi' if it else 'analysis', p['how_title'], steps(p['how']), figure(p['shot'], '94vw'), lead=p['how_lead']),
+        section('dati' if it else 'data', p['data_title'], checks(p['data']), lead=p['data_lead']),
+        section('guide' if it else 'guides', p['more_title'], cards(p['more']), lead=p['more_lead']),
+        faq_list(p),
+    ])
+    render(p, body, PATHS, [{'@type': 'SoftwareApplication', 'name': 'Semaforo', 'url': SITE + PATHS[p['lang']], 'applicationCategory': 'BusinessApplication', 'operatingSystem': 'Web', 'description': p['description'],
+                             'publisher': {'@id': SITE + '/#organization'}}])
 
 
 if __name__ == '__main__':

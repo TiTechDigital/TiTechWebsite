@@ -295,7 +295,7 @@ def audit_page(p):
             continue
         path, _, anchor = href.partition('#')
         path = path.split('?', 1)[0]  # query strings (e.g. /contatti/?per=hr) point to the same page
-        target = file_for(SITE + path)
+        target = path.lstrip('/') if path.startswith('/assets/') else file_for(SITE + path)  # a file to download is not a page
         if not os.path.exists(os.path.join(ROOT, target)):
             problems.append('dead link: %s' % href)
         elif anchor and 'id="%s"' % anchor not in open(os.path.join(ROOT, target), encoding='utf-8').read():

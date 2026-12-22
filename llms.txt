@@ -14,6 +14,15 @@
 - [Servizi](https://www.titechdigital.it/servizi/): siti web, e-commerce, software su misura, applicazioni mobile, automazione con AI, SEO.
 - [Blog](https://www.titechdigital.it/blog/): guide su magazzino, WMS, gestionali e siti web.
 
+## Guide su margini e ordini (per grossisti e distributori)
+- [Guida a Semaforo](https://www.titechdigital.it/semaforo/guida/): file Excel da preparare, costi da scrivere, come leggere i risultati, cosa fare con un cliente in perdita.
+- [Quanto costa evadere un ordine](https://www.titechdigital.it/blog/quanto-costa-evadere-un-ordine/): formula, tempi da misurare, esempio su quattro ordini.
+- [Ordine minimo B2B](https://www.titechdigital.it/blog/ordine-minimo-b2b-come-calcolarlo/): costo di un ordine diviso margine percentuale; tabella e calcolatore.
+- [Cost to serve](https://www.titechdigital.it/blog/cost-to-serve-clienti-in-perdita/): perché due clienti con lo stesso fatturato rendono in modo opposto.
+- [Margine per cliente in Excel](https://www.titechdigital.it/blog/margine-per-cliente-excel-modello/): guida e modello gratuito da scaricare.
+- [Porto franco](https://www.titechdigital.it/blog/porto-franco-soglia-consegna-gratuita/): da che importo offrire la consegna gratuita.
+- [Costo orario di un magazziniere](https://www.titechdigital.it/blog/costo-orario-magazziniere-come-calcolarlo/): dallo stipendio lordo al costo per ora lavorata.
+
 ## Dove lavoriamo
 - Sede: Novara, Italia. Pagine locali: Novara, Vercelli, Como, Milano.
 - Per le imprese in Albania lavoriamo da remoto (nessun ufficio in Albania): [titech.al](https://www.titech.al/).

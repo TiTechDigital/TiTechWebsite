@@ -10,6 +10,7 @@
 
 ## Guide
 - [Blog](https://erp.titechdigital.it/blog/): cos'è un ERP, gestionale o ERP, gestionale open source, gestionale con magazzino integrato, come scegliere un gestionale, fattura elettronica, piano dei conti.
+- [Semaforo](https://www.titechdigital.it/semaforo/): luce su preventivi e ordini in TiTechERP che dice se conviene accettarli, dopo lavoro, corriere, resi e attesa dei pagamenti (servizio in più, a canone).
 - [Stokka Connection](https://erp.titechdigital.it/stokka-connection/): come gestionale e magazzino si scambiano articoli, giacenze, ordini e spedizioni.
 
 ## Chi siamo

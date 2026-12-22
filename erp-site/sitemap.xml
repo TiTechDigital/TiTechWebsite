@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://erp.titechdigital.it/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/funzioni/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/funzioni/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/features/"/>
   </url>
@@ -116,13 +116,13 @@
   </url>
   <url>
     <loc>https://erp.titechdigital.it/en/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/"/>
   </url>
   <url>
     <loc>https://erp.titechdigital.it/en/features/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://erp.titechdigital.it/en/features/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://erp.titechdigital.it/funzioni/"/>
   </url>
