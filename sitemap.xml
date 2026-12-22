@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://www.titechdigital.it/contatti/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/contatti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/contatti/"/>
@@ -201,7 +201,7 @@
   </url>
   <url>
     <loc>https://www.titechdigital.it/en/contact/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/contatti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/contatti/"/>
@@ -1995,17 +1995,31 @@
   </url>
   <url>
     <loc>https://www.titechdigital.it/prodotti/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/prodotti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/prodotti/"/>
   </url>
   <url>
     <loc>https://www.titechdigital.it/en/products/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/prodotti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/prodotti/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/semaforo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/semaforo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/semaforo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/semaforo/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/semaforo/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/semaforo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/semaforo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/semaforo/"/>
   </url>
   <url>
     <loc>https://www.titechdigital.it/blog/magazzino-gestionale-personale-insieme-pmi/</loc>

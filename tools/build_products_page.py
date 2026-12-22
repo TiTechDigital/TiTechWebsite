@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """The TiTech ecosystem page: /prodotti/ (IT) and /en/products/ (EN).
 
-Stokka WMS, TiTechERP and TiTech HR, how they connect, which one you need and the real status of each.
-Facts only from the product pages: stokka/, erp-site/ (Stokka Connection), hr-site/.
+Stokka WMS, TiTechERP, TiTech HR and Semaforo, how they connect, which one you need and the real status of each.
+Facts only from the product pages: stokka/, semaforo/, erp-site/ (Stokka Connection), hr-site/.
 Run: python tools/build_products_page.py   (then build_sitemap.py)"""
 import json
 import os
@@ -28,10 +28,10 @@ def products(items):
 
 IT = dict(
     lang='it', title="L'ecosistema TiTech: Stokka WMS, TiTechERP e TiTech HR",
-    description="Magazzino, gestionale e personale: Stokka WMS, TiTechERP e TiTech HR, sviluppati a Novara. Cosa fa ciascuno, come si collegano e lo stato reale di ogni prodotto.",
+    description="Magazzino, gestionale, personale e margini: Stokka WMS, TiTechERP, TiTech HR e Semaforo, sviluppati a Novara. Cosa fa ciascuno, come si collegano e a che punto è.",
     crumbs=('Home', 'Prodotti'), eyebrow='Prodotti',
     h1="Magazzino, gestionale e personale, sviluppati a Novara",
-    lead="Tre software che si usano da soli o insieme: Stokka WMS per il magazzino, TiTechERP per vendite, acquisti e contabilità, TiTech HR per il personale e le buste paga. Li sviluppiamo noi, quindi se ti serve una modifica la facciamo noi.",
+    lead="Software che si usano da soli o insieme: Stokka WMS per il magazzino, TiTechERP per vendite, acquisti e contabilità, TiTech HR per il personale e le buste paga, Semaforo per sapere quali ordini convengono. Li sviluppiamo noi, quindi se ti serve una modifica la facciamo noi.",
     cta1=('/contatti/?per=ecosistema', 'Parliamo della tua azienda'), cta2=('#come', 'Come si collegano'),
     items=[
         ('Magazzino', 'Stokka WMS', '/stokka/', "Il gestionale di magazzino cloud: segue la merce dal ricevimento alla spedizione, da computer e da palmare.",
@@ -43,12 +43,16 @@ IT = dict(
         ('Personale', 'TiTech HR', 'https://hr.titechdigital.it/', "Ferie, presenze, dipendenti e cedolini italiani, con i file per il consulente del lavoro.",
          ['Ferie, permessi, timbrature e turni', 'Cedolino italiano 2026', 'Libro Unico, F24, UniEmens e CU', 'Spazio del dipendente dal telefono', 'Italiano, inglese e albanese'],
          'Stato', 'aperto ai primi clienti; le paghe sono in prova con il consulente del lavoro.', 'Scopri TiTech HR'),
+        ('Margini', 'Semaforo', '/semaforo/', "Dice quanto resta davvero di ogni ordine, dopo lavoro, corriere, resi e attesa dei soldi.",
+         ['Luce verde, gialla o rossa su preventivi e ordini', 'Quanta merce o quanto trasporto serve per non perdere', 'Clienti e ordini che costano più di quanto rendono', 'Analisi da un file Excel, con qualsiasi gestionale'],
+         'Stato', 'aperto ai primi clienti; la luce sugli ordini è dentro TiTechERP.', 'Scopri Semaforo'),
     ],
     how_title='Come si collegano', how_lead="Ognuno fa il suo mestiere; i dati passano da soli, senza ricopiarli.",
     how_cap='Cosa passa tra i prodotti', how_head=['Da', 'A', 'Cosa passa'],
     how_rows=[('TiTechERP', 'Stokka WMS', "Articoli scelti e ordini di vendita confermati, da preparare e spedire."),
               ('Stokka WMS', 'TiTechERP', "Giacenze ogni 15 minuti (disponibile e prenotato) e spedizioni, da cui il gestionale prepara la bozza del documento di trasporto."),
               ('TiTech HR', 'TiTechERP', "Stessa piattaforma: i due si possono usare insieme; i dettagli si valutano caso per caso."),
+              ('TiTechERP', 'Semaforo', "Preventivi, ordini e consegne con i costi della merce; Semaforo risponde con il colore e il consiglio."),
               ('Stokka WMS', 'Claude e ChatGPT', "Giacenze e movimenti in lettura, e le operazioni che il tuo ruolo consente, con conferma."),
               ('Stokka WMS', 'Clienti e partner', "Ordini, avvisi di spedizione, fatture e conferme in EDI, via AS2, SFTP o API.")],
     how_more="Il collegamento tra gestionale e magazzino è spiegato in <a href=\"https://erp.titechdigital.it/stokka-connection/\">Stokka Connection</a>; il collegamento con l'AI in <a href=\"/stokka/stokka-per-claude-e-chatgpt/\">Stokka per Claude e ChatGPT</a>.",
@@ -58,12 +62,13 @@ IT = dict(
                 ("Ordini, fatture e contabilità sono su programmi diversi o su fogli Excel", 'TiTechERP'),
                 ("Le ferie si chiedono su WhatsApp e il consulente ricopia presenze e buste paga", 'TiTech HR'),
                 ("Il magazzino deve parlare con il gestionale, senza ricopiare ordini e DDT", 'TiTechERP con Stokka WMS'),
-                ("Vuoi un solo fornitore per magazzino, gestionale e personale", "Tutti e tre, un passo alla volta")],
+                ("Spedisci tanti ordini piccoli e a fine mese resta poco", 'Semaforo, anche solo con un Excel'),
+                ("Vuoi un solo fornitore per magazzino, gestionale e personale", "Tutti, un passo alla volta")],
     why_title='Perché un solo ecosistema',
     why=["<p><strong>Un solo fornitore che sviluppa.</strong> Non rivendiamo software di altri: se un cliente o un partner chiede un campo in più, lo aggiungiamo noi.</p>",
          "<p><strong>Dati in Europa.</strong> I server sono nell'Unione europea, con copie di sicurezza giornaliere cifrate.</p>",
          "<p><strong>Un passo alla volta.</strong> Si parte da un prodotto e si aggiungono gli altri quando servono, senza rifare il lavoro già fatto.</p>"],
-    faq=[("Devo comprare tutti e tre i prodotti?", "No. Ognuno funziona da solo. Si collegano quando li usi insieme."),
+    faq=[("Devo comprare tutti i prodotti?", "No. Parti da quello che ti serve e aggiungi gli altri quando vuoi. Solo la luce di Semaforo sugli ordini ha bisogno di TiTechERP; la sua analisi da Excel no."),
          ("Stokka WMS funziona con un gestionale diverso da TiTechERP?", "Sì: si collega ad altri gestionali con EDI o API. Con TiTechERP il collegamento è già pronto."),
          ("Dove sono i dati?", "Su server nell'Unione europea, con copie di sicurezza giornaliere cifrate. Ogni utente vede solo quello che il suo ruolo consente."),
          ("Come si chiede una demo?", "Dal <a href=\"/contatti/?per=ecosistema&amp;cosa=demo\">modulo dei contatti</a>: scegli il prodotto, e ti mostriamo il software sui tuoi casi.")],
@@ -74,10 +79,10 @@ IT = dict(
 
 EN = dict(
     lang='en', title='The TiTech ecosystem: Stokka WMS, TiTechERP and TiTech HR',
-    description='Warehouse, ERP and people: Stokka WMS, TiTechERP and TiTech HR, built in Novara, Italy. What each does, how they connect and the real status of each product.',
+    description='Warehouse, ERP, people and margins: Stokka WMS, TiTechERP, TiTech HR and Semaforo, built in Novara, Italy. What each does, how they connect and its real status.',
     crumbs=('Home', 'Products'), eyebrow='Products',
     h1='Warehouse, ERP and people, built in Novara',
-    lead="Three pieces of software you can use on their own or together: Stokka WMS for the warehouse, TiTechERP for sales, purchasing and accounting, TiTech HR for people and payroll. We build them ourselves, so if you need a change, we make it.",
+    lead="Software you can use on its own or together: Stokka WMS for the warehouse, TiTechERP for sales, purchasing and accounting, TiTech HR for people and payroll, Semaforo to know which orders pay. We build them ourselves, so if you need a change, we make it.",
     cta1=('/en/contact/?per=ecosistema', "Let's talk about your company"), cta2=('#how', 'How they connect'),
     items=[
         ('Warehouse', 'Stokka WMS', '/en/stokka/', 'The cloud warehouse management system: it follows goods from receiving to shipping, on desktop and handheld.',
@@ -89,27 +94,32 @@ EN = dict(
         ('People', 'TiTech HR', 'https://hr.titechdigital.it/en/', 'Time off, attendance, employees and Italian payslips, with the files for the payroll consultant.',
          ['Time off, clock-ins and shifts', '2026 Italian payslip', 'Libro Unico, F24, UniEmens and CU', 'Employee space on the phone', 'Italian, English and Albanian'],
          'Status', 'open to the first clients; payroll is being tested with the payroll consultant.', 'Discover TiTech HR'),
+        ('Margins', 'Semaforo', '/en/semaforo/', 'It tells you what is really left of every order after labour, courier, returns and waiting to be paid.',
+         ['Green, yellow or red light on quotations and orders', 'How much more to sell, or charge for delivery, to stop losing', 'Customers and orders that cost more than they earn', 'Analysis from an Excel file, with any ERP'],
+         'Status', 'open to the first clients; the light on orders is inside TiTechERP.', 'Discover Semaforo'),
     ],
     how_title='How they connect', how_lead='Each one does its own job; data moves by itself, with no re-typing.',
     how_cap='What moves between the products', how_head=['From', 'To', 'What moves'],
     how_rows=[('TiTechERP', 'Stokka WMS', 'Selected items and confirmed sales orders, to pick and ship.'),
               ('Stokka WMS', 'TiTechERP', 'Stock every 15 minutes (available and reserved) and shipments, from which the ERP drafts the delivery note.'),
               ('TiTech HR', 'TiTechERP', 'Same platform: the two can be used together; details are assessed case by case.'),
+              ('TiTechERP', 'Semaforo', 'Quotations, orders and deliveries with the cost of the goods; Semaforo answers with the colour and the advice.'),
               ('Stokka WMS', 'Claude and ChatGPT', 'Stock and movements to read, and the operations your role allows, with confirmation.'),
               ('Stokka WMS', 'Customers and partners', 'Orders, despatch advice, invoices and confirmations over EDI, via AS2, SFTP or API.')],
     how_more="The ERP and warehouse link is explained in <a href=\"https://erp.titechdigital.it/en/stokka-connection/\">Stokka Connection</a>; the AI link in <a href=\"/en/stokka/claude-and-chatgpt/\">Stokka for Claude and ChatGPT</a>.",
-    which_title='Where to start', which_lead="You don't need all three: start from the problem that costs you most.",
+    which_title='Where to start', which_lead="You don't need them all: start from the problem that costs you most.",
     which_cap='Which product for which problem', which_head=['If today', 'Start with'],
     which_rows=[("Stock doesn't add up, picks go wrong, the stock count stops the warehouse", 'Stokka WMS'),
                 ('Orders, invoices and accounts live in different programs or in Excel', 'TiTechERP'),
                 ('Time off is requested on WhatsApp and the consultant re-types attendance and payslips', 'TiTech HR'),
                 ('The warehouse must talk to the ERP, without re-typing orders and delivery notes', 'TiTechERP with Stokka WMS'),
-                ('You want one supplier for warehouse, ERP and people', 'All three, one step at a time')],
+                ('You ship many small orders and little is left at the end of the month', 'Semaforo, even with just an Excel file'),
+                ('You want one supplier for warehouse, ERP and people', 'All of them, one step at a time')],
     why_title='Why one ecosystem',
     why=["<p><strong>One supplier who builds.</strong> We don't resell other people's software: if a customer or partner asks for an extra field, we add it ourselves.</p>",
          "<p><strong>Data in Europe.</strong> Servers are in the European Union, with daily encrypted backups.</p>",
          "<p><strong>One step at a time.</strong> Start with one product and add the others when you need them, without redoing the work.</p>"],
-    faq=[('Do I need to buy all three products?', 'No. Each works on its own. They connect when you use them together.'),
+    faq=[('Do I need to buy all the products?', 'No. Start with the one you need and add the others when you want. Only the Semaforo light on orders needs TiTechERP; its analysis from Excel does not.'),
          ('Does Stokka WMS work with an ERP other than TiTechERP?', 'Yes: it connects to other ERPs via EDI or API. With TiTechERP the connection is ready.'),
          ('Where is the data?', 'On servers in the European Union, with daily encrypted backups. Each user sees only what their role allows.'),
          ('How do I ask for a demo?', 'Through the <a href="/en/contact/?per=ecosistema&amp;cosa=demo">contact form</a>: pick the product and we show you the software on your own cases.')],
@@ -120,7 +130,7 @@ EN = dict(
 
 CSS = """<style>
 .eco{display:grid;gap:16px}
-@media (min-width:980px){.eco{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .eco__item{display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid color-mix(in srgb,currentColor 14%,transparent);border-radius:14px}
 .eco__kind{margin:0;font-size:13px;font-weight:600;color:#8fb0ff}
 .eco__name{margin:0;font-family:var(--font-1);font-size:26px;letter-spacing:-.02em}
@@ -154,14 +164,14 @@ def build(p):
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'TiTech Digital', 'url': SITE + '/'},
         {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': p['title'], 'description': p['description'], 'inLanguage': 'it-IT' if lang == 'it' else 'en',
-         'datePublished': DATE, 'dateModified': DATE, 'publisher': {'@id': SITE + '/#organization'}},
+         'datePublished': DATE, 'dateModified': '2026-12-22', 'publisher': {'@id': SITE + '/#organization'}},
         {'@type': 'ItemList', 'name': p['h1'], 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': it[1], 'url': it[2] if it[2].startswith('http') else SITE + it[2]} for i, it in enumerate(p['items'])]},
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(a)}} for q, a in p['faq']]},
     ]}
     ld = '<script type="application/ld+json">\n' + json.dumps(graph, ensure_ascii=False, indent=2) + '\n</script>\n' + CSS + '</head>\n'
     how_id = 'come' if lang == 'it' else 'how'
     body = '\n\n'.join([
-        section('prodotti' if lang == 'it' else 'products', 'Stokka WMS · TiTechERP · TiTech HR', products(p['items'])),
+        section('prodotti' if lang == 'it' else 'products', 'Cosa facciamo' if lang == 'it' else 'What we make', products(p['items'])),
         section(how_id, p['how_title'], table(p['how_cap'], p['how_head'], p['how_rows']), prose(p['how_more']), lead=p['how_lead']),
         section('partire' if lang == 'it' else 'start', p['which_title'], table(p['which_cap'], p['which_head'], p['which_rows']), lead=p['which_lead']),
         section('perche' if lang == 'it' else 'why', p['why_title'], '<div class="eco-why prose">%s</div>' % ''.join(p['why'])),

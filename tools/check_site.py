@@ -313,11 +313,13 @@ def audit_page(p):
     # "no prices published" is a rule of the site, so the euro sign is banned in
     # every shape that renders as one: the character and the entities behind it.
     # Exception: the pricing article legitimately discusses budget ranges and
-    # uses euro amounts for transparency; it is the only page allowed to do so.
+    # uses euro amounts for transparency, and the calculators need the unit.
+    # The Semaforo page is a calculator too: it still must not state the price.
     euro_allowed = p.rel in ('blog/quanto-costa-sito-web-italia-2026/index.html',
                             'en/blog/website-cost-italy-2026/index.html',
                             'strumenti/calcolo-costo-sito-web/index.html',
-                            'en/tools/website-cost-calculator/index.html')
+                            'en/tools/website-cost-calculator/index.html',
+                            'semaforo/index.html', 'en/semaforo/index.html')
     checks = [(r'\ufffd', 'replacement character (encoding damage)'),
               (r'\ufeff', 'byte order mark')]
     if not euro_allowed:
