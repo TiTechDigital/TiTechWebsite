@@ -374,6 +374,8 @@ def build(p):
     head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % esc(p['title']), head, flags=re.S)
     for k, v in (('name="description"', p['description']), ('property="og:title"', p['title']), ('property="og:description"', p['description']), ('property="og:url"', url)):
         head = re.sub(r'(<meta %s content=")[^"]*(")' % k, lambda m: m.group(1) + esc(v) + m.group(2), head, count=1)
+    head = re.sub(r'(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*(")', r'\g<1>%s\2' % (SITE + '/assets/img/tijarvis/share-1200x630.jpg'), head)
+    head = head.replace('property="og:image:type" content="image/png"', 'property="og:image:type" content="image/jpeg"')
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', r'\g<1>%s\2' % url, head)
     head = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*"[^>]*>', '', head)
     head = head.replace('<link rel="icon" href="/favicon.ico"', ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (h, SITE + PATHS[k]) for h, k in (('it-IT', 'it'), ('en', 'en'), ('x-default', 'it'))) + '<link rel="icon" href="/favicon.ico"', 1)
