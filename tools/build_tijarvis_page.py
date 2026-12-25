@@ -370,9 +370,9 @@ def film(p):
     """A plain picture with a play button lies over the player: some phones draw an unplayed video as a black box."""
     v = '/assets/video/tijarvis/film-%s' % p['lang']
     pic = '/assets/img/tijarvis/cover-1400.webp'
-    return ('<div class="tj-screen"><video class="tj-film" data-film controls playsinline preload="metadata" width="1280" height="720" poster="%s" aria-label="%s"><source src="%s.mp4" type="video/mp4"><track kind="captions" src="%s.vtt" srclang="%s" label="%s"></video>'
+    return ('<div class="tj-screen"><video class="tj-film" data-film controls playsinline preload="metadata" width="1280" height="720" poster="%s" aria-label="%s"><source src="%s.mp4?v=2" type="video/mp4"><track kind="captions" src="%s.vtt" srclang="%s" label="%s"></video>'
             '<button type="button" class="tj-cover" data-cover hidden aria-label="%s"><img src="%s" width="1400" height="788" alt="" decoding="async"><span aria-hidden="true"></span></button></div>'
-            '\n<p class="tj-open"><a href="%s.mp4">%s</a></p>') % (pic, esc(p['film_label']), v, v, p['lang'], p['subs'], esc(p['film_play']), pic, v, esc(p['film_open']))
+            '\n<p class="tj-open"><a href="%s.mp4?v=2">%s</a></p>') % (pic, esc(p['film_label']), v, v, p['lang'], p['subs'], esc(p['film_play']), pic, v, esc(p['film_open']))
 
 
 def install(p):
