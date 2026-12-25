@@ -137,9 +137,15 @@ if (stage) {
 }
 
 // "Watch it in the film" starts the film at that moment.
-const film = document.querySelector('[data-film]');
+const film = document.querySelector('[data-film]'), cover = document.querySelector('[data-cover]');
+const uncover = () => { if (cover) cover.hidden = true; };
+if (film && cover) {
+  cover.hidden = false;
+  cover.addEventListener('click', () => { uncover(); film.focus({ preventScroll: true }); film.play().catch(() => { /* the person presses play */ }); });
+  film.addEventListener('play', uncover);
+}
 if (film) document.addEventListener('click', (e) => {
-  const a = e.target.closest('a[data-at]'); if (!a) return; e.preventDefault(); const at = Number(a.dataset.at), go = () => { film.currentTime = at; };
+  const a = e.target.closest('a[data-at]'); if (!a) return; e.preventDefault(); uncover(); const at = Number(a.dataset.at), go = () => { film.currentTime = at; };
   if (film.readyState > 0) go(); else { film.addEventListener('loadedmetadata', go, { once: true }); film.preload = 'metadata'; }
   film.scrollIntoView({ behavior: still.matches ? 'auto' : 'smooth', block: 'center' }); film.focus({ preventScroll: true }); film.play().catch(() => { /* the person presses play */ });
 });
