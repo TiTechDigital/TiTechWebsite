@@ -260,8 +260,9 @@ CSS = """<style>
 .tj-cover{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:var(--radius-1);overflow:hidden;background:#000;cursor:pointer}
 .tj-cover[hidden]{display:none}
 .tj-cover img{display:block;width:100%;height:100%;object-fit:cover}
-.tj-cover span{position:absolute;left:50%;top:78%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(8,12,22,.72);border:2px solid #fff}
-.tj-cover span::after{content:"";position:absolute;left:27px;top:20px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
+.tj-cover span{position:absolute;left:50%;top:50%;width:72px;height:72px;transform:translate(-50%,-50%);border-radius:50%;background:rgba(8,12,22,.72);border:2px solid #fff}
+.tj-cover span::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #fff}
+@media (max-width:480px){.tj-cover span{width:60px;height:60px}.tj-cover span::after{border-width:11px 0 11px 18px}}
 .tj-open{margin-top:12px;font-size:15px}
 .tj-open a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .tj-can{display:grid;gap:clamp(44px,5.4vw,76px) clamp(20px,2.6vw,40px)}
@@ -368,7 +369,7 @@ def abilities(p):
 def film(p):
     """A plain picture with a play button lies over the player: some phones draw an unplayed video as a black box."""
     v = '/assets/video/tijarvis/film-%s' % p['lang']
-    pic = '/assets/img/tijarvis/film-1400.webp'
+    pic = '/assets/img/tijarvis/cover-1400.webp'
     return ('<div class="tj-screen"><video class="tj-film" data-film controls playsinline preload="metadata" width="1280" height="720" poster="%s" aria-label="%s"><source src="%s.mp4" type="video/mp4"><track kind="captions" src="%s.vtt" srclang="%s" label="%s"></video>'
             '<button type="button" class="tj-cover" data-cover hidden aria-label="%s"><img src="%s" width="1400" height="788" alt="" decoding="async"><span aria-hidden="true"></span></button></div>'
             '\n<p class="tj-open"><a href="%s.mp4">%s</a></p>') % (pic, esc(p['film_label']), v, v, p['lang'], p['subs'], esc(p['film_play']), pic, v, esc(p['film_open']))
