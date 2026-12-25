@@ -49,7 +49,7 @@
       "description": "Magazzino, gestionale, personale e margini: Stokka WMS, TiTechERP, TiTech HR e Semaforo, sviluppati a Novara. Cosa fa ciascuno, come si collegano e a che punto è.",
       "inLanguage": "it-IT",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@id": "https://www.titechdigital.it/#organization"
       }
@@ -81,6 +81,12 @@
           "position": 4,
           "name": "Semaforo",
           "url": "https://www.titechdigital.it/semaforo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "TiJarvis",
+          "url": "https://www.titechdigital.it/tijarvis/"
         }
       ]
     },
@@ -127,7 +133,7 @@
 </script>
 <style>
 .eco{display:grid;gap:16px}
-@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}.eco__item:last-child:nth-child(odd){grid-column:1/-1}}
 .eco__item{display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid color-mix(in srgb,currentColor 14%,transparent);border-radius:14px}
 .eco__kind{margin:0;font-size:13px;font-weight:600;color:#8fb0ff}
 .eco__name{margin:0;font-family:var(--font-1);font-size:26px;letter-spacing:-.02em}
@@ -201,6 +207,7 @@
   <article class="eco__item"><p class="eco__kind">Gestionale</p><h3 class="eco__name"><a href="https://erp.titechdigital.it/">TiTechERP</a></h3><p class="eco__text">Il gestionale per le aziende italiane: vendite, acquisti, contabilità con piano dei conti italiano e fattura elettronica.</p><ul class="eco__list"><li>Piano dei conti italiano</li><li>Fattura elettronica</li><li>Ordini, DDT e fatture</li><li>Magazzino collegato a Stokka WMS</li><li>Demo online</li></ul><p class="eco__status"><span>Stato</span> disponibile, con demo online.</p><a class="m-link" href="https://erp.titechdigital.it/"><span class="m-link__label">Scopri TiTechERP</span></a></article>
   <article class="eco__item"><p class="eco__kind">Personale</p><h3 class="eco__name"><a href="https://hr.titechdigital.it/">TiTech HR</a></h3><p class="eco__text">Ferie, presenze, dipendenti e cedolini italiani, con i file per il consulente del lavoro.</p><ul class="eco__list"><li>Ferie, permessi, timbrature e turni</li><li>Cedolino italiano 2026</li><li>Libro Unico, F24, UniEmens e CU</li><li>Spazio del dipendente dal telefono</li><li>Italiano, inglese e albanese</li></ul><p class="eco__status"><span>Stato</span> aperto ai primi clienti; le paghe sono in prova con il consulente del lavoro.</p><a class="m-link" href="https://hr.titechdigital.it/"><span class="m-link__label">Scopri TiTech HR</span></a></article>
   <article class="eco__item"><p class="eco__kind">Margini</p><h3 class="eco__name"><a href="/semaforo/">Semaforo</a></h3><p class="eco__text">Dice quanto resta davvero di ogni ordine, dopo lavoro, corriere, resi e attesa dei soldi.</p><ul class="eco__list"><li>Luce verde, gialla o rossa su preventivi e ordini</li><li>Quanta merce o quanto trasporto serve per non perdere</li><li>Clienti e ordini che costano più di quanto rendono</li><li>Analisi da un file Excel, con qualsiasi gestionale</li></ul><p class="eco__status"><span>Stato</span> aperto ai primi clienti; la luce sugli ordini è dentro TiTechERP.</p><a class="m-link" href="/semaforo/"><span class="m-link__label">Scopri Semaforo</span></a></article>
+  <article class="eco__item"><p class="eco__kind">Assistente vocale</p><h3 class="eco__name"><a href="/tijarvis/">TiJarvis</a></h3><p class="eco__text">Tu parli e lui usa il computer: apre programmi, risponde alle mail, prende appunti e crea siti. È gratuito e non dipende dagli altri prodotti.</p><ul class="eco__list"><li>Mouse, tastiera e schermo, a voce</li><li>Mail lette e scritte, con il tuo sì prima di inviare</li><li>Appunti delle riunioni con decisioni e cose da fare</li><li>Il tuo computer dal telefono</li><li>Italiano, inglese e albanese</li></ul><p class="eco__status"><span>Stato</span> gratis per Windows e Arch Linux; serve un tuo abbonamento a Claude o ChatGPT.</p><a class="m-link" href="/tijarvis/"><span class="m-link__label">Scopri TiJarvis</span></a></article>
 </div>
 </section>
 
@@ -241,6 +248,7 @@
       <tr><th scope="row">Le ferie si chiedono su WhatsApp e il consulente ricopia presenze e buste paga</th><td>TiTech HR</td></tr>
       <tr><th scope="row">Il magazzino deve parlare con il gestionale, senza ricopiare ordini e DDT</th><td>TiTechERP con Stokka WMS</td></tr>
       <tr><th scope="row">Spedisci tanti ordini piccoli e a fine mese resta poco</th><td>Semaforo, anche solo con un Excel</td></tr>
+      <tr><th scope="row">Vuoi usare il computer a voce, mail e appunti compresi</th><td>TiJarvis, che è gratuito</td></tr>
       <tr><th scope="row">Vuoi un solo fornitore per magazzino, gestionale e personale</th><td>Tutti, un passo alla volta</td></tr>
     </tbody>
   </table>

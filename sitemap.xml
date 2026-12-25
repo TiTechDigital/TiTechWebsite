@@ -1995,14 +1995,14 @@
   </url>
   <url>
     <loc>https://www.titechdigital.it/prodotti/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/prodotti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/prodotti/"/>
   </url>
   <url>
     <loc>https://www.titechdigital.it/en/products/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/prodotti/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/products/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/prodotti/"/>
@@ -2015,11 +2015,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/semaforo/"/>
   </url>
   <url>
+    <loc>https://www.titechdigital.it/tijarvis/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/tijarvis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/tijarvis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/tijarvis/"/>
+  </url>
+  <url>
     <loc>https://www.titechdigital.it/en/semaforo/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/semaforo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/semaforo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/semaforo/"/>
+  </url>
+  <url>
+    <loc>https://www.titechdigital.it/en/tijarvis/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/tijarvis/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/tijarvis/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/tijarvis/"/>
   </url>
   <url>
     <loc>https://www.titechdigital.it/blog/magazzino-gestionale-personale-insieme-pmi/</loc>

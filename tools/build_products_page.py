@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """The TiTech ecosystem page: /prodotti/ (IT) and /en/products/ (EN).
 
-Stokka WMS, TiTechERP, TiTech HR and Semaforo, how they connect, which one you need and the real status of each.
-Facts only from the product pages: stokka/, semaforo/, erp-site/ (Stokka Connection), hr-site/.
+Stokka WMS, TiTechERP, TiTech HR, Semaforo and TiJarvis, how they connect, which one you need and the real status of each.
+Facts only from the product pages: stokka/, semaforo/, tijarvis/, erp-site/ (Stokka Connection), hr-site/.
 Run: python tools/build_products_page.py   (then build_sitemap.py)"""
 import json
 import os
@@ -46,6 +46,9 @@ IT = dict(
         ('Margini', 'Semaforo', '/semaforo/', "Dice quanto resta davvero di ogni ordine, dopo lavoro, corriere, resi e attesa dei soldi.",
          ['Luce verde, gialla o rossa su preventivi e ordini', 'Quanta merce o quanto trasporto serve per non perdere', 'Clienti e ordini che costano più di quanto rendono', 'Analisi da un file Excel, con qualsiasi gestionale'],
          'Stato', 'aperto ai primi clienti; la luce sugli ordini è dentro TiTechERP.', 'Scopri Semaforo'),
+        ('Assistente vocale', 'TiJarvis', '/tijarvis/', "Tu parli e lui usa il computer: apre programmi, risponde alle mail, prende appunti e crea siti. È gratuito e non dipende dagli altri prodotti.",
+         ['Mouse, tastiera e schermo, a voce', 'Mail lette e scritte, con il tuo sì prima di inviare', 'Appunti delle riunioni con decisioni e cose da fare', 'Il tuo computer dal telefono', 'Italiano, inglese e albanese'],
+         'Stato', 'gratis per Windows e Arch Linux; serve un tuo abbonamento a Claude o ChatGPT.', 'Scopri TiJarvis'),
     ],
     how_title='Come si collegano', how_lead="Ognuno fa il suo mestiere; i dati passano da soli, senza ricopiarli.",
     how_cap='Cosa passa tra i prodotti', how_head=['Da', 'A', 'Cosa passa'],
@@ -63,6 +66,7 @@ IT = dict(
                 ("Le ferie si chiedono su WhatsApp e il consulente ricopia presenze e buste paga", 'TiTech HR'),
                 ("Il magazzino deve parlare con il gestionale, senza ricopiare ordini e DDT", 'TiTechERP con Stokka WMS'),
                 ("Spedisci tanti ordini piccoli e a fine mese resta poco", 'Semaforo, anche solo con un Excel'),
+                ("Vuoi usare il computer a voce, mail e appunti compresi", 'TiJarvis, che è gratuito'),
                 ("Vuoi un solo fornitore per magazzino, gestionale e personale", "Tutti, un passo alla volta")],
     why_title='Perché un solo ecosistema',
     why=["<p><strong>Un solo fornitore che sviluppa.</strong> Non rivendiamo software di altri: se un cliente o un partner chiede un campo in più, lo aggiungiamo noi.</p>",
@@ -97,6 +101,9 @@ EN = dict(
         ('Margins', 'Semaforo', '/en/semaforo/', 'It tells you what is really left of every order after labour, courier, returns and waiting to be paid.',
          ['Green, yellow or red light on quotations and orders', 'How much more to sell, or charge for delivery, to stop losing', 'Customers and orders that cost more than they earn', 'Analysis from an Excel file, with any ERP'],
          'Status', 'open to the first clients; the light on orders is inside TiTechERP.', 'Discover Semaforo'),
+        ('Voice assistant', 'TiJarvis', '/en/tijarvis/', 'You talk and he runs the computer: he opens programs, answers mails, takes notes and builds websites. He is free and does not depend on the other products.',
+         ['Mouse, keyboard and screen, by voice', 'Mails read and written, with your yes before sending', 'Meeting notes with decisions and things to do', 'Your computer on your phone', 'English, Italian and Albanian'],
+         'Status', 'free for Windows and Arch Linux; you need your own Claude or ChatGPT plan.', 'Discover TiJarvis'),
     ],
     how_title='How they connect', how_lead='Each one does its own job; data moves by itself, with no re-typing.',
     how_cap='What moves between the products', how_head=['From', 'To', 'What moves'],
@@ -114,6 +121,7 @@ EN = dict(
                 ('Time off is requested on WhatsApp and the consultant re-types attendance and payslips', 'TiTech HR'),
                 ('The warehouse must talk to the ERP, without re-typing orders and delivery notes', 'TiTechERP with Stokka WMS'),
                 ('You ship many small orders and little is left at the end of the month', 'Semaforo, even with just an Excel file'),
+                ('You want to use the computer by voice, mails and notes included', 'TiJarvis, which is free'),
                 ('You want one supplier for warehouse, ERP and people', 'All of them, one step at a time')],
     why_title='Why one ecosystem',
     why=["<p><strong>One supplier who builds.</strong> We don't resell other people's software: if a customer or partner asks for an extra field, we add it ourselves.</p>",
@@ -130,7 +138,7 @@ EN = dict(
 
 CSS = """<style>
 .eco{display:grid;gap:16px}
-@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}.eco__item:last-child:nth-child(odd){grid-column:1/-1}}
 .eco__item{display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid color-mix(in srgb,currentColor 14%,transparent);border-radius:14px}
 .eco__kind{margin:0;font-size:13px;font-weight:600;color:#8fb0ff}
 .eco__name{margin:0;font-family:var(--font-1);font-size:26px;letter-spacing:-.02em}
@@ -164,7 +172,7 @@ def build(p):
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'TiTech Digital', 'url': SITE + '/'},
         {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': p['title'], 'description': p['description'], 'inLanguage': 'it-IT' if lang == 'it' else 'en',
-         'datePublished': DATE, 'dateModified': '2026-12-22', 'publisher': {'@id': SITE + '/#organization'}},
+         'datePublished': DATE, 'dateModified': '2026-12-25', 'publisher': {'@id': SITE + '/#organization'}},
         {'@type': 'ItemList', 'name': p['h1'], 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': it[1], 'url': it[2] if it[2].startswith('http') else SITE + it[2]} for i, it in enumerate(p['items'])]},
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(a)}} for q, a in p['faq']]},
     ]}

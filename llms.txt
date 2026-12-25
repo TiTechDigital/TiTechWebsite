@@ -1,6 +1,6 @@
 # TiTech Digital
 
-> TiTech Digital è un'azienda di Novara (Italia, partita IVA IT02829190038) che sviluppa software e siti web per le imprese. Ha prodotti propri: Stokka WMS (software di magazzino in cloud), TiTechERP (gestionale), TiTech HR (personale e paghe) e Semaforo (guadagno reale di ogni ordine). Offre anche siti web, e-commerce, software su misura, automazione con AI e SEO. Contatto: info@titechdigital.it.
+> TiTech Digital è un'azienda di Novara (Italia, partita IVA IT02829190038) che sviluppa software e siti web per le imprese. Ha prodotti propri: Stokka WMS (software di magazzino in cloud), TiTechERP (gestionale), TiTech HR (personale e paghe), Semaforo (guadagno reale di ogni ordine) e TiJarvis (assistente vocale gratuito per il computer). Offre anche siti web, e-commerce, software su misura, automazione con AI e SEO. Contatto: info@titechdigital.it.
 
 ## Prodotti
 - [Stokka WMS](https://www.titechdigital.it/stokka/): software di magazzino sviluppato da TiTech Digital. Ricevimento, ubicazioni, picking, spedizioni, inventari, tracciabilità, uso da palmare anche senza rete.
@@ -9,6 +9,7 @@
 - [TiTechERP](https://erp.titechdigital.it/): gestionale completo, non solo per la logistica: contabilità con piano dei conti italiano, vendite, acquisti, magazzino e produzione. Il collegamento con Stokka WMS è una parte in più per chi ha un magazzino. Lo stato di ogni funzione (pronta, in prova, in sviluppo) è scritto nella pagina Funzioni.
 - [TiTech HR](https://www.titechdigital.it/stokka/titechhr/): software per personale, ferie, note spese, selezione e calcolo del cedolino italiano; piano gratuito fino a 5 dipendenti; in prova, su richiesta. LUL, UniEmens, F24 e CU restano al consulente del lavoro.
 - [Semaforo](https://www.titechdigital.it/semaforo/): calcola quanto resta di ogni ordine dopo merce, lavoro, corriere, resi e attesa dei pagamenti, per grossisti e distributori. Analisi da file Excel con qualsiasi gestionale; luce verde, gialla o rossa su preventivi e ordini solo dentro TiTechERP. Aperto ai primi clienti.
+- [TiJarvis](https://www.titechdigital.it/tijarvis/): assistente vocale gratuito per Windows 10/11 e Arch Linux, in italiano, inglese e albanese. Usa mouse, tastiera e schermo, legge e scrive mail, prende appunti delle riunioni, crea siti con Claude, comanda luci e riscaldamento, si usa anche dal telefono. Ascolto e voce funzionano sul computer; per ragionare serve un proprio abbonamento a Claude o ChatGPT. Codice pubblico su https://github.com/TiTechDigital/Jarvis. TiTech Digital non è partner di Anthropic né di OpenAI.
 
 ## Servizi
 - [Servizi](https://www.titechdigital.it/servizi/): siti web, e-commerce, software su misura, applicazioni mobile, automazione con AI, SEO.

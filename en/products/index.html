@@ -49,7 +49,7 @@
       "description": "Warehouse, ERP, people and margins: Stokka WMS, TiTechERP, TiTech HR and Semaforo, built in Novara, Italy. What each does, how they connect and its real status.",
       "inLanguage": "en",
       "datePublished": "2026-12-18",
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "publisher": {
         "@id": "https://www.titechdigital.it/#organization"
       }
@@ -81,6 +81,12 @@
           "position": 4,
           "name": "Semaforo",
           "url": "https://www.titechdigital.it/en/semaforo/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "TiJarvis",
+          "url": "https://www.titechdigital.it/en/tijarvis/"
         }
       ]
     },
@@ -127,7 +133,7 @@
 </script>
 <style>
 .eco{display:grid;gap:16px}
-@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:980px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}.eco__item:last-child:nth-child(odd){grid-column:1/-1}}
 .eco__item{display:flex;flex-direction:column;gap:10px;padding:26px;border:1px solid color-mix(in srgb,currentColor 14%,transparent);border-radius:14px}
 .eco__kind{margin:0;font-size:13px;font-weight:600;color:#8fb0ff}
 .eco__name{margin:0;font-family:var(--font-1);font-size:26px;letter-spacing:-.02em}
@@ -201,6 +207,7 @@
   <article class="eco__item"><p class="eco__kind">ERP</p><h3 class="eco__name"><a href="https://erp.titechdigital.it/en/">TiTechERP</a></h3><p class="eco__text">The ERP for companies in Italy: sales, purchasing and accounting with the Italian chart of accounts and e-invoicing.</p><ul class="eco__list"><li>Italian chart of accounts</li><li>Italian e-invoicing</li><li>Orders, delivery notes and invoices</li><li>Warehouse linked to Stokka WMS</li><li>Online demo</li></ul><p class="eco__status"><span>Status</span> available, with an online demo.</p><a class="m-link" href="https://erp.titechdigital.it/en/"><span class="m-link__label">Discover TiTechERP</span></a></article>
   <article class="eco__item"><p class="eco__kind">People</p><h3 class="eco__name"><a href="https://hr.titechdigital.it/en/">TiTech HR</a></h3><p class="eco__text">Time off, attendance, employees and Italian payslips, with the files for the payroll consultant.</p><ul class="eco__list"><li>Time off, clock-ins and shifts</li><li>2026 Italian payslip</li><li>Libro Unico, F24, UniEmens and CU</li><li>Employee space on the phone</li><li>Italian, English and Albanian</li></ul><p class="eco__status"><span>Status</span> open to the first clients; payroll is being tested with the payroll consultant.</p><a class="m-link" href="https://hr.titechdigital.it/en/"><span class="m-link__label">Discover TiTech HR</span></a></article>
   <article class="eco__item"><p class="eco__kind">Margins</p><h3 class="eco__name"><a href="/en/semaforo/">Semaforo</a></h3><p class="eco__text">It tells you what is really left of every order after labour, courier, returns and waiting to be paid.</p><ul class="eco__list"><li>Green, yellow or red light on quotations and orders</li><li>How much more to sell, or charge for delivery, to stop losing</li><li>Customers and orders that cost more than they earn</li><li>Analysis from an Excel file, with any ERP</li></ul><p class="eco__status"><span>Status</span> open to the first clients; the light on orders is inside TiTechERP.</p><a class="m-link" href="/en/semaforo/"><span class="m-link__label">Discover Semaforo</span></a></article>
+  <article class="eco__item"><p class="eco__kind">Voice assistant</p><h3 class="eco__name"><a href="/en/tijarvis/">TiJarvis</a></h3><p class="eco__text">You talk and he runs the computer: he opens programs, answers mails, takes notes and builds websites. He is free and does not depend on the other products.</p><ul class="eco__list"><li>Mouse, keyboard and screen, by voice</li><li>Mails read and written, with your yes before sending</li><li>Meeting notes with decisions and things to do</li><li>Your computer on your phone</li><li>English, Italian and Albanian</li></ul><p class="eco__status"><span>Status</span> free for Windows and Arch Linux; you need your own Claude or ChatGPT plan.</p><a class="m-link" href="/en/tijarvis/"><span class="m-link__label">Discover TiJarvis</span></a></article>
 </div>
 </section>
 
@@ -241,6 +248,7 @@
       <tr><th scope="row">Time off is requested on WhatsApp and the consultant re-types attendance and payslips</th><td>TiTech HR</td></tr>
       <tr><th scope="row">The warehouse must talk to the ERP, without re-typing orders and delivery notes</th><td>TiTechERP with Stokka WMS</td></tr>
       <tr><th scope="row">You ship many small orders and little is left at the end of the month</th><td>Semaforo, even with just an Excel file</td></tr>
+      <tr><th scope="row">You want to use the computer by voice, mails and notes included</th><td>TiJarvis, which is free</td></tr>
       <tr><th scope="row">You want one supplier for warehouse, ERP and people</th><td>All of them, one step at a time</td></tr>
     </tbody>
   </table>
