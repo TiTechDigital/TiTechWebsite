@@ -16,6 +16,7 @@ from stokka_page import esc, section, table, checks, strip_tags  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://www.titechdigital.it'
 DATE = '2026-12-25'
+ALBANIAN = 'https://www.titech.al/tijarvis/'  # its twin, built in the TiTechAlbania repository
 PATHS = {'it': '/tijarvis/', 'en': '/en/tijarvis/'}
 GET = 'https://github.com/TiTechDigital/Jarvis/releases/latest'
 CODE = 'https://github.com/TiTechDigital/Jarvis'
@@ -378,7 +379,7 @@ def build(p):
     head = head.replace('property="og:image:type" content="image/png"', 'property="og:image:type" content="image/jpeg"')
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', r'\g<1>%s\2' % url, head)
     head = re.sub(r'\s*<link rel="alternate" hreflang="[^"]*"[^>]*>', '', head)
-    head = head.replace('<link rel="icon" href="/favicon.ico"', ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (h, SITE + PATHS[k]) for h, k in (('it-IT', 'it'), ('en', 'en'), ('x-default', 'it'))) + '<link rel="icon" href="/favicon.ico"', 1)
+    head = head.replace('<link rel="icon" href="/favicon.ico"', ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % x for x in (('it-IT', SITE + PATHS['it']), ('en', SITE + PATHS['en']), ('sq-AL', ALBANIAN), ('x-default', SITE + PATHS['it']))) + '<link rel="icon" href="/favicon.ico"', 1)
     crumbs = (('/', '/prodotti/') if it else ('/en/', '/en/products/')) + (PATHS[lang],)
     graph = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Organization', '@id': SITE + '/#organization', 'name': 'TiTech Digital', 'url': SITE + '/'},
