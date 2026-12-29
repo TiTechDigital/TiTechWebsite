@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ga4-id" content="G-1XHPFBBW5Z">
+<title>Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici</title>
+<meta name="description" content="Perché usare un&#x27;email con il dominio dell&#x27;azienda, cosa sono SPF, DKIM e DMARC e in che ordine attivarli per non finire nello spam. Guida pratica per PMI.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#101923">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="TiTech Digital">
+<meta property="og:title" content="Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici | TiTech Digital">
+<meta property="og:description" content="Perché usare un&#x27;email con il dominio dell&#x27;azienda, cosa sono SPF, DKIM e DMARC e in che ordine attivarli per non finire nello spam. Guida pratica per PMI.">
+<meta property="og:image" content="https://www.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.titechdigital.it/assets/img/og-card-it-1200x630.png">
+<meta property="article:published_time" content="2026-12-29">
+<meta property="article:modified_time" content="2026-12-29">
+<meta property="article:section" content="Siti web">
+<link rel="canonical" href="https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/">
+<link rel="alternate" hreflang="it-IT" href="https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/">
+<link rel="alternate" hreflang="en" href="https://www.titechdigital.it/en/blog/business-email-domain-spf-dkim-dmarc/">
+<link rel="alternate" hreflang="x-default" href="https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/pages.css?v=20261222">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.titechdigital.it/#organization",
+      "name": "TiTech Digital",
+      "url": "https://www.titechdigital.it/",
+      "logo": "https://www.titechdigital.it/assets/img/logo-512x512.png",
+      "email": "info@titechdigital.it",
+      "telephone": "+39 350 9205365",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Novara",
+        "addressCountry": "IT"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/titech-digital",
+        "https://github.com/titechdigital",
+        "https://www.instagram.com/titech.digital/",
+        "https://www.tiktok.com/@titechdigital"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.titechdigital.it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.titechdigital.it/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici",
+          "item": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.titechdigital.it/#enea-muja",
+      "name": "Enea Muja",
+      "jobTitle": "CEO",
+      "url": "https://www.titechdigital.it/chi-siamo/#enea-muja",
+      "worksFor": {
+        "@id": "https://www.titechdigital.it/#organization"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "image": "https://www.titechdigital.it/assets/img/og-card-it-1200x630.png",
+      "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#article",
+      "headline": "Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici",
+      "description": "Perché usare un'email con il dominio dell'azienda, cosa sono SPF, DKIM e DMARC e in che ordine attivarli per non finire nello spam. Guida pratica per PMI.",
+      "url": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/",
+      "mainEntityOfPage": {
+        "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#webpage"
+      },
+      "inLanguage": "it-IT",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29",
+      "author": {
+        "@id": "https://www.titechdigital.it/#enea-muja"
+      },
+      "publisher": {
+        "@id": "https://www.titechdigital.it/#organization"
+      },
+      "articleSection": "Siti web",
+      "keywords": "email aziendale con dominio, SPF DKIM DMARC, email finisce nello spam, email professionale, record DNS email",
+      "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://www.titechdigital.it/blog/#blog",
+        "name": "TiTech Digital Blog",
+        "url": "https://www.titechdigital.it/blog/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#webpage",
+      "url": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/",
+      "name": "Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici",
+      "inLanguage": "it-IT",
+      "author": {
+        "@id": "https://www.titechdigital.it/#enea-muja"
+      },
+      "breadcrumb": {
+        "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#breadcrumb"
+      },
+      "about": {
+        "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#article"
+      },
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-29"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#faq",
+      "isPartOf": {
+        "@id": "https://www.titechdigital.it/blog/email-aziendale-dominio-spf-dkim-dmarc/#webpage"
+      },
+      "inLanguage": "it-IT",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Posso farlo da solo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì, se hai accesso al DNS del dominio e ai pannelli dei servizi che spediscono per te. Se non sai chi gestisce il DNS, è la prima cosa da scoprire."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo ci vuole perché funzioni?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le modifiche al DNS di solito si vedono entro poche ore, a volte entro uno o due giorni. La fase di osservazione di DMARC richiede invece qualche settimana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Rischio di perdere le email in arrivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SPF, DKIM e DMARC riguardano la posta che spedisci. Quella in arrivo dipende da altri record, chiamati MX: non toccarli mentre fai questo lavoro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Con questi record non finirò più nello spam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nessuno può garantirlo. Tolgono una causa frequente; contano anche contenuto, reputazione e qualità degli indirizzi."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="nav">
+  <a class="nav__brand" href="/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""><span>TiTech</span></a>
+  <nav class="nav__links" aria-label="Navigazione principale">
+    <ul>
+      <li><a class="m-link-2" href="/prodotti/">Prodotti</a></li>
+      <li><a class="m-link-2" href="/servizi/">Servizi</a></li>
+      <li><a class="m-link-2" href="/servizi/automazioni-ai/">Automazione AI</a></li>
+      <li><a class="m-link-2" href="/domini/">Domini</a></li>
+      <li><a class="m-link-2" href="/lavori/">Lavori</a></li>
+      <li><a class="m-link-2" href="/come-lavoriamo/">Come lavoriamo</a></li>
+      <li><a class="m-link-2" href="/chi-siamo/">Chi siamo</a></li>
+      <li><a class="m-link-2" href="/blog/" aria-current="true">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="nav__lang" href="/en/blog/business-email-domain-spf-dkim-dmarc/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">EN</a>
+  <a class="m-btn nav__cta" href="/contatti/"><span class="m-btn__label">Parliamone</span></a>
+  <button class="m-btn-2 nav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-lenis-prevent hidden>
+    <div class="menu__top">
+      <a class="menu__brand" href="/" aria-label="TiTech Digital, home"><img src="/assets/img/logo.svg" width="30" height="30" alt=""></a>
+      <a class="menu__lang" href="/en/blog/business-email-domain-spf-dkim-dmarc/" hreflang="en" lang="en" aria-label="Passa alla versione inglese">English</a>
+      <button class="m-icon menu__close" type="button" aria-label="Chiudi il menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button>
+    </div>
+    <ul class="menu__list">
+      <li><a href="/prodotti/">Prodotti<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/servizi/">Servizi<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/servizi/automazioni-ai/">Automazione AI<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/domini/">Domini<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/settori/">Settori<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/lavori/">Lavori<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/come-lavoriamo/">Come lavoriamo<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/chi-siamo/">Chi siamo<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/blog/" aria-current="true">Blog<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="/contatti/">Contatti<span class="m-dot" aria-hidden="true"></span></a></li>
+    </ul>
+    <p class="m-text menu__foot">Tecnologia e soluzioni digitali · Italia e mercati internazionali</p>
+  </div>
+</header>
+<main id="main">
+  <div class="shell page">
+    <nav aria-label="Percorso">
+      <ol class="crumbs">
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li aria-current="page">Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici</li>
+      </ol>
+    </nav>
+    <div class="head">
+      <p class="m-eyebrow">Blog · Siti web</p>
+      <h1 class="m-text-3 head__title">Email aziendale con il proprio dominio: SPF, DKIM e DMARC spiegati semplici<span class="m-dot" aria-hidden="true"></span></h1>
+      <p class="m-text-5 head__lead">Mandi un preventivo e il cliente non risponde. Forse non gli interessa, forse è finito nello spam. Tre impostazioni del dominio aiutano chi riceve a capire che quella email è davvero tua: ecco cosa fanno, senza gergo.</p>
+      <div class="head__actions">
+        <a class="m-btn" href="/contatti/"><span>Parliamo del tuo progetto</span></a>
+        <a class="m-link" href="/domini/"><span class="m-link__label">I domini con TiTech</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+      </div>
+      <p class="byline"><a class="byline__name" href="/chi-siamo/#enea-muja" style="color:inherit">Enea Muja</a><span class="byline__role">CEO, TiTech Digital · 5 min di lettura</span><time class="byline__date" datetime="2026-12-29">Aggiornato il 29 dicembre 2026</time></p>
+    </div>
+
+    <aside class="takeaways" aria-labelledby="takeaways-title">
+      <h2 class="m-text-7" id="takeaways-title">In breve</h2>
+      <ul>
+        <li><strong>L'email segue il dominio.</strong> Se cambi fornitore, l'indirizzo resta tuo.</li>
+        <li><strong>SPF dice chi può spedire.</strong> È l'elenco dei servizi autorizzati.</li>
+        <li><strong>DKIM firma il messaggio.</strong> Chi riceve può verificare la firma.</li>
+        <li><strong>DMARC decide cosa fare se i conti non tornano.</strong> E ti manda i rapporti.</li>
+      </ul>
+    </aside>
+
+    <nav class="toc" aria-label="In questa pagina">
+      <ol>
+        <li><a href="#dominio"><span class="toc__num">01</span><span>Perché un'email con il tuo dominio</span></a></li>
+        <li><a href="#tre"><span class="toc__num">02</span><span>SPF, DKIM e DMARC</span></a></li>
+        <li><a href="#regole"><span class="toc__num">03</span><span>Cosa chiede Gmail</span></a></li>
+        <li><a href="#ordine"><span class="toc__num">04</span><span>In che ordine attivarli</span></a></li>
+        <li><a href="#controllo"><span class="toc__num">05</span><span>Come controllare se è tutto a posto</span></a></li>
+        <li><a href="#limiti"><span class="toc__num">06</span><span>Cosa non risolvono</span></a></li>
+      </ol>
+    </nav>
+
+    <section class="sect" id="dominio" aria-labelledby="dominio-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="dominio-title">Perché un'email con il tuo dominio</h2>
+        <p class="m-text">Tre motivi concreti.</p>
+      </div>
+      <div class="prose">
+        <ul class="checks">
+        <li><strong>Riconoscibilità</strong><span>info@tuaazienda.it dice chi sei; un indirizzo gratuito può averlo aperto chiunque.</span></li>
+        <li><strong>Controllo</strong><span>Le caselle sono dell'azienda: quando una persona va via, la casella resta.</span></li>
+        <li><strong>Continuità</strong><span>Puoi cambiare fornitore di posta senza cambiare indirizzo sui biglietti da visita.</span></li>
+        </ul>
+        <p>Una condizione vale più di tutte: il <a href="/domini/">dominio</a> deve essere intestato alla tua azienda, non a chi ti ha fatto il sito.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="tre" aria-labelledby="tre-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="tre-title">SPF, DKIM e DMARC</h2>
+        <p class="m-text">Tre record nel DNS del dominio.</p>
+      </div>
+      <div class="prose">
+        <ul><li><strong>SPF</strong> è l'elenco dei server che possono spedire a nome del tuo dominio. Se usi un servizio di posta e uno di newsletter, devono esserci entrambi.</li><li><strong>DKIM</strong> aggiunge a ogni messaggio una firma digitale. Chi riceve la controlla con una chiave pubblicata nel DNS e vede se il messaggio è stato modificato.</li><li><strong>DMARC</strong> collega le due cose all'indirizzo che il destinatario legge nel mittente. Dice cosa fare con i messaggi che non superano i controlli e a chi inviare i rapporti.</li></ul>
+        <p>Un paragone: SPF è l'elenco dei corrieri autorizzati, DKIM è il sigillo sul pacco, DMARC è l'istruzione alla portineria su cosa fare con un pacco senza sigillo.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="regole" aria-labelledby="regole-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="regole-title">Cosa chiede Gmail</h2>
+        <p class="m-text">Le regole pubblicate da Google.</p>
+      </div>
+      <div class="prose">
+        <p>Le <a href="https://support.google.com/mail/answer/81126" rel="noopener" target="_blank">linee guida di Google per i mittenti</a> chiedono a chiunque scriva a caselle Gmail personali di avere almeno SPF o DKIM. A chi arriva a circa 5.000 messaggi al giorno verso Gmail le chiedono tutte e tre, DMARC compreso.</p>
+        <p>Una piccola impresa non arriva a quei numeri, ma configurare tutto conviene lo stesso: costa poco e rende più difficile a un truffatore scrivere usando il tuo dominio.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="ordine" aria-labelledby="ordine-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="ordine-title">In che ordine attivarli</h2>
+        <p class="m-text">Senza bloccare la posta buona.</p>
+      </div>
+      <div class="prose">
+        <ol><li><strong>Elenca chi spedisce per te</strong>: posta, newsletter, gestionale che invia le fatture, modulo del sito, negozio online.</li><li><strong>Pubblica un solo record SPF</strong> che li comprenda tutti. Due record SPF sullo stesso dominio sono un errore.</li><li><strong>Attiva DKIM</strong> nel pannello di ciascun servizio e copia nel DNS i record che ti dà.</li><li><strong>Aggiungi DMARC in sola osservazione</strong> (<code>p=none</code>): non blocca niente e inizi a ricevere i rapporti.</li><li><strong>Leggi i rapporti per qualche settimana</strong> e sistema i servizi legittimi che mancano.</li><li><strong>Stringi la regola</strong>: prima <code>p=quarantine</code>, poi, se tutto è a posto, <code>p=reject</code>.</li></ol>
+        <p>L'errore classico è partire dall'ultimo passo: se il gestionale non è nell'elenco, le tue fatture iniziano a essere rifiutate.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="controllo" aria-labelledby="controllo-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="controllo-title">Come controllare se è tutto a posto</h2>
+        <p class="m-text">Bastano due minuti.</p>
+      </div>
+      <div class="prose">
+        <p>Manda un messaggio a una casella Gmail, aprilo dal computer e scegli «Mostra originale» dal menu del messaggio. In alto trovi l'esito di SPF, DKIM e DMARC: devono risultare tutti superati. Ripeti la prova da ogni servizio che spedisce per te, non solo dalla posta.</p>
+      </div>
+    </section>
+
+    <section class="sect" id="limiti" aria-labelledby="limiti-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="limiti-title">Cosa non risolvono</h2>
+        <p class="m-text">Lo spam ha anche altre cause.</p>
+      </div>
+      <div class="prose">
+        <ul><li>Non rendono interessante un messaggio: se in molti ti segnalano come spam, la reputazione scende comunque.</li><li>Non sistemano una lista di indirizzi comprata o mai aggiornata.</li><li>Non fermano chi registra un dominio simile al tuo, con una lettera diversa.</li><li>Non proteggono una casella con una password debole: per quello serve la <a href="/blog/verifica-in-due-passaggi-app-autenticazione-guida/">verifica in due passaggi</a>.</li></ul>
+      </div>
+    </section>
+
+    <section class="sect" id="faq" aria-labelledby="faq-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="faq-title">Domande frequenti</h2>
+      </div>
+      <div class="faq">
+        <details class="faq__item"><summary class="m-text-7">Posso farlo da solo?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Sì, se hai accesso al DNS del dominio e ai pannelli dei servizi che spediscono per te. Se non sai chi gestisce il DNS, è la prima cosa da scoprire.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Quanto tempo ci vuole perché funzioni?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Le modifiche al DNS di solito si vedono entro poche ore, a volte entro uno o due giorni. La fase di osservazione di DMARC richiede invece qualche settimana.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Rischio di perdere le email in arrivo?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">SPF, DKIM e DMARC riguardano la posta che spedisci. Quella in arrivo dipende da altri record, chiamati MX: non toccarli mentre fai questo lavoro.</p></details>
+        <details class="faq__item"><summary class="m-text-7">Con questi record non finirò più nello spam?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Nessuno può garantirlo. Tolgono una causa frequente; contano anche contenuto, reputazione e qualità degli indirizzi.</p></details>
+      </div>
+    </section>
+
+    <section class="sect" id="related" aria-labelledby="related-title">
+      <div class="sect__top">
+        <h2 class="m-text-4" id="related-title">Continua a leggere</h2>
+      </div>
+      <div class="cards">
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/domini/">TiTech Domains</a></h3>
+          <p class="card__text">Registra e gestisci i tuoi domini.</p>
+        </article>
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/blog/phishing-iban-modificato-come-difendersi/">Phishing e IBAN modificato</a></h3>
+          <p class="card__text">Le regole che fermano la truffa.</p>
+        </article>
+        <article class="card card--link">
+          <h3 class="card__title"><a href="/blog/come-scegliere-hosting-sito-web/">Come scegliere un hosting</a></h3>
+          <p class="card__text">Cosa controllare prima di firmare.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sect" aria-labelledby="cta-title">
+      <div class="cta">
+        <h2 class="m-text-4 cta__title" id="cta-title">Le tue email arrivano?<span class="m-dot" aria-hidden="true"></span></h2>
+        <p class="m-text">Scrivici da quale dominio spedisci e con quali servizi. Controlliamo i record e ti diciamo cosa manca.</p>
+        <div class="cta__actions">
+          <a class="m-btn-2" href="/contatti/"><span>Scrivi a TiTech</span></a>
+          <a class="m-link" href="/lavori/" style="color:inherit"><span class="m-link__label">Vedi il nostro portfolio</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="footer" data-8b-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:4"><span class="footer__word">Ciao</span><span class="footer__period" aria-hidden="true"><span class="footer__aperture"><img class="footer__img" src="/assets/img/hero-700.webp" srcset="/assets/img/hero-700.webp 700w, /assets/img/hero-1400.webp 1400w" sizes="(min-width: 900px) 24vw, 30vw" width="700" height="700" alt="" loading="lazy" decoding="async"><span class="footer__tint"></span></span></span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Esplora</p>
+      <a class="m-link-2" href="/prodotti/">Prodotti</a>
+      <a class="m-link-2" href="/servizi/">Servizi</a>
+      <a class="m-link-2" href="/settori/">Settori</a>
+      <a class="m-link-2" href="/lavori/">Lavori</a>
+      <a class="m-link-2" href="/come-lavoriamo/">Come lavoriamo</a>
+      <a class="m-link-2" href="/chi-siamo/">Chi siamo</a>
+      <a class="m-link-2" href="/blog/">Blog</a>
+      <a class="m-link-2" href="/contatti/">Contatti</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Servizi</p>
+      <a class="m-link-2" href="/servizi/siti-web/">Siti web</a>
+      <a class="m-link-2" href="/servizi/e-commerce/">E-commerce</a>
+      <a class="m-link-2" href="/servizi/software-su-misura/">Software su misura</a>
+      <a class="m-link-2" href="/servizi/app-mobile/">App mobile</a>
+      <a class="m-link-2" href="/servizi/automazioni-ai/">Automazioni e AI</a>
+      <a class="m-link-2" href="/servizi/seo/">Consulenza SEO</a>
+      <a class="m-link-2" href="/domini/">Domini</a>
+      <a class="m-link-2" href="/novara/">Siti web a Novara</a>
+      <a class="m-link-2" href="/contatti/">Parliamo di un progetto</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">TiTech Digital</p>
+      <p class="m-text">Partner tecnologico per imprese, dall'Italia ai mercati internazionali.</p>
+      <p class="m-text">Strategia, design e sviluppo con attenzione alla continuità.</p>
+      <a class="m-link-2" href="mailto:info@titechdigital.it">info@titechdigital.it</a>
+    </div>
+    <div class="footer__news">
+      <p class="m-text-7">Hai un progetto digitale da sviluppare?<span class="m-dot" aria-hidden="true"></span></p>
+      <a class="m-link-2" href="/contatti/">Descrivici la tua esigenza</a>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Contatta TiTech Digital per valutare la soluzione più adatta." data-success="Richiesta ricevuta." data-error="Scrivi a info@titechdigital.it per inviare la richiesta.">Contatta TiTech Digital per valutare la soluzione più adatta.</p>
+    </div>
+  </div>
+  <address class="footer__nap m-text-6">
+    <span>TiTech Digital</span>
+    <a class="m-link-2" href="tel:+393509205365">+39 350 9205365</a>
+    <a class="m-link-2" href="https://wa.me/393509205365?text=Ciao%20TiTech,%20vi%20scrivo%20dal%20sito%20web.%20Vorrei%20parlare%20del%20mio%20progetto.">WhatsApp</a>
+    <a class="m-link-2" href="https://www.instagram.com/titech.digital/" rel="noopener" target="_blank">Instagram</a>
+    <a class="m-link-2" href="https://www.tiktok.com/@titechdigital" rel="noopener" target="_blank">TikTok</a>
+    <a class="m-link-2" href="https://maps.app.goo.gl/D2tHJGsZuTfMurwo6" rel="noopener" target="_blank">★ 5,0 su Google · 5 recensioni</a>
+    <span>Novara, Italia</span>
+  </address>
+  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="/privacy/" style="color:inherit">Privacy</a> · <a href="/cookie/" style="color:inherit">Cookie</a></p><p>Design e sito web: <a href="https://www.titechdigital.it" style="color:inherit">titechdigital.it</a></p><p>Soluzioni digitali · Italia e mercati internazionali</p></div>
+</footer>
+<script src="/assets/js/pages.js?v=20261115" defer></script>
+<script src="/assets/js/attribution.js" defer></script>
+<script src="/assets/js/experiments.js?v=3" defer></script>
+<script src="/assets/js/domain-promo.js?v=6" defer></script>
+<script src="/assets/js/measure.js" defer></script>
+<script src="https://titechwebsite-chatbot-2jso.onrender.com/widget/widget.js?v=4" data-api="https://titechwebsite-chatbot-2jso.onrender.com" defer></script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest(".nav__lang,.menu__lang");var l=a&&a.getAttribute("hreflang");if(l==="it"||l==="en")document.cookie="lang_pref="+l+";path=/;max-age=31536000;SameSite=Lax"});</script>
+</body>
+</html>
