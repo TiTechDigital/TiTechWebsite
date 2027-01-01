@@ -227,7 +227,7 @@ def footer(path="/"):
     </div>
     {langs(path, "lsw")}
     <div class="ftr__l">
-      <span>© 2026 TiTech Digital · Novara · P.IVA 02829190038</span>
+      <span>© 2027 TiTech Digital · Novara · P.IVA 02829190038</span>
       <a href="tel:+393509205365" style="color:inherit">+39 350 920 5365</a>
     </div>
   </div>

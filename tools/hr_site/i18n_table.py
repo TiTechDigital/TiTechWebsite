@@ -79,7 +79,7 @@ ROWS = [
     ("Condizioni d'uso", "Terms of use", "Kushtet e përdorimit"),
     ("Privacy", "Privacy", "Privatësia"),
     ("Cookie", "Cookies", "Cookies"),
-    ("© 2026 TiTech Digital · Novara · P.IVA 02829190038", "© 2026 TiTech Digital · Novara, Italy · VAT IT02829190038", "© 2026 TiTech Digital · Novara, Itali · Nr. TVSH IT02829190038"),
+    ("© 2027 TiTech Digital · Novara · P.IVA 02829190038", "© 2027 TiTech Digital · Novara, Italy · VAT IT02829190038", "© 2027 TiTech Digital · Novara, Itali · Nr. TVSH IT02829190038"),
     ("Ti mostriamo TiTech HR in 20 minuti.", "We'll show you TiTech HR in 20 minutes.", "Ju tregojmë TiTech HR në 20 minuta."),
     ("Dicci quante persone hai, che contratto collettivo applichi e chi fa oggi le buste paga. La demo la facciamo sui tuoi casi, non su dati di esempio.",
      "Tell us how many people you have, which collective agreement you apply and who runs payroll today. We run the demo on your cases, not on sample data.",

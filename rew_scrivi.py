@@ -162,7 +162,7 @@ clean_main = r'''<main id="main">
     <a class="m-link-2" href="tel:+393761024080">+39 376 102 4080</a>
     <span>Novara, Italia</span>
   </address>
-  <div class="footer__legal m-text-6"><p>© 2026 TiTech Digital · P. IVA 02829190038 · <a href="/privacy/">Privacy</a> · <a href="/cookie/">Cookie</a></p><p>Design e sito web: titechdigital.it</p></div>
+  <div class="footer__legal m-text-6"><p>© 2027 TiTech Digital · P. IVA 02829190038 · <a href="/privacy/">Privacy</a> · <a href="/cookie/">Cookie</a></p><p>Design e sito web: titechdigital.it</p></div>
 </footer>
 <script src="/assets/js/pages.js" defer></script>
 <script src="/assets/js/measure.js" defer></script>
