@@ -118,6 +118,7 @@ Le date nei casi di studio si aggiungono quando i progetti saranno reali. Fino a
 3. Mantenere visibili firma, data e tempo di lettura. Aggiungere categoria e tempo anche in `.card__meta` dell'hub.
 4. Aggiornare l'hub in entrambe le lingue: card dell'articolo, `ItemList` nel JSON-LD e conteggio negli eventuali `.facts`. Un articolo che non compare nell'hub è un vicolo cieco.
 5. Rigenerare `sitemap.xml` con `python tools/build_sitemap.py` e rilanciare `python tools/check_site.py`.
+6. Lanciare `python tools/apply_seo.py` dopo ogni generatore: accorcia i `<title>` e le description che Google taglierebbe, aggiunge i link tra articoli e l'immagine di anteprima delle pagine TV.
 
 ## Lingue
 

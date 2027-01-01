@@ -68,7 +68,18 @@ Uno per voce, con una riga di descrizione e senza prezzi:
 | E-commerce | Negozi online con catalogo, pagamenti e spedizioni |
 | Software su misura | Gestionali, portali clienti e dashboard sui processi dell'azienda |
 | Automazioni e AI | Automazione dei passaggi manuali ripetuti |
+| Sviluppo app mobile | App per iPhone e Android, dall'analisi alla pubblicazione sugli store |
+| Sviluppo app per Smart TV | App per Samsung, LG, Google TV, Fire TV, Apple TV e schermi aziendali |
 | Consulenza SEO | SEO tecnica e locale, scheda Google, misurazione |
+
+### Post pronto: app per Smart TV
+
+Da pubblicare come «Novità», immagine `assets/img/og-tv-it-1200x630.png`, pulsante «Scopri di più» verso
+`https://www.titechdigital.it/servizi/app-smart-tv/`:
+
+> Sviluppiamo app per Smart TV: Samsung, LG, Google TV, Fire TV, Apple TV e schermi aziendali. Video e corsi per i tuoi
+> clienti, informazioni nelle camere d'albergo, listini in negozio, numeri in reparto. Raccontaci cosa vuoi far vedere:
+> ti diciamo da quale TV partire e se serve davvero un'app.
 
 ## 5. Foto
 

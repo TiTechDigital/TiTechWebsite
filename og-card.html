@@ -78,6 +78,17 @@ if (new URLSearchParams(location.search).get('lang') === 'en') {
   document.getElementById('kicker').textContent = 'Technology partner · titechdigital.it';
   document.getElementById('tags').textContent = 'Websites · E-commerce · Software';
 }
+// ?page=tv: the card of the Smart TV pages (og-tv-it-1200x630.png and og-tv-en-1200x630.png)
+if (new URLSearchParams(location.search).get('page') === 'tv') {
+  const en = document.documentElement.lang === 'en';
+  const word = document.querySelector('.word');
+  word.style.fontSize = '122px';
+  word.style.lineHeight = '.94';
+  word.firstChild.textContent = en ? 'Smart TV apps' : 'App per Smart TV';
+  word.style.maxWidth = '640px';
+  document.getElementById('lead').textContent = en ? 'For every kind of TV, made for the remote control' : 'Per tutti i tipi di TV, pensate per il telecomando';
+  document.getElementById('tags').textContent = 'Samsung · LG · Google TV';
+}
 </script>
 </body>
 </html>
