@@ -180,7 +180,7 @@ def main():
     for lang, pages in TV_PAGES.items():
         for path in pages:
             s = read(path)
-            n['images'] += save(path, s, s.replace('/assets/img/og-card-%s-1200x630.png' % lang, '/assets/img/og-tv-%s-1200x630.png' % lang))
+            n['images'] += save(path, s, s.replace('/assets/img/og-card-%s-1200x630.png' % lang, '/assets/img/og-smart-tv-%s-1200x630.png' % lang))
     print('pages changed:', n)
 
 

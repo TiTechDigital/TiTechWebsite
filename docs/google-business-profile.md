@@ -74,7 +74,7 @@ Uno per voce, con una riga di descrizione e senza prezzi:
 
 ### Post pronto: app per Smart TV
 
-Da pubblicare come «Novità», immagine `assets/img/og-tv-it-1200x630.png`, pulsante «Scopri di più» verso
+Da pubblicare come «Novità», immagine `assets/img/og-smart-tv-it-1200x630.png`, pulsante «Scopri di più» verso
 `https://www.titechdigital.it/servizi/app-smart-tv/`:
 
 > Sviluppiamo app per Smart TV: Samsung, LG, Google TV, Fire TV, Apple TV e schermi aziendali. Video e corsi per i tuoi
