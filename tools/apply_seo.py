@@ -136,6 +136,7 @@ LINKS = {
     '/en/blog/warehouse-lot-traceability-guide/': [('/en/blog/dental-medical-practice-materials-management/', 'Dental and medical practices', 'Lots and expiry dates in a small store.')],
 }
 
+# The ?v= matters: a file asked for while a deploy is still spreading stays in the Cloudflare cache as "not found" for a year.
 TV_PAGES = {
     'it': ['/servizi/app-smart-tv/', '/blog/app-smart-tv-quale-piattaforma-scegliere/', '/blog/quanto-costa-app-smart-tv/',
            '/blog/pubblicare-app-samsung-lg-google-tv/', '/blog/app-tv-aziende-hotel-palestre-negozi/'],
@@ -180,7 +181,7 @@ def main():
     for lang, pages in TV_PAGES.items():
         for path in pages:
             s = read(path)
-            n['images'] += save(path, s, s.replace('/assets/img/og-card-%s-1200x630.png' % lang, '/assets/img/og-smart-tv-%s-1200x630.png' % lang))
+            n['images'] += save(path, s, s.replace('/assets/img/og-card-%s-1200x630.png' % lang, '/assets/img/og-smart-tv-%s-1200x630.png?v=2' % lang))
     print('pages changed:', n)
 
 
