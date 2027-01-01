@@ -1,6 +1,6 @@
 # TiTech Digital
 
-> TiTech Digital è un'azienda di Novara (Italia, partita IVA IT02829190038) che sviluppa software e siti web per le imprese. Ha prodotti propri: Stokka WMS (software di magazzino in cloud), TiTechERP (gestionale), TiTech HR (personale e paghe), Semaforo (guadagno reale di ogni ordine) e TiJarvis (assistente vocale gratuito per il computer). Offre anche siti web, e-commerce, software su misura, automazione con AI e SEO. Contatto: info@titechdigital.it.
+> TiTech Digital è un'azienda di Novara (Italia, partita IVA IT02829190038) che sviluppa software e siti web per le imprese. Ha prodotti propri: Stokka WMS (software di magazzino in cloud), TiTechERP (gestionale), TiTech HR (personale e paghe), Semaforo (guadagno reale di ogni ordine) e TiJarvis (assistente vocale gratuito per il computer). Offre anche siti web, e-commerce, software su misura, app mobile e per Smart TV, automazione con AI e SEO. Contatto: info@titechdigital.it.
 
 ## Prodotti
 - [Stokka WMS](https://www.titechdigital.it/stokka/): software di magazzino sviluppato da TiTech Digital. Ricevimento, ubicazioni, picking, spedizioni, inventari, tracciabilità, uso da palmare anche senza rete.
@@ -12,7 +12,8 @@
 - [TiJarvis](https://www.titechdigital.it/tijarvis/): assistente vocale gratuito per Windows 10/11 e Arch Linux, in italiano, inglese e albanese. Usa mouse, tastiera e schermo, legge e scrive mail, prende appunti delle riunioni, crea siti con Claude, comanda luci e riscaldamento, si usa anche dal telefono. Ascolto e voce funzionano sul computer; per ragionare serve un proprio abbonamento a Claude o ChatGPT. Codice pubblico su https://github.com/TiTechDigital/Jarvis. TiTech Digital non è partner di Anthropic né di OpenAI.
 
 ## Servizi
-- [Servizi](https://www.titechdigital.it/servizi/): siti web, e-commerce, software su misura, applicazioni mobile, automazione con AI, SEO.
+- [Servizi](https://www.titechdigital.it/servizi/): siti web, e-commerce, software su misura, applicazioni mobile, app per Smart TV, automazione con AI, SEO.
+- [App per Smart TV](https://www.titechdigital.it/servizi/app-smart-tv/): sviluppo di app per Samsung (Tizen), LG (webOS), Android TV e Google TV, Amazon Fire TV, Apple TV, VIDAA, Titan OS, TV per hotel e schermi professionali. TiTech Digital non è partner dei produttori citati.
 - [Blog](https://www.titechdigital.it/blog/): guide su magazzino, WMS, gestionali e siti web.
 
 ## Guide su margini e ordini (per grossisti e distributori)
@@ -23,6 +24,12 @@
 - [Margine per cliente in Excel](https://www.titechdigital.it/blog/margine-per-cliente-excel-modello/): guida e modello gratuito da scaricare.
 - [Porto franco](https://www.titechdigital.it/blog/porto-franco-soglia-consegna-gratuita/): da che importo offrire la consegna gratuita.
 - [Costo orario di un magazziniere](https://www.titechdigital.it/blog/costo-orario-magazziniere-come-calcolarlo/): dallo stipendio lordo al costo per ora lavorata.
+
+## Guide sulle app per Smart TV
+- [Quale piattaforma scegliere](https://www.titechdigital.it/blog/app-smart-tv-quale-piattaforma-scegliere/): i sette sistemi a confronto e come decidere da dove partire.
+- [Quanto costa un'app per Smart TV](https://www.titechdigital.it/blog/quanto-costa-app-smart-tv/): le voci del preventivo e i costi dopo il lancio.
+- [Pubblicare su Samsung, LG e Google TV](https://www.titechdigital.it/blog/pubblicare-app-samsung-lg-google-tv/): account, accordi da partner, controlli.
+- [App TV per aziende](https://www.titechdigital.it/blog/app-tv-aziende-hotel-palestre-negozi/): hotel, palestre, negozi e reparti.
 
 ## Dove lavoriamo
 - Sede: Novara, Italia. Pagine locali: Novara, Vercelli, Como, Milano.

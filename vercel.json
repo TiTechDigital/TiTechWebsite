@@ -3431,6 +3431,52 @@
       "statusCode": 307
     },
     {
+      "source": "/servizi/app-smart-tv/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^(?!IT$)[A-Z]{2}$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/en/services/smart-tv-apps/",
+      "statusCode": 307
+    },
+    {
+      "source": "/en/services/smart-tv-apps/",
+      "has": [
+        {
+          "type": "header",
+          "key": "x-vercel-ip-country",
+          "value": "^IT$"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "^(?!.*([Bb]ot|[Cc]rawl|[Ss]pider|[Ss]lurp|[Pp]review|[Mm]onitor|Google|Bing|Yandex|Baidu|DuckDuck|Applebot|GPT|Claude|Perplexity|Amazon|facebookexternalhit|Lighthouse|HeadlessChrome)).+$"
+        }
+      ],
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang_pref"
+        }
+      ],
+      "destination": "/servizi/app-smart-tv/",
+      "statusCode": 307
+    },
+    {
       "source": "/servizi/automazioni-ai/",
       "has": [
         {

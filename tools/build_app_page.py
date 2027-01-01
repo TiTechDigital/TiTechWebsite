@@ -85,6 +85,7 @@ PAGES = {
         'related_title': 'Vicino a questo servizio',
         'related': [
             ('/servizi/software-su-misura/', 'Software su misura', "Gestionali, portali clienti e dashboard sul tuo processo. Spesso è il lato server dell'app."),
+            ('/servizi/app-smart-tv/', 'App per Smart TV', "La stessa app sullo schermo del salotto o dell'azienda: Samsung, LG, Google TV e le altre."),
             ('/servizi/automazioni-ai/', 'Automazioni e AI', "Meno passaggi manuali e assistenti che rispondono ai clienti, anche dentro un'app."),
             ('/novara/app-mobile/', 'App a Novara', "Per le aziende di Novara e provincia: scenari tipici, zone servite e come lavoriamo dalla sede."),
             ('/servizi/siti-web/', 'Siti web', "Quando basta un sito veloce e ben fatto, senza passare dagli store."),
@@ -156,6 +157,7 @@ PAGES = {
         'related_title': 'Close to this service',
         'related': [
             ('/en/services/custom-software/', 'Custom software', 'Management tools, client portals and dashboards built on your process. Often the server side of the app.'),
+            ('/en/services/smart-tv-apps/', 'Smart TV apps', 'The same app on the living room or company screen: Samsung, LG, Google TV and the others.'),
             ('/en/services/ai-automation/', 'AI automation', 'Fewer manual steps and assistants that answer customers, including inside an app.'),
             ('/en/services/website-design/', 'Website design', 'When a fast, well-made website is enough, with no store involved.'),
             ('/en/industries/', 'Industries', 'What changes when the work serves a craft business, a restaurant or a practice.'),
@@ -175,8 +177,9 @@ def strip_tags(t):
     return html.unescape(re.sub(r'<[^>]+>', '', t))
 
 
-def build(key):
-    c = PAGES[key]
+def build(key, pages=PAGES, date=DATE):
+    c = pages[key]
+    twin_url = pages['en' if key == 'it' else 'it']['url']
     raw = open(os.path.join(ROOT, c['template']), encoding='utf-8').read()
     head = raw[:raw.index('<script type="application/ld+json">')]
     org = json.loads(re.search(r'\{\s*"@type": "Organization".*?\n    \},', raw, re.S).group(0).rstrip(','))
@@ -189,7 +192,7 @@ def build(key):
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', r'\g<1>%s\g<2>' % html.escape(c['description']), head)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*(")', r'\g<1>%s\g<2>' % html.escape(c['title']), head)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*(")', r'\g<1>%s\g<2>' % html.escape(c['description']), head)
-    head = head.replace(c['old_self'], url).replace(c['old_twin'], EN_URL if key == 'it' else IT_URL)
+    head = head.replace(c['old_self'], url).replace(c['old_twin'], twin_url)
     header = header.replace(c['old_twin_path'], c['new_twin_path'])
 
     faq_nodes = [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(a)}} for q, a in c['faq']]
@@ -205,7 +208,7 @@ def build(key):
         person,
         {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': c['title'], 'inLanguage': c['lang'],
          'author': {'@id': SITE + '/#enea-muja'}, 'breadcrumb': {'@id': url + '#breadcrumb'},
-         'about': {'@id': url + '#service'}, 'datePublished': DATE, 'dateModified': DATE},
+         'about': {'@id': url + '#service'}, 'datePublished': date, 'dateModified': date},
         {'@type': 'FAQPage', '@id': url + '#faq', 'isPartOf': {'@id': url + '#webpage'}, 'inLanguage': c['lang'], 'mainEntity': faq_nodes}]
     ld = '<script type="application/ld+json">\n' + json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False, indent=2) + '\n</script>\n</head>\n'
 
@@ -331,7 +334,7 @@ def build(key):
 ''' % {'about': '/chi-siamo/#enea-muja' if key == 'it' else '/en/about/#enea-muja', 'navlabel': 'Percorso' if key == 'it' else 'Breadcrumb', 'home': home, 'services': services,
        'ch': c['crumbs_home'], 'cs': c['crumbs_services'], 'crumb': esc(c['crumb']), 'eyebrow': c['eyebrow'],
        'h1': esc(c['h1']), 'lead': esc(c['lead']), 'cta1u': c['cta1'][1], 'cta1t': esc(c['cta1'][0]),
-       'cta2u': c['cta2'][1], 'cta2t': esc(c['cta2'][0]), 'arrow': arrow, 'role': c['byline_role'], 'date': DATE,
+       'cta2u': c['cta2'][1], 'cta2t': esc(c['cta2'][0]), 'arrow': arrow, 'role': c['byline_role'], 'date': date,
        'bdate': c['byline_date'], 'sid': sid, 'st': esc(st), 'sl': esc(sl), 'checks': checks_html, 'prose': prose,
        'cid': cid, 'ct': esc(ct), 'cl': esc(cl), 'choices': choices, 'iid': iid, 'it': esc(it_), 'il': esc(il),
        'includes': includes, 'pid': pid, 'pt': esc(pt), 'pl': esc(pl), 'steps': steps, 'lid': lid, 'lt': esc(lt),
@@ -345,5 +348,6 @@ def build(key):
     print('wrote', c['out'])
 
 
-for k in ('it', 'en'):
-    build(k)
+if __name__ == '__main__':
+    for k in ('it', 'en'):
+        build(k)

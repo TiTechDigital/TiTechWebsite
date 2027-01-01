@@ -44,7 +44,8 @@ def strip_tags(t):
 
 def pretty_date(iso, lang):
     y, m, d = iso.split('-')
-    return ('%d %s %s' % (int(d), MONTHS[lang][int(m) - 1], y))
+    day = '1°' if lang == 'it' and int(d) == 1 else str(int(d))
+    return '%s %s %s' % (day, MONTHS[lang][int(m) - 1], y)
 
 
 def load_shell(lang):
@@ -216,8 +217,8 @@ def write_all(articles):
 
 
 if __name__ == '__main__':
-    import calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h, calendar_content_i, calendar_content_j, calendar_content_k
+    import calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h, calendar_content_i, calendar_content_j, calendar_content_k, calendar_content_l
     allarticles = []
-    for mod in (calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h, calendar_content_i, calendar_content_j, calendar_content_k):
+    for mod in (calendar_content, calendar_content_b, calendar_content_c, calendar_content_d, calendar_content_e, calendar_content_f, calendar_content_g, calendar_content_h, calendar_content_i, calendar_content_j, calendar_content_k, calendar_content_l):
         allarticles += mod.ARTICLES
     write_all(allarticles)
